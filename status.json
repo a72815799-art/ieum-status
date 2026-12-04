@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "done",
-    "stage": "완료",
-    "project": "ai-meeting",
-    "at": "2026-12-04T15:26:50Z"
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "blog-writer",
+    "at": "2026-12-04T15:27:20Z"
   },
   {
     "id": "fd",
