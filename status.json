@@ -1,0 +1,79 @@
+[
+  {
+    "id": "dev",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "fd",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "hq",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "launch",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "marketing",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "meet",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "planning",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "qa",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "review",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "support",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  },
+  {
+    "id": "trend",
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "",
+    "at": "2026-12-04T14:00:44Z"
+  }
+]
