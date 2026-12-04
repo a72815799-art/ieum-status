@@ -1,8 +1,8 @@
 [
   {
     "id": "dev",
-    "state": "work",
-    "stage": "시작",
+    "state": "idle",
+    "stage": "멈춤",
     "project": "family-map",
     "at": "2026-12-04T21:59:14Z"
   },
