@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
+    "state": "work",
+    "stage": "구현",
     "project": "family-map",
-    "at": "2026-12-04T22:01:56Z"
+    "at": "2026-12-04T22:03:27Z"
   },
   {
     "id": "fd",
