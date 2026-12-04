@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "work",
-    "stage": "시작",
+    "state": "idle",
+    "stage": "멈춤",
     "project": "blog-writer",
-    "at": "2026-12-04T15:09:03Z"
+    "at": "2026-12-04T15:13:39Z"
   },
   {
     "id": "fd",
