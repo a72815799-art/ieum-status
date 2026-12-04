@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
+    "state": "work",
+    "stage": "구현",
     "project": "counsel-practice",
-    "at": "2026-12-04T22:06:29Z"
+    "at": "2026-12-04T22:06:32Z"
   },
   {
     "id": "fd",
