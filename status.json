@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
-    "project": "cs-ledger",
-    "at": "2026-12-06T00:07:59Z"
+    "state": "work",
+    "stage": "검토",
+    "project": "(생략)",
+    "at": "2026-12-06T00:24:47Z"
   },
   {
     "id": "fd",
