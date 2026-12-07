@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:55:05Z",
+    "heartbeat": "2026-12-07T16:55:15Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:54:48Z",
+          "last": "2026-12-07T16:55:15Z",
           "step": 218,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-07T16:55:05Z",
-          "step": 143,
+          "activity": "명령: cd /c/projects/claude-settings && node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail…",
+          "kind": "run",
+          "last": "2026-12-07T16:55:12Z",
+          "step": 145,
           "lines": [
-            "01:51 Now #1 and #2 in live.html: one chosen record per card, and future timestamps don't count.",
-            "01:51 읽기: live.html",
             "01:51 고치기: live.html",
             "01:51 읽기: live.html",
             "01:51 고치기: live.html",
@@ -46,7 +44,9 @@
             "01:54 명령: cat /c/projects/claude-settings/.codex-runs/c31-r12-out.md",
             "01:54 Codex 12회차: 지적 2개(실제 문제, 4→2로 줄어듦). 미래 시각을 기록 고르기·글자에서도 빼고 시험을 더합니다.",
             "01:55 고치기: live.html",
-            "01:55 고치기: live.html"
+            "01:55 고치기: live.html",
+            "01:55 고치기: live-html.test.mjs",
+            "01:55 명령: cd /c/projects/claude-settings && node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head"
           ]
         }
       }
