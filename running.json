@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:30:27Z",
+    "heartbeat": "2026-12-07T15:30:37Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Check live.html narrow widths and archive text",
+          "activity": "[하위] 명령: Find expand controls",
           "kind": "run",
-          "last": "2026-12-07T15:30:25Z",
-          "step": 278,
+          "last": "2026-12-07T15:30:33Z",
+          "step": 279,
           "lines": [
-            "00:27 [하위] S19 통과(열쇠 없음·틀림·깨짐·빈 값 모두 안내 화면). 이제 S18 매뉴얼·최종보고입니다.",
             "00:27 [하위] 명령: Check manual/report rendering at two widths",
             "00:28 [하위] bowen-expert 매뉴얼에 날글 마크다운 흔적이 있어 확인합니다.",
             "00:28 [하위] 명령: Find raw markdown in bowen manual",
@@ -46,7 +45,8 @@
             "00:29 [하위] 명령: Render manual PDF in browser",
             "00:30 [하위] 읽기: pdf_p1.png",
             "00:30 [하위] PDF 6쪽, 한글 정상. 이제 live.html을 휴대폰 폭·좁은 폭·엉뚱한 사용으로 봅니다.",
-            "00:30 [하위] 명령: Check live.html narrow widths and archive text"
+            "00:30 [하위] 명령: Check live.html narrow widths and archive text",
+            "00:30 [하위] 명령: Find expand controls"
           ]
         }
       }
