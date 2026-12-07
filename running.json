@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:25:37Z",
+    "heartbeat": "2026-12-07T19:25:41Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T19:25:34Z",
+          "last": "2026-12-07T19:25:41Z",
           "step": 29,
           "lines": [
             "04:24 명령: git log --all --oneline -- 'docs/verify/*31*' 'docs/verify/card31*' | head; git ls-tree -r --name-only origin/verify/card31 2>/dev/null | grep docs/v…",
