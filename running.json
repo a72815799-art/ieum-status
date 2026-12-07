@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:28:53Z",
+    "heartbeat": "2026-12-07T18:28:57Z",
     "cards": [
       {
         "no": 31,
@@ -9,9 +9,9 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: 총괄 우체통·작업대장에서 카드 31 관련 찾기",
-          "kind": "run",
-          "last": "2026-12-07T18:28:52Z",
+          "activity": "[하위] 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T18:28:54Z",
           "step": 37,
           "lines": [
             "03:25 [하위] 명령: REVIEW-live.md 앞부분 읽기",
