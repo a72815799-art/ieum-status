@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:39:02Z",
+    "heartbeat": "2026-12-07T14:39:06Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:38:55Z",
-          "step": 73,
+          "last": "2026-12-07T14:39:05Z",
+          "step": 74,
           "lines": []
         }
       },
@@ -24,10 +24,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T14:38:56Z",
-          "step": 92,
+          "last": "2026-12-07T14:39:06Z",
+          "step": 93,
           "lines": [
-            "23:33 명령: node -e 'const fs=require(\"fs\");const p=\"scripts/results-publish.mjs\";fs.writeFileSync(p,fs.readFileSync(p,\"utf8\").replace(\"\\u0000\",\"\\\\0\"))' && tr -d…",
             "23:33 명령: grep -n -a -P \"\\x00\" scripts/results-publish.mjs | cat -A | cut -c1-120; sed -n 86p scripts/results-publish.mjs | od -c | sed -n 3,6p",
             "23:34 명령: perl -pi -e 's/\\x00/\\\\0/g' scripts/results-publish.mjs && tr -d -c '\\000' < scripts/results-publish.mjs | wc -c && sed -n 86p scripts/results-publish…",
             "23:34 명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -0777 -pe 's/\\x00/\\\\0/g' scripts/results-publish.mjs > …",
@@ -46,7 +45,8 @@
             "23:36 명령: cd /c/projects/claude-settings && start=$(stat -c %Y .codex-runs/review3-prompt.txt); until [ -f .codex-runs/review3-out.md ] && [ $(stat -c %Y .code…",
             "23:38 명령: grep -n \"dryRun\\|STORE\\|localStorage\\|innerHTML\\|const lock\\|existsSync(path.join(dir\\|const dir = \" scripts/results-publish.mjs; grep -n \"dryRun\\|di…",
             "23:38 읽기: results-publish.mjs",
-            "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…"
+            "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
+            "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…"
           ]
         }
       }
