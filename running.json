@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:39:55Z",
+    "heartbeat": "2026-12-07T16:40:15Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git add docs/매뉴얼.pdf && git commit -qm \"카드 31: 매뉴얼 PDF 다시 만듦(기준 9 설명) Co-Authored-By: Claude Op…",
-          "kind": "run",
-          "last": "2026-12-07T16:39:52Z",
+          "activity": "현황판: 이번 차례에는 작업대장을 바꾸지 않았습니다(카드 31은 앞 차례에 이미 '진행 중'으로 push됨). 이 PC 세션에는 현황판 DB 도구도 없어서, 현황판은 PC 감시와…",
+          "kind": "say",
+          "last": "2026-12-07T16:40:13Z",
           "step": 101,
           "lines": [
-            "01:36 명령: node --test --test-name-pattern=\"S24 합격\" scripts/test/live-html.test.mjs 2>&1 | grep -A12 \"AssertionError\" | head -20",
-            "01:36 시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다.",
             "01:36 고치기: live-html.test.mjs",
             "01:36 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)\"",
             "01:38 시험 199/199 통과. 기록하고 커밋한 뒤 Codex 10회차를 부릅니다(판정 방식이 바뀐 수정이라 다시 확인받음).",
@@ -46,7 +44,9 @@
             "01:39 도구: ToolSearch",
             "01:39 명령: cd /c/projects/claude-settings/.codex-runs && until [ -s c31-r10-out.md ] || ! pgrep -f \"c31-r10\" >/dev/null 2>&1 && [ $(( $(date +%s) - $(stat -c %Y…",
             "01:39 Meanwhile, commit the regenerated manual PDF.",
-            "01:39 명령: git add docs/매뉴얼.pdf && git commit -qm \"카드 31: 매뉴얼 PDF 다시 만듦(기준 9 설명) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && for i in 1 2 3; do git pull -q --…"
+            "01:39 명령: git add docs/매뉴얼.pdf && git commit -qm \"카드 31: 매뉴얼 PDF 다시 만듦(기준 9 설명) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && for i in 1 2 3; do git pull -q --…",
+            "01:40 Codex 10회차 결과를 기다립니다(끝나면 알림이 옵니다).",
+            "01:40 현황판: 이번 차례에는 작업대장을 바꾸지 않았습니다(카드 31은 앞 차례에 이미 '진행 중'으로 push됨). 이 PC 세션에는 현황판 DB 도구도 없어서, 현황판은 PC 감시와 매시 현황판 중계가 작업대장을 보고 맞춥니다."
           ]
         }
       }
