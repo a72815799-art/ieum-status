@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:32:21Z",
+    "heartbeat": "2026-12-07T19:32:31Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Open public live.html and dump state",
+          "activity": "[하위] 명령: Check ledger columns and room parsing",
           "kind": "run",
-          "last": "2026-12-07T19:32:13Z",
-          "step": 48,
+          "last": "2026-12-07T19:32:31Z",
+          "step": 50,
           "lines": [
-            "04:29 [하위] DOM 내용을 글로 뽑아 판정하는 도구를 만듭니다.",
-            "04:29 [하위] 명령: Dump DOM text for main scenario",
-            "04:29 [하위] main 장면은 기대대로입니다. 나머지 시나리오의 핵심 글자를 뽑습니다.",
             "04:29 [하위] 명령: Dump key DOM text for boundary scenarios",
             "04:29 [하위] 명령: Test broken and empty json files",
             "04:30 [하위] 깨진 running.json은 빨간 띠 안내가 나오지만, 깨진 cards.json은 안내 없이 카드 목록이 비는 것을 발견했습니다(기록). 인터넷 끊김을 재현합니다.",
@@ -46,7 +43,10 @@
             "04:31 [하위] 공개 live.html이 저장소 본과 다릅니다. 차이를 봅니다.",
             "04:31 [하위] 명령: Diff public vs repo live.html",
             "04:31 [하위] 내용은 같습니다(줄바꿈 차이뿐). 실제 공개 live.html을 열어 기준 9를 실데이터로 봅니다.",
-            "04:32 [하위] 명령: Open public live.html and dump state"
+            "04:32 [하위] 명령: Open public live.html and dump state",
+            "04:32 [하위] 실제 공개 화면에서 카드 26·31의 프로젝트 이름이 `1208 0318`로 나옵니다. 원인을 찾습니다.",
+            "04:32 [하위] 명령: Inspect project field source",
+            "04:32 [하위] 명령: Check ledger columns and room parsing"
           ]
         }
       }
