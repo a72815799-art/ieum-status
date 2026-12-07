@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:02:36Z",
+    "heartbeat": "2026-12-07T15:02:46Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:02:13Z",
+          "last": "2026-12-07T15:02:43Z",
           "step": 99,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\tes…",
+          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"const BASE\\|function linkRow\" …",
           "kind": "run",
-          "last": "2026-12-07T15:02:36Z",
-          "step": 154,
+          "last": "2026-12-07T15:02:44Z",
+          "step": 155,
           "lines": [
-            "23:56 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/c31-review5-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-revie…",
-            "23:58 Codex가 \"원 지시문 57~60줄\"을 근거로 듭니다. 지시문이 그 사이 바뀌었는지 확인합니다.",
             "23:58 명령: git log --oneline -5 -- \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; wc -l \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; sed -n 40,80p \"전달메모/지시문/ieum-status-2-지금무엇을…",
             "23:59 명령: grep -n \"running-report\\|Exit(0)\\|Start-Sleep\\|끝:\" scripts/dev-watch-lib.ps1 | head -20",
             "23:59 읽기: dev-watch-lib.ps1",
@@ -46,7 +44,9 @@
             "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
             "00:01 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish 기준 7-4 — 상담 프로젝트는 잠긴 페이지도 없이 이름·끝난 날·PC 경로만, 다른 프로젝트는 PC 경로 칸', (t) => { const roo…",
             "00:01 명령: sed -i \"3s/import { webcrypto } from 'node:crypto';/import { createHash, webcrypto } from 'node:crypto';/\" scripts/test/results-publish.test.mjs && n…",
-            "00:01 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 2"
+            "00:01 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 2",
+            "00:02 이제 live.html에 PC 사본 경로·끝난 날·상담 보호 표시와 시험용 로컬 자료 읽기(`?src=local`)를 넣습니다.",
+            "00:02 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"const BASE\\|function linkRow\" -A3 live.html | head -12"
           ]
         }
       }
