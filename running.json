@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:08:39Z",
+    "heartbeat": "2026-12-07T15:08:46Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:08:34Z",
-          "step": 104,
+          "last": "2026-12-07T15:08:43Z",
+          "step": 105,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: 문서.?이음랩",
-          "kind": "find",
-          "last": "2026-12-07T15:08:38Z",
-          "step": 182,
+          "activity": "고치기: 매뉴얼.md",
+          "kind": "edit",
+          "last": "2026-12-07T15:08:46Z",
+          "step": 184,
           "lines": [
-            "00:06 명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -2; grep -n \"^## \\|^### \" scripts/REVIEW-live.md | tail -25; wc -l scripts/REVIEW-li…",
-            "00:06 명령: cd /c/projects/claude-settings && sed -n 1,30p scripts/REVIEW-live.md; sed -n 125,160p scripts/REVIEW-live.md; find / -maxdepth 4 -name \"c31-review5*…",
-            "00:07 4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다.",
             "00:07 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 5회차 (12/08 00:40, Codex 읽기 전용 · Claude가 고침) 먼저 바로잡음: 4회차에 \"7-2~7-5는 지시문에 없다\"고 적은 것은 **틀렸다**. 지시문 덧붙임 2(총괄 2…",
             "00:07 명령: sed -n 71,95p 전달메모/질문함/이음랩.md",
             "00:07 질문함에 Q-이음랩-1207-31-2 '스스로 정함' 카드를 덧붙입니다.",
@@ -46,7 +43,10 @@
             "00:08 역슬래시가 빠졌습니다(셸 escape 문제). Edit 도구로 고칩니다.",
             "00:08 고치기: README.md",
             "00:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…",
-            "00:08 찾기: 문서.?이음랩"
+            "00:08 찾기: 문서.?이음랩",
+            "00:08 고치기: README.md",
+            "00:08 고치기: 매뉴얼.md",
+            "00:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…"
           ]
         }
       }
