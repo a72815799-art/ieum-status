@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:27:42Z",
+    "heartbeat": "2026-12-07T14:27:56Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:27:17Z",
-          "step": 49,
+          "last": "2026-12-07T14:27:49Z",
+          "step": 50,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts…",
-          "kind": "run",
-          "last": "2026-12-07T14:27:42Z",
-          "step": 66,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:27:55Z",
+          "step": 67,
           "lines": [
-            "23:24 BOM 유지, 구문 오류 0. 이제 ieum-status 쪽을 올립니다.",
             "23:24 명령: cd /c/projects/ieum-status-dev && git add live.html .github/workflows/pages.yml && git commit -qm \"카드 31 기준 6·7·8: live.html 작업 중·기다림·자료실 구역(상태 칸 배지)…",
             "23:24 ↳ 오류: Exit code 1 warning: in the working copy of '.github/workflows/pages.yml', LF will be replaced by C…",
             "23:24 명령: cd /c/projects/ieum-status-dev && for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 2; done; git log --oneline -1; git status …",
@@ -46,7 +45,8 @@
             "23:27 도구: ToolSearch",
             "23:27 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/tests31b-out.md ] || ! pgrep -f \"codex\" >/dev/null 2>&1 && [ $(( $(date +%s) - $(stat -c %Y …",
             "23:27 기다리는 동안 매뉴얼 PDF를 다시 만듭니다.",
-            "23:27 명령: node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs'; import fs from 'node:fs'; fs.writeFileS…"
+            "23:27 명령: node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs'; import fs from 'node:fs'; fs.writeFileS…",
+            "23:27 명령: cd /c/projects/ieum-status-dev && git add docs/매뉴얼.pdf && git commit -qm \"매뉴얼 PDF 갱신 (카드 31 자료실·배지) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && for…"
           ]
         }
       }
