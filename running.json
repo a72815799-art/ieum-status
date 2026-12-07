@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:10:16Z",
+    "heartbeat": "2026-12-07T15:10:20Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:10:13Z",
-          "step": 193,
+          "activity": "고치기: results-publish.mjs",
+          "kind": "edit",
+          "last": "2026-12-07T15:10:18Z",
+          "step": 194,
           "lines": [
-            "00:08 고치기: README.md",
             "00:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…",
             "00:08 찾기: 문서.?이음랩",
             "00:08 고치기: README.md",
@@ -46,6 +45,7 @@
             "00:09 읽기: c31-review6-out.md",
             "00:09 Codex가 이전 미반영 지적 2개(5회차 2·3번)를 철회했고, 새 지적은 5개입니다. 모두 실제 문제로 보고, 코드를 열어 고칩니다.",
             "00:09 읽기: results-publish.mjs",
+            "00:10 고치기: results-publish.mjs",
             "00:10 고치기: results-publish.mjs"
           ]
         }
