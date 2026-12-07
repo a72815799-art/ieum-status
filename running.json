@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:26:47Z",
+    "heartbeat": "2026-12-07T15:26:57Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:26:19Z",
+          "last": "2026-12-07T15:26:49Z",
           "step": 127,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Find session flag",
+          "activity": "[하위] 명령: Open locked run page with key in fresh session",
           "kind": "run",
-          "last": "2026-12-07T15:26:46Z",
-          "step": 261,
+          "last": "2026-12-07T15:26:54Z",
+          "step": 262,
           "lines": [
-            "00:24 [하위] PowerShell 시험 25/25 통과(자체 실행 스크립트). 이제 공개 자료를 받습니다.",
             "00:24 [하위] 명령: Download public data files",
             "00:25 [하위] 명령: Inspect cards.json badge/section",
             "00:25 [하위] 명령: Read stateBadge function",
@@ -46,7 +45,8 @@
             "00:26 [하위] 명령: Check why 아이템발굴 not in results",
             "00:26 [하위] 잠긴 페이지(S17~S19)를 새 브라우저 세션에서 엽니다. 열쇠는 출력에서 가립니다.",
             "00:26 [하위] 명령: Check agent-browser session options",
-            "00:26 [하위] 명령: Find session flag"
+            "00:26 [하위] 명령: Find session flag",
+            "00:26 [하위] 명령: Open locked run page with key in fresh session"
           ]
         }
       }
