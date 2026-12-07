@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:16:26Z",
+    "heartbeat": "2026-12-07T15:16:46Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T15:16:23Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:16:46Z",
           "step": 116,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review7-out.md\" ] && break; sleep 10; done; ls -la \"$T…",
           "kind": "run",
-          "last": "2026-12-07T15:16:09Z",
+          "last": "2026-12-07T15:16:36Z",
           "step": 215,
           "lines": [
             "00:12 명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | sed -n 1,40p",
