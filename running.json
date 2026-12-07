@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:21:02Z",
+    "heartbeat": "2026-12-07T14:21:12Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser…",
           "kind": "run",
-          "last": "2026-12-07T14:21:01Z",
+          "last": "2026-12-07T14:21:05Z",
           "step": 28,
           "lines": [
             "23:16 명령: grep -n \"stateKind\" -A40 scripts/cards-export.mjs | head -60; curl -s \"https://a72815799-art.github.io/ieum-status/cards.json?t=$(date +%s)\" | node -…",
