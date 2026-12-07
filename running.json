@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:07:07Z",
+    "heartbeat": "2026-12-07T15:07:16Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:07:04Z",
-          "step": 103,
+          "last": "2026-12-07T15:07:14Z",
+          "step": 104,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && sed -n 1,30p scripts/REVIEW-live.md; sed -n 125,160p scripts/…",
-          "kind": "run",
-          "last": "2026-12-07T15:06:41Z",
+          "activity": "4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다.",
+          "kind": "say",
+          "last": "2026-12-07T15:07:14Z",
           "step": 172,
           "lines": [
-            "00:03 고치기: live.html",
             "00:03 Commit and publish real data (counsel-practice 페이지가 지워져야 함).",
             "00:03 명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7-5)와 Codex 5회차 — 상담 프로젝트는 이름·끝난 날·PC 경로만(페이지 안 만듦), re…",
             "00:03 상담 연습실 페이지는 지워지고 이름·PC 경로만 남았습니다. live.html을 로컬 자료로 확인합니다.",
@@ -46,7 +45,8 @@
             "00:06 명령: for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && echo ok && break; sleep 3; done; git log --oneline -1; git…",
             "00:06 올라갔습니다(b93779d). 이제 검토 기록에 5회차를 적습니다.",
             "00:06 명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -2; grep -n \"^## \\|^### \" scripts/REVIEW-live.md | tail -25; wc -l scripts/REVIEW-li…",
-            "00:06 명령: cd /c/projects/claude-settings && sed -n 1,30p scripts/REVIEW-live.md; sed -n 125,160p scripts/REVIEW-live.md; find / -maxdepth 4 -name \"c31-review5*…"
+            "00:06 명령: cd /c/projects/claude-settings && sed -n 1,30p scripts/REVIEW-live.md; sed -n 125,160p scripts/REVIEW-live.md; find / -maxdepth 4 -name \"c31-review5*…",
+            "00:07 4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다."
           ]
         }
       }
