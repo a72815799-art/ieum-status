@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:06:32Z",
+    "heartbeat": "2026-12-07T17:06:55Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:06:24Z",
+          "last": "2026-12-07T17:06:54Z",
           "step": 226,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: cd /c/projects/ieum-status-dev && echo \"key in public HEAD files: $(git grep -c -F -f /c/p…",
           "kind": "run",
-          "last": "2026-12-07T17:06:00Z",
+          "last": "2026-12-07T17:06:51Z",
           "step": 250,
           "lines": [
             "02:04 [하위] 도구: browser_navigate",
