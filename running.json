@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:39:20Z",
+    "heartbeat": "2026-12-07T16:39:24Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -rn \"매뉴얼.pdf\\|pdf\" /c/projects/claude-settings/scripts/REVIEW-live.md /c/projects/claude-s…",
+          "activity": "명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head",
           "kind": "run",
-          "last": "2026-12-07T16:39:19Z",
-          "step": 93,
+          "last": "2026-12-07T16:39:23Z",
+          "step": 94,
           "lines": [
-            "01:34 명령: cd /c/projects/claude-settings && node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|✖\" | head; node -e \" import('./script…",
             "01:34 cards-export.mjs의 `stateHead`는 같은 파일의 `stateKind`·`stateBadge`·`parseLedger`(card.head)가 씁니다. 지시: \"개발 진행해. (… 작업대장 카드 31번 …)\"",
             "01:34 고치기: cards-export.mjs",
             "01:34 명령: grep -n \"const head = \" scripts/cards-export.mjs; node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head",
@@ -46,7 +45,8 @@
             "01:39 명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && git status -sb | head -1 L=.codex-slots/ieum-status-dev…",
             "01:39 명령: cd /c/projects/ieum-status-dev && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done; git status -sb | head -1",
             "01:39 Codex 10회차가 도는 동안 매뉴얼 PDF를 다시 만듭니다.",
-            "01:39 명령: grep -rn \"매뉴얼.pdf\\|pdf\" /c/projects/claude-settings/scripts/REVIEW-live.md /c/projects/claude-settings/scripts/REVIEW-status.md 2>/dev/null | head -5…"
+            "01:39 명령: grep -rn \"매뉴얼.pdf\\|pdf\" /c/projects/claude-settings/scripts/REVIEW-live.md /c/projects/claude-settings/scripts/REVIEW-status.md 2>/dev/null | head -5…",
+            "01:39 명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head"
           ]
         }
       }
