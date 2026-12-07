@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:00:45Z",
+    "heartbeat": "2026-12-07T17:00:55Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: mkdir -p /c/tmp/v31/pub && cd /c/tmp/v31/pub && for f in running.json cards.json results.j…",
-          "kind": "run",
-          "last": "2026-12-07T17:00:45Z",
+          "activity": "[하위] 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T17:00:55Z",
           "step": 164,
           "lines": [
             "01:57 [하위] 명령: git status | head -5 && git log --oneline -5 && ls scripts | head -80 && ls docs/verify docs/verify/card31 2>/dev/null; ls scripts/test",
