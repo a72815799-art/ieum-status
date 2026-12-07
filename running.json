@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:10:02Z",
+    "heartbeat": "2026-12-07T15:10:09Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:10:00Z",
-          "step": 111,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T15:10:06Z",
+          "step": 112,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T15:10:01Z",
+          "last": "2026-12-07T15:10:07Z",
           "step": 192,
           "lines": [
             "00:08 역슬래시가 빠졌습니다(셸 escape 문제). Edit 도구로 고칩니다.",
