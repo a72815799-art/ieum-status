@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:31:07Z",
+    "heartbeat": "2026-12-07T15:31:11Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Read live.html logic",
+          "activity": "[하위] 명령: Prepare local copy folder",
           "kind": "run",
-          "last": "2026-12-07T15:31:05Z",
-          "step": 281,
+          "last": "2026-12-07T15:31:09Z",
+          "step": 282,
           "lines": [
-            "00:28 [하위] 명령: Find raw markdown lines in bowen manual",
             "00:28 [하위] 명령: Check how live.html and locked pages handle key",
             "00:29 [하위] 명령: Inspect key handling code",
             "00:29 [하위] 명령: Read lock page script",
@@ -46,7 +45,8 @@
             "00:30 [하위] 명령: Find expand controls",
             "00:30 [하위] 명령: Test expand double-click, persistence, rapid reload",
             "00:31 [하위] S3 통과. 로컬 사본(S8·S9·S12·S23)을 준비합니다.",
-            "00:31 [하위] 명령: Read live.html logic"
+            "00:31 [하위] 명령: Read live.html logic",
+            "00:31 [하위] 명령: Prepare local copy folder"
           ]
         }
       }
