@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:09:49Z",
+    "heartbeat": "2026-12-07T15:09:56Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-07T15:09:48Z",
-          "step": 108,
+          "last": "2026-12-07T15:09:55Z",
+          "step": 110,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review6-out.md\" ] && break; sleep 10; done; ls -la \"$T…",
-          "kind": "run",
-          "last": "2026-12-07T15:09:48Z",
-          "step": 190,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:09:55Z",
+          "step": 191,
           "lines": [
-            "00:08 (이 알림은 Codex를 띄운 명령이 끝났다는 뜻이고, Codex 자체는 아직 돌고 있습니다.) README와 매뉴얼을 고칩니다.",
             "00:08 명령: ls -la \"$TEMP\"/c31-review6-* 2>&1; cd /c/projects/ieum-status-dev && sed -n 81,92p README.md; sed -n 95,115p docs/매뉴얼.md",
             "00:08 명령: node -e \" const fs=require('fs'); let r=fs.readFileSync('README.md','utf8'); r=r.replace('{ srcHash, srcTime, updated, links:[','{ srcHash, srcTime, …",
             "00:08 역슬래시가 빠졌습니다(셸 escape 문제). Edit 도구로 고칩니다.",
@@ -46,7 +45,8 @@
             "00:09 Codex 검토가 진행 중입니다(기록이 늘고 있음). 그동안 검증팀 작업트리를 준비합니다.",
             "00:09 명령: cd /c/projects/claude-settings && git worktree list; ls /c/projects | grep -i verify; git branch -a | grep -i verify | head",
             "00:09 Codex 결과가 나오면 고칠 것이 생길 수 있어서, 작업트리는 수정 뒤에 만듭니다. Codex가 끝나기를 기다립니다.",
-            "00:09 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review6-out.md\" ] && break; sleep 10; done; ls -la \"$TEMP\"/c31-review6-*; tail -c 300 \"$TEMP/c31-review6-out…"
+            "00:09 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review6-out.md\" ] && break; sleep 10; done; ls -la \"$TEMP\"/c31-review6-*; tail -c 300 \"$TEMP/c31-review6-out…",
+            "00:09 읽기: c31-review6-out.md"
           ]
         }
       }
