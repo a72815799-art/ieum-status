@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:07:05Z",
+    "heartbeat": "2026-12-07T17:07:19Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cd /c/projects/claude-settings && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) …",
+          "activity": "[하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300",
           "kind": "run",
-          "last": "2026-12-07T17:07:02Z",
-          "step": 252,
+          "last": "2026-12-07T17:07:17Z",
+          "step": 254,
           "lines": [
-            "02:04 [하위] 도구: browser_take_screenshot",
-            "02:04 [하위] 도구: browser_navigate",
             "02:04 [하위] 도구: browser_evaluate",
             "02:04 [하위] 도구: browser_navigate",
             "02:04 [하위] 도구: browser_evaluate",
@@ -46,7 +44,9 @@
             "02:05 [하위] 명령: cd /c/projects/ieum-status-dev && git fetch -q; git ls-tree -r --name-only origin/main | grep -E \"^r/\" | sed 's#/[^/]*$##' | sort | uniq -c; ech…",
             "02:05 [하위] 명령: cd /c/projects/ieum-status-dev && echo \"key in public HEAD files: $(git grep -c -F -f /c/projects/card31-verify-1208/scripts/results-key.txt ori…",
             "02:06 [하위] 명령: cd /c/projects/claude-settings && git status --short | head; git pull -q --rebase && grep -n \"^| 99 \" 전달메모/작업대장.md",
-            "02:07 [하위] 명령: cd /c/projects/claude-settings && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 완료 |/| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | …"
+            "02:07 [하위] 명령: cd /c/projects/claude-settings && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 완료 |/| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | …",
+            "02:07 [하위] 쓰기: wait-card.mjs",
+            "02:07 [하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300"
           ]
         }
       }
