@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:17:30Z",
+    "heartbeat": "2026-12-07T15:17:37Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: results-publish.test.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T15:17:28Z",
-          "step": 224,
+          "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish — 원격 주소가 다른 복제본은 실패로 끝내고 손대지…",
+          "kind": "run",
+          "last": "2026-12-07T15:17:34Z",
+          "step": 225,
           "lines": [
-            "00:15 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …",
             "00:15 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 6회차 (12/08 00:10, Codex 읽기 전용 · Claude가 고침) 5회차 반영하지 않은 지적: 2번(완료 카드의 실행 신호)·3번(PC 개발실의 artifact 연동) **Code…",
             "00:15 Codex 7회차를 부릅니다.",
@@ -46,7 +45,8 @@
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
-            "00:17 고치기: results-publish.test.mjs"
+            "00:17 고치기: results-publish.test.mjs",
+            "00:17 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish — 원격 주소가 다른 복제본은 실패로 끝내고 손대지 않음(Codex 7회차 1번)', (t) => { const root = fixture(t); …"
           ]
         }
       }
