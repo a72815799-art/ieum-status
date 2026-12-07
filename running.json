@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:03:18Z",
+    "heartbeat": "2026-12-07T17:03:26Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:03:07Z",
+          "last": "2026-12-07T17:03:24Z",
           "step": 226,
           "lines": []
         }
@@ -22,15 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T17:03:17Z",
-          "step": 196,
+          "activity": "[하위] 도구: browser_evaluate",
+          "kind": "tool",
+          "last": "2026-12-07T17:03:24Z",
+          "step": 200,
           "lines": [
-            "02:02 [하위] 도구: browser_take_screenshot",
-            "02:02 [하위] 읽기: V2_main_1280.png",
-            "02:02 [하위] 도구: browser_resize",
-            "02:02 [하위] 도구: browser_evaluate",
             "02:02 [하위] Wait 11s to confirm the expanded state survives the 10-second reload, then capture.",
             "02:02 [하위] 명령: sleep 12; echo done",
             "02:02 [하위] 도구: browser_evaluate",
@@ -45,6 +41,10 @@
             "02:03 [하위] 도구: browser_evaluate",
             "02:03 [하위] 도구: browser_take_screenshot",
             "02:03 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site pc19",
+            "02:03 [하위] 도구: browser_navigate",
+            "02:03 [하위] 도구: browser_evaluate",
+            "02:03 [하위] 도구: browser_take_screenshot",
+            "02:03 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site pc21",
             "02:03 [하위] 도구: browser_navigate",
             "02:03 [하위] 도구: browser_evaluate"
           ]
