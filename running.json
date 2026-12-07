@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:56:41Z",
+    "heartbeat": "2026-12-07T16:56:45Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 12회차 (12/08 02:45, Codex 읽기 전용 · Claude가 고침) 11회차 반영 …",
           "kind": "run",
-          "last": "2026-12-07T16:56:39Z",
+          "last": "2026-12-07T16:56:43Z",
           "step": 146,
           "lines": [
             "01:51 읽기: live.html",
