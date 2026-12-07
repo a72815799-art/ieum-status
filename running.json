@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:56:26Z",
+    "heartbeat": "2026-12-07T14:56:36Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:56:02Z",
+          "last": "2026-12-07T14:56:32Z",
           "step": 84,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:56:26Z",
-          "step": 136,
+          "activity": "명령: printf '\\n### 5회차를 하는 이유\\n4회차에 실제 문제 5개를 고쳤고, 잠긴 페이지 스크립트(열쇠를 먼저 주소에서 지움)와 원본 해시(열쇠 지문)가 바뀌어 다시…",
+          "kind": "run",
+          "last": "2026-12-07T14:56:35Z",
+          "step": 137,
           "lines": [
-            "23:50 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; node --test scripts/test/ 2…",
-            "23:50 쓰기: fix4.mjs",
             "23:51 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; tr -d -c '\\000' < scripts/r…",
             "23:51 고쳤습니다. 이번 고침의 시험(열쇠 바뀌면 다시 올림, 그 밖 파일 이름 숨김, 오래된 브라우저에서도 열쇠가 주소에서 지워짐)을 더합니다.",
             "23:51 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('pickChanged — 열쇠 지문(salt)이 바뀌면 같은 원본도 다시 올림(Codex 4회차 4번)', (t) => { const root = fixture(…",
@@ -46,7 +44,9 @@
             "23:56 찾기: erify-sample",
             "23:56 명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8\"); s=s.replace(/이음랩[\\u000b]erify-sample/g, \"이음랩\"+Stri…",
             "23:56 찾기: verify-sample",
-            "23:56 명령: git log --oneline -2"
+            "23:56 명령: git log --oneline -2",
+            "23:56 4회차에 실제 문제 5개를 고쳤고 잠긴 페이지 스크립트·해시 방식이 바뀌어 5회차를 받습니다(이유 기록 후).",
+            "23:56 명령: printf '\\n### 5회차를 하는 이유\\n4회차에 실제 문제 5개를 고쳤고, 잠긴 페이지 스크립트(열쇠를 먼저 주소에서 지움)와 원본 해시(열쇠 지문)가 바뀌어 다시 확인받는다. 실제 문제 수 6→5로 줄고 있음.\\n' >> scripts/REVIEW-live.…"
           ]
         }
       }
