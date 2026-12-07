@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:31:42Z",
+    "heartbeat": "2026-12-07T14:32:02Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:31:26Z",
+          "last": "2026-12-07T14:31:52Z",
           "step": 61,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\tes…",
           "kind": "run",
-          "last": "2026-12-07T14:31:33Z",
+          "last": "2026-12-07T14:31:59Z",
           "step": 73,
           "lines": [
             "23:26 명령: cat > .codex-runs/tests31b-prompt.txt <<'EOF' 너는 시험 작성자다. 저장소 claude-settings의 작업대장 카드 31 '덧붙인 합격 기준 6·7·8'에 대한 자동 시험을 쓴다. 먼저 읽을 것: scripts/REVIEW-li…",
