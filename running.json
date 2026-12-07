@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:08:20Z",
+    "heartbeat": "2026-12-07T15:08:26Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"results.json\\|자료실\\|pcPath\\|pri…",
+          "activity": "명령: ls -la \"$TEMP\"/c31-review6-* 2>&1; cd /c/projects/ieum-status-dev && sed -n 81,92p README.md; s…",
           "kind": "run",
-          "last": "2026-12-07T15:08:19Z",
-          "step": 178,
+          "last": "2026-12-07T15:08:25Z",
+          "step": 179,
           "lines": [
-            "00:05 명령: agent-browser eval \"[...document.querySelectorAll('.row')].filter(r=>/counsel/i.test(r.innerText)).map(r=>r.closest('section')?.id+': '+r.innerText.r…",
-            "00:05 명령: agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browser open \"http://localhost:8766/live.html?src=local\" >/dev/null 2>&1; sleep 3; agent-b…",
             "00:05 명령: git add live.html && git commit -q -m \"카드 31: 자료실 줄에 끝난 날·PC 사본 경로, 상담 프로젝트는 보호 안내만(7-2·7-4), 로컬 확인용 ?src=local Co-Authored-By: Claude Opus 5.5 <[메일 …",
             "00:06 ↳ 오류: Exit code 1 To https://github.com/a72815799-art/ieum-status.git ! [rejected] HEAD -> main (fetch fi…",
             "00:06 Push가 계속 엇갈립니다(상태 파일이 자주 올라감). 몇 번 다시 시도합니다.",
@@ -46,7 +44,9 @@
             "00:08 Codex 자리가 1개 비어 있어 바로 씁니다.",
             "00:08 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock; touch $L; echo $L > /tmp/c31lock; O=$(cygpath -w \"$TEMP\")/c31-review6-out.md; G=$(cygpath -w \"$TEM…",
             "00:08 Codex가 도는 동안 공개 저장소 README와 매뉴얼에 5회차 변경(상담 프로젝트 보호, 끝난 날·PC 사본)을 반영합니다.",
-            "00:08 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"results.json\\|자료실\\|pcPath\\|private\" README.md docs/매뉴얼.md | head -30"
+            "00:08 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"results.json\\|자료실\\|pcPath\\|private\" README.md docs/매뉴얼.md | head -30",
+            "00:08 (이 알림은 Codex를 띄운 명령이 끝났다는 뜻이고, Codex 자체는 아직 돌고 있습니다.) README와 매뉴얼을 고칩니다.",
+            "00:08 명령: ls -la \"$TEMP\"/c31-review6-* 2>&1; cd /c/projects/ieum-status-dev && sed -n 81,92p README.md; sed -n 95,115p docs/매뉴얼.md"
           ]
         }
       }
