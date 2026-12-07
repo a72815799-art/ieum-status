@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:32:17Z",
+    "heartbeat": "2026-12-07T15:32:37Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Simulate network loss and recovery",
+          "activity": "[하위] 명령: Inspect ledger table format",
           "kind": "run",
-          "last": "2026-12-07T15:32:04Z",
-          "step": 286,
+          "last": "2026-12-07T15:32:35Z",
+          "step": 287,
           "lines": [
-            "00:29 [하위] 명령: Extract PDF text with pypdf",
-            "00:29 [하위] 명령: Render PDF page and list fonts",
             "00:29 [하위] 읽기: 매뉴얼.pdf",
             "00:29 [하위] ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
             "00:29 [하위] 명령: Render manual PDF in browser",
@@ -46,7 +44,9 @@
             "00:31 [하위] S8·S9 통과. S10·S11·S23을 로컬 사본으로 봅니다.",
             "00:31 [하위] 명령: Local test of old-launcher, two cards, counsel done",
             "00:31 [하위] S23 로컬 통과(링크 0, 보호 문구·끝난 날·PC 사본만). S12 인터넷 끊김을 봅니다.",
-            "00:32 [하위] 명령: Simulate network loss and recovery"
+            "00:32 [하위] 명령: Simulate network loss and recovery",
+            "00:32 [하위] S12 통과(안내 후 다시 읽어 복구). 이제 S15(완료 → 자료실 시간)를 잽니다. 작업대장 표 형식을 봅니다.",
+            "00:32 [하위] 명령: Inspect ledger table format"
           ]
         }
       }
