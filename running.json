@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:26:22Z",
+    "heartbeat": "2026-12-07T14:26:35Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:26:20Z",
-          "step": 43,
+          "activity": "찾는 중",
+          "kind": "find",
+          "last": "2026-12-07T14:26:33Z",
+          "step": 46,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:26:09Z",
-          "step": 57,
+          "activity": "명령: git add scripts/REVIEW-live.md && git commit -qm \"카드 31: 기준 6·7·8 계획·점검표·실측 Co-Authored-By: Cla…",
+          "kind": "run",
+          "last": "2026-12-07T14:26:32Z",
+          "step": 59,
           "lines": [
-            "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…",
-            "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/claude-settings && node scripts/cards-export.mjs 전달메모/작업대장.md $T/cards.json && curl -s https://a72815799-art…",
             "23:23 읽기: live1280.png",
             "23:23 화면이 기대대로 나옵니다(상태 칸 배지·자료실 자동 이동·링크 차례). 휴대폰 폭도 봅니다.",
             "23:23 명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localhost:8765/live.html >/dev/null 2>&1; sleep 3; agent-bro…",
@@ -46,7 +44,9 @@
             "23:24 명령: cd /c/projects/claude-settings && time node scripts/results-publish.mjs --print; sleep 60; curl -s \"https://a72815799-art.github.io/ieum-status/resul…",
             "23:25 공개 주소에 이미 올라가 있고(감시가 먼저 돌림), cards.json에도 새 칸이 보입니다. 공개 주소에서 열쇠로 여는 것까지 확인합니다.",
             "23:25 명령: K=$(tr -d '\\r\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browse…",
-            "23:26 명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(0,60)\" 2>&1|tail -1"
+            "23:26 명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(0,60)\" 2>&1|tail -1",
+            "23:26 명령: cd /c/projects/claude-settings && python - <<'EOF' p='scripts/REVIEW-live.md' s=open(p,encoding='utf-8').read() s=s.replace(\"## 구현(개발실 12/07)\",\"\"\"## …",
+            "23:26 명령: git add scripts/REVIEW-live.md && git commit -qm \"카드 31: 기준 6·7·8 계획·점검표·실측 Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && git pull -q --rebase && git…"
           ]
         }
       }
