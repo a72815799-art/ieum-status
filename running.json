@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:46:34Z",
+    "heartbeat": "2026-12-07T16:46:40Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:46:18Z",
-          "step": 208,
+          "last": "2026-12-07T16:46:40Z",
+          "step": 210,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i \"s/head: '완료', kind: 'done', badge: '완료', section: 'archive',/head: '완료', kind: 'done', …",
+          "activity": "명령: cd /c/projects/ieum-status-dev && grep -n \"pcStale\\|lastMove\\|function machineOf\\|isPaperRunnin…",
           "kind": "run",
-          "last": "2026-12-07T16:46:32Z",
-          "step": 108,
+          "last": "2026-12-07T16:46:39Z",
+          "step": 109,
           "lines": [
-            "01:39 도구: ToolSearch",
-            "01:39 도구: browser_run_code_unsafe",
             "01:39 명령: cd /c/projects/ieum-status-dev && wc -c docs/매뉴얼.md docs/매뉴얼.pdf; (pdftotext -enc UTF-8 docs/매뉴얼.pdf - 2>/dev/null | grep -m3 \"서류상\\|자동 보고\") || echo n…",
             "01:39 매뉴얼 PDF를 다시 만들었고 한글이 정상으로 나옵니다. 이제 Codex 10회차가 끝나기를 기다립니다.",
             "01:39 도구: ToolSearch",
@@ -46,7 +44,9 @@
             "01:46 Now the cards-export tests' expected values.",
             "01:46 읽기: cards-export.test.mjs",
             "01:46 고치기: cards-export.test.mjs",
-            "01:46 명령: sed -i \"s/head: '완료', kind: 'done', badge: '완료', section: 'archive',/head: '완료', kind: 'done', badge: '완료', section: 'archive', paperRunning: false,/…"
+            "01:46 명령: sed -i \"s/head: '완료', kind: 'done', badge: '완료', section: 'archive',/head: '완료', kind: 'done', badge: '완료', section: 'archive', paperRunning: false,/…",
+            "01:46 Now live.html: shared judge function (#2), takeover by another PC (#3), and the new cards.json shape (#1).",
+            "01:46 명령: cd /c/projects/ieum-status-dev && grep -n \"pcStale\\|lastMove\\|function machineOf\\|isPaperRunning\\|function paperBadge\\|lateRows\\|const last = \\|const…"
           ]
         }
       }
