@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:13:17Z",
+    "heartbeat": "2026-12-07T15:13:28Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-07T15:13:08Z",
-          "step": 114,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T15:13:22Z",
+          "step": 115,
           "lines": []
         }
       },
