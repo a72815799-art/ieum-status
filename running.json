@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:46:20Z",
+    "heartbeat": "2026-12-07T16:46:24Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "읽기: cards-export.test.mjs",
-          "kind": "read",
-          "last": "2026-12-07T16:46:20Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:46:23Z",
           "step": 106,
           "lines": [
             "01:39 명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head",
