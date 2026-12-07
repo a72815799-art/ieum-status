@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:30:10Z",
+    "heartbeat": "2026-12-07T16:30:14Z",
     "cards": [
       {
         "no": 26,
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "고치기: live.html",
           "kind": "edit",
-          "last": "2026-12-07T16:30:05Z",
-          "step": 41,
+          "last": "2026-12-07T16:30:13Z",
+          "step": 43,
           "lines": [
-            "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok|✖\" | head",
-            "01:28 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "01:28 고치기: cards-export.test.mjs",
             "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok\" | head",
             "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -A20 \"^not ok\\|✖\" | head -50",
@@ -46,6 +44,8 @@
             "01:29 읽기: live.html",
             "01:29 고치기: live.html",
             "01:29 읽기: live.html",
+            "01:30 고치기: live.html",
+            "01:30 고치기: live.html",
             "01:30 고치기: live.html"
           ]
         }
