@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:02:15Z",
+    "heartbeat": "2026-12-07T17:02:25Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-07T17:02:09Z",
-          "step": 222,
+          "activity": "하위 세션 실행 중",
+          "kind": "agent",
+          "last": "2026-12-07T17:02:24Z",
+          "step": 223,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 도구: browser_evaluate",
-          "kind": "tool",
-          "last": "2026-12-07T17:02:14Z",
-          "step": 177,
+          "activity": "[하위] 읽기: V2_main_1280.png",
+          "kind": "read",
+          "last": "2026-12-07T17:02:23Z",
+          "step": 179,
           "lines": [
-            "01:59 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^(ℹ|✔|✖|#)\" | head -30; head -3…",
-            "01:59 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 8",
             "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
             "02:00 [하위] 읽기: live.html",
             "02:00 [하위] 명령: sed -n 1,169p scripts/cards-export.mjs",
@@ -46,7 +44,9 @@
             "02:02 [하위] 도구: ToolSearch",
             "02:02 [하위] 도구: browser_resize",
             "02:02 [하위] 도구: browser_navigate",
-            "02:02 [하위] 도구: browser_evaluate"
+            "02:02 [하위] 도구: browser_evaluate",
+            "02:02 [하위] 도구: browser_take_screenshot",
+            "02:02 [하위] 읽기: V2_main_1280.png"
           ]
         }
       }
