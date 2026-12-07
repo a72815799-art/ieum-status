@@ -1,11 +1,20 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:23:22Z",
+    "heartbeat": "2026-12-07T17:23:26Z",
     "cards": [
       {
         "no": 26,
-        "since": "2026-12-07T17:23:11Z"
+        "since": "2026-12-07T17:23:11Z",
+        "live": {
+          "project": "bowen-expert",
+          "private": true,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T17:23:26Z",
+          "step": 0,
+          "lines": []
+        }
       }
     ]
   }
