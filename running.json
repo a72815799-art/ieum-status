@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:59:46Z",
+    "heartbeat": "2026-12-07T14:59:50Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch-lib.ps1",
-          "kind": "edit",
-          "last": "2026-12-07T14:59:44Z",
-          "step": 146,
+          "activity": "읽기: results-publish.mjs",
+          "kind": "read",
+          "last": "2026-12-07T14:59:48Z",
+          "step": 147,
           "lines": [
-            "23:56 역슬래시가 깨졌습니다. Edit 도구로 고칩니다.",
-            "23:56 찾기: erify-sample",
             "23:56 명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8\"); s=s.replace(/이음랩[\\u000b]erify-sample/g, \"이음랩\"+Stri…",
             "23:56 찾기: verify-sample",
             "23:56 명령: git log --oneline -2",
@@ -46,7 +44,9 @@
             "23:59 고치기: dev-watch-lib.ps1",
             "23:59 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
             "23:59 찾기: RunnerTemplate",
-            "23:59 고치기: dev-watch-lib.ps1"
+            "23:59 고치기: dev-watch-lib.ps1",
+            "23:59 Now results-publish: 상담 프로젝트 처리, PC 경로 칸, 빠른 길 고침.",
+            "23:59 읽기: results-publish.mjs"
           ]
         }
       }
