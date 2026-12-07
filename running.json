@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:38:43Z",
+    "heartbeat": "2026-12-07T16:38:48Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:38:37Z",
+          "last": "2026-12-07T16:38:48Z",
           "step": 204,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 9회차 (12/08 01:45, Codex 읽기 전용 · Claude가 고침) — 기준 9 첫 …",
           "kind": "run",
-          "last": "2026-12-07T16:38:42Z",
+          "last": "2026-12-07T16:38:46Z",
           "step": 90,
           "lines": [
             "01:34 고치기: cards-export.mjs",
