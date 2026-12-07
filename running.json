@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:32:12Z",
+    "heartbeat": "2026-12-07T14:32:16Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 시험 작성 2 (12/07 23:30, Codex workspace-write · Claude가…",
+          "activity": "명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(…",
           "kind": "run",
-          "last": "2026-12-07T14:32:11Z",
-          "step": 74,
+          "last": "2026-12-07T14:32:16Z",
+          "step": 75,
           "lines": [
-            "23:26 Codex가 시험을 쓰는 동안(그동안 claude-settings 파일은 건드리지 않음) ieum-status 설명서를 고칩니다.",
-            "23:27 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && cat >> README.md <<'EOF' ### cards.json의 `badge`·`section` — 배지와 구역(2026-12-07, 카드 31 기준 6·…",
             "23:27 명령: cat docs/매뉴얼.md; ls docs/progress",
             "23:27 명령: cat >> docs/매뉴얼.md <<'EOF' --- # 자료실과 배지 — 보는 법 (2026-12-07, 작업대장 카드 31 덧붙임) ## 한 줄 요약 카드가 **'완료'가 되면 저절로 '자료실'로 내려가고**, 자료실 항목에서 **실행 → 매뉴얼 → 최종보고**…",
             "23:27 도구: ToolSearch",
@@ -46,7 +44,9 @@
             "23:30 명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" const k = readFileSync(file, 'utf8').trim(); const…",
             "23:31 전부 통과(171/171). PowerShell 감시 시험도 돌립니다.",
             "23:31 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 4",
-            "23:32 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 시험 작성 2 (12/07 23:30, Codex workspace-write · Claude가 확인) - Codex가 시험 30개 추가: `scripts/test/md-lite.test.mj…"
+            "23:32 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 시험 작성 2 (12/07 23:30, Codex workspace-write · Claude가 확인) - Codex가 시험 30개 추가: `scripts/test/md-lite.test.mj…",
+            "23:32 잠긴 페이지 모양이 바뀌어도 원본이 그대로면 다시 올리지 않는 틈이 있어, 해시에 페이지 판 번호를 넣습니다.",
+            "23:32 명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"const iso = (d) =>\",\"// 잠긴 페이지·문서 화면의 판. 바꾸면 원본이 그대로여…"
           ]
         }
       }
