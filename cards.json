@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T16:39:01Z",
+  "generatedAt": "2026-12-07T16:49:17Z",
   "source": {
-    "commit": "4b1ee2a95ea5a3e27f32565a761b26aa4f7a1ab1",
-    "committedAt": "2026-12-07T16:38:49Z"
+    "commit": "6688a114a28945d782fc1e71edea522fc346bc46",
+    "committedAt": "2026-12-07T16:49:04Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -26,7 +26,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 2,
@@ -41,7 +42,8 @@
       "head": "성화 답 필요",
       "kind": "needs_answer",
       "badge": "성화 답 필요",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 3,
@@ -56,7 +58,8 @@
       "head": "완료 12/07 15:35",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 4,
@@ -71,7 +74,8 @@
       "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 5,
@@ -86,7 +90,8 @@
       "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 6,
@@ -101,7 +106,8 @@
       "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 7,
@@ -116,7 +122,8 @@
       "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 8,
@@ -131,7 +138,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 9,
@@ -146,7 +154,8 @@
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 12,
@@ -161,7 +170,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 13,
@@ -176,7 +186,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 14,
@@ -191,7 +202,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 16,
@@ -206,7 +218,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 17,
@@ -221,7 +234,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 15,
@@ -236,7 +250,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 20,
@@ -251,7 +266,8 @@
       "head": "총괄 차례",
       "kind": "other",
       "badge": "총괄 차례",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 22,
@@ -265,8 +281,9 @@
       "room": "-",
       "head": "진행 중",
       "kind": "running",
-      "badge": "작업 중",
-      "section": "work"
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     },
     {
       "no": 18,
@@ -281,7 +298,8 @@
       "head": "총괄 차례",
       "kind": "other",
       "badge": "총괄 차례",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 19,
@@ -296,7 +314,8 @@
       "head": "중단",
       "kind": "other",
       "badge": "중단",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 11,
@@ -310,8 +329,9 @@
       "room": "",
       "head": "진행 중",
       "kind": "running",
-      "badge": "작업 중",
-      "section": "work"
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     },
     {
       "no": 10,
@@ -325,8 +345,9 @@
       "room": "-",
       "head": "진행 중",
       "kind": "running",
-      "badge": "작업 중",
-      "section": "work"
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     },
     {
       "no": 21,
@@ -341,7 +362,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 23,
@@ -355,8 +377,9 @@
       "room": "-",
       "head": "진행 중",
       "kind": "running",
-      "badge": "작업 중",
-      "section": "work"
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     },
     {
       "no": 24,
@@ -371,7 +394,8 @@
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 25,
@@ -386,7 +410,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 26,
@@ -400,8 +425,9 @@
       "room": "bowen-expert",
       "head": "진행 중",
       "kind": "running",
-      "badge": "작업 중",
-      "section": "work"
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     },
     {
       "no": 27,
@@ -416,7 +442,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 28,
@@ -431,7 +458,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 29,
@@ -446,7 +474,8 @@
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 30,
@@ -461,7 +490,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 31,
@@ -475,8 +505,9 @@
       "room": "-",
       "head": "진행 중",
       "kind": "running",
-      "badge": "작업 중",
-      "section": "work"
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     },
     {
       "no": 32,
@@ -491,7 +522,8 @@
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
-      "section": "wait"
+      "section": "wait",
+      "paperRunning": false
     },
     {
       "no": 99,
@@ -506,7 +538,8 @@
       "head": "완료",
       "kind": "done",
       "badge": "완료",
-      "section": "archive"
+      "section": "archive",
+      "paperRunning": false
     }
   ]
 }
