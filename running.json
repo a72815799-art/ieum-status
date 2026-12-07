@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:31:40Z",
+    "heartbeat": "2026-12-07T16:31:44Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T16:31:39Z",
+          "last": "2026-12-07T16:31:42Z",
           "step": 196,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && g…",
+          "activity": "명령: mkdir -p .codex-slots && find .codex-slots -name '*.lock' -mmin +40 -delete; ls .codex-slots; s…",
           "kind": "run",
-          "last": "2026-12-07T16:31:39Z",
-          "step": 57,
+          "last": "2026-12-07T16:31:43Z",
+          "step": 58,
           "lines": [
-            "01:29 읽기: live.html",
-            "01:30 고치기: live.html",
             "01:30 고치기: live.html",
             "01:30 고치기: live.html",
             "01:30 고치기: live.html",
@@ -46,7 +44,9 @@
             "01:31 읽기: S24_390.png",
             "01:31 화면이 의도대로 나옵니다(390폭, 가로 넘침 없음). 커밋하고 올립니다.",
             "01:31 명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"카드 31 기준 9: '작업 중'은 PC 자동 기록으로만 — 서류만 진행 중이면 대기+⚠, 기계만 돌면 서류와 다름, 맨 위 자동 보고 N분…",
-            "01:31 명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && git status -sb | head -1"
+            "01:31 명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && git status -sb | head -1",
+            "01:31 둘 다 올라갔습니다. 기준 9 수정은 동작이 바뀐 것이라 Codex 검토(9회차)를 받습니다.",
+            "01:31 명령: mkdir -p .codex-slots && find .codex-slots -name '*.lock' -mmin +40 -delete; ls .codex-slots; sed -n 1,60p Codex지시문틀.md | head -60"
           ]
         }
       }
