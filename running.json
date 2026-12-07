@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:07:20Z",
+    "heartbeat": "2026-12-07T15:07:36Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다.",
+          "activity": "질문함에 Q-이음랩-1207-31-2 '스스로 정함' 카드를 덧붙입니다.",
           "kind": "say",
-          "last": "2026-12-07T15:07:14Z",
-          "step": 172,
+          "last": "2026-12-07T15:07:34Z",
+          "step": 174,
           "lines": [
-            "00:03 Commit and publish real data (counsel-practice 페이지가 지워져야 함).",
-            "00:03 명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7-5)와 Codex 5회차 — 상담 프로젝트는 이름·끝난 날·PC 경로만(페이지 안 만듦), re…",
-            "00:03 상담 연습실 페이지는 지워지고 이름·PC 경로만 남았습니다. live.html을 로컬 자료로 확인합니다.",
             "00:03 명령: T=/tmp/tmp.SRmmu8nanV/st; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects/ieum-status-results/results.json $T/results.json; rm …",
             "00:03 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "00:05 명령: T=/tmp/tmp.SRmmu8nanV/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects/ieum-status-results/results.json $T/resu…",
@@ -46,7 +43,10 @@
             "00:06 올라갔습니다(b93779d). 이제 검토 기록에 5회차를 적습니다.",
             "00:06 명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -2; grep -n \"^## \\|^### \" scripts/REVIEW-live.md | tail -25; wc -l scripts/REVIEW-li…",
             "00:06 명령: cd /c/projects/claude-settings && sed -n 1,30p scripts/REVIEW-live.md; sed -n 125,160p scripts/REVIEW-live.md; find / -maxdepth 4 -name \"c31-review5*…",
-            "00:07 4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다."
+            "00:07 4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다.",
+            "00:07 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 5회차 (12/08 00:40, Codex 읽기 전용 · Claude가 고침) 먼저 바로잡음: 4회차에 \"7-2~7-5는 지시문에 없다\"고 적은 것은 **틀렸다**. 지시문 덧붙임 2(총괄 2…",
+            "00:07 명령: sed -n 71,95p 전달메모/질문함/이음랩.md",
+            "00:07 질문함에 Q-이음랩-1207-31-2 '스스로 정함' 카드를 덧붙입니다."
           ]
         }
       }
