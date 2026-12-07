@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:15Z",
+    "heartbeat": "2026-12-07T17:01:25Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(J…",
+          "activity": "[하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30",
           "kind": "run",
-          "last": "2026-12-07T17:01:14Z",
-          "step": 168,
+          "last": "2026-12-07T17:01:19Z",
+          "step": 169,
           "lines": [
-            "01:57 고치기: 최종보고.md",
             "01:57 [하위] 명령: sed -n 1,72p scripts/REVIEW-live.md; sed -n 131,142p scripts/REVIEW-live.md; sed -n 224,244p scripts/REVIEW-live.md",
             "01:57 고치기: 최종보고.md",
             "01:58 [하위] Step ①: 시험부터 돌립니다.",
@@ -46,7 +45,8 @@
             "02:00 [하위] 명령: sed -n 1,182p scripts/live-format.mjs",
             "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…",
             "02:01 [하위] ↳ 오류: Exit code 1 94402e0 카드 31: Codex 12회차 — 미래 시각을 기록 고르기·글자에서도 거름, 시험 3개. 검토 마침 0185967 카드 31: Codex 1…",
-            "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\""
+            "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\"",
+            "02:01 [하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30"
           ]
         }
       }
