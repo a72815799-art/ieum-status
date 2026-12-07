@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:20:57Z",
+    "heartbeat": "2026-12-07T14:21:02Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s …",
+          "activity": "명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser…",
           "kind": "run",
-          "last": "2026-12-07T14:20:55Z",
-          "step": 27,
+          "last": "2026-12-07T14:21:01Z",
+          "step": 28,
           "lines": [
-            "23:16 명령: sed -n '20,24p' 공통규칙.md | cut -c1-900; sed -n '70,76p' 관제탑지침/도구지도.md | cut -c1-600; grep -n \"kind\\|function classify\" scripts/cards-export.mjs | head…",
             "23:16 명령: grep -n \"stateKind\" -A40 scripts/cards-export.mjs | head -60; curl -s \"https://a72815799-art.github.io/ieum-status/cards.json?t=$(date +%s)\" | node -…",
             "23:17 기준 6~8은 현황판 화면(총괄 artifact)과 결과물 공개 방법이 걸려 있어 구조를 먼저 봅니다.",
             "23:17 명령: gh repo view --json visibility -q .visibility; ls scripts/test; ls package.json node_modules 2>&1 | head -3; wc -l /c/projects/ieum-status/live.html …",
@@ -46,7 +45,8 @@
             "23:20 열쇠 파일을 만들고, 임시 폴더에서 실제 결과물로 한 번 만들어 봅니다.",
             "23:20 명령: node -e 'require(\"fs\").writeFileSync(\"scripts/results-key.txt\", require(\"crypto\").randomBytes(32).toString(\"base64url\")+\"\\n\")' && T=$(mktemp -d) && g…",
             "23:20 만들어졌습니다. 이제 브라우저로 실제로 열리는지(열쇠 있을 때·없을 때) 확인합니다.",
-            "23:20 명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:8765…"
+            "23:20 명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:8765…",
+            "23:21 명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser open \"http://localhost:8765/r/psych-report/run.html#k…"
           ]
         }
       }
