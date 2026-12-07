@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:09:46Z",
+    "heartbeat": "2026-12-07T15:09:49Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:09:44Z",
-          "step": 107,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-07T15:09:48Z",
+          "step": 108,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review6-out.md\" ] && break; sleep 10; done; ls -la \"$T…",
           "kind": "run",
-          "last": "2026-12-07T15:09:40Z",
+          "last": "2026-12-07T15:09:48Z",
           "step": 190,
           "lines": [
             "00:08 (이 알림은 Codex를 띄운 명령이 끝났다는 뜻이고, Codex 자체는 아직 돌고 있습니다.) README와 매뉴얼을 고칩니다.",
