@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:38:07Z",
+    "heartbeat": "2026-12-07T14:38:12Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && start=$(stat -c %Y .codex-runs/review3-prompt.txt); until [ -…",
-          "kind": "run",
-          "last": "2026-12-07T14:37:50Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:38:12Z",
           "step": 89,
           "lines": [
             "23:32 명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"const iso = (d) =>\",\"// 잠긴 페이지·문서 화면의 판. 바꾸면 원본이 그대로여…",
