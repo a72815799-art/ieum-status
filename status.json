@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
-    "project": "bowen-expert-verify",
-    "at": "2026-12-07T18:29:57Z"
+    "state": "work",
+    "stage": "검증",
+    "project": "ieum-status",
+    "at": "2026-12-07T19:24:36Z"
   },
   {
     "id": "fd",
