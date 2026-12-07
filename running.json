@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:59:41Z",
+    "heartbeat": "2026-12-07T16:59:55Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:59:38Z",
+          "last": "2026-12-07T16:59:54Z",
           "step": 220,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --t…",
-          "kind": "run",
-          "last": "2026-12-07T16:59:20Z",
+          "activity": "[하위] 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:59:54Z",
           "step": 159,
           "lines": [
             "01:55 명령: cd /c/projects/claude-settings && node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head",
