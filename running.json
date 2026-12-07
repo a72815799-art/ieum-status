@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:05:45Z",
+    "heartbeat": "2026-12-07T17:05:55Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:05:24Z",
+          "last": "2026-12-07T17:05:54Z",
           "step": 226,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cd /c/projects/ieum-status-dev && git fetch -q; git ls-tree -r --name-only origin/main | g…",
-          "kind": "run",
-          "last": "2026-12-07T17:05:44Z",
+          "activity": "[하위] 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T17:05:52Z",
           "step": 249,
           "lines": [
             "02:04 [하위] 명령: cd /c/tmp/v31/site && for d in broken empty missing; do mkdir -p $d; cp live.html results.json cards.json $d/; done; printf '{\"pc\": broke' > bro…",
