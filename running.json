@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:50:52Z",
+    "heartbeat": "2026-12-07T14:51:06Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:50:36Z",
-          "step": 81,
+          "last": "2026-12-07T14:51:05Z",
+          "step": 82,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:50:52Z",
-          "step": 121,
+          "activity": "명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" sc…",
+          "kind": "run",
+          "last": "2026-12-07T14:51:04Z",
+          "step": 123,
           "lines": [
-            "23:43 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/매뉴얼.md'; s=open(p,encoding='utf-8').read() s=s.replace…",
-            "23:44 명령: git fetch -q && git status -sb | head -1; git branch -r --contains e4d9545 2>/dev/null || (git pull -q --rebase && git push -q; git status -sb|head -…",
             "23:44 올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다.",
             "23:44 명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 문제 6개를 고쳤고, 그중 열쇠 저장 방식(기기에 저장 안 함)·자료실 전용 복제본·실패 시 되돌…",
             "23:44 4회차 검토를 기다립니다.",
@@ -46,7 +44,9 @@
             "23:50 메모리 규칙대로(역슬래시 든 수정은 도구로) 스크립트를 Write 도구로 다시 씁니다.",
             "23:50 쓰기: fix4.mjs",
             "23:50 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #4 this session) First creation of C:\\User…",
-            "23:50 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; node --test scripts/test/ 2…"
+            "23:50 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; node --test scripts/test/ 2…",
+            "23:50 쓰기: fix4.mjs",
+            "23:51 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; tr -d -c '\\000' < scripts/r…"
           ]
         }
       }
