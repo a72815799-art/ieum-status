@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:15:26Z",
+    "heartbeat": "2026-12-07T15:15:30Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8…",
           "kind": "run",
-          "last": "2026-12-07T15:15:25Z",
+          "last": "2026-12-07T15:15:26Z",
           "step": 210,
           "lines": [
             "00:10 고치기: results-publish.mjs",
