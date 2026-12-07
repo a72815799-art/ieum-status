@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:24:14Z",
+    "heartbeat": "2026-12-07T16:24:20Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:23:55Z",
+          "last": "2026-12-07T16:24:17Z",
           "step": 184,
           "lines": []
         }
@@ -22,10 +22,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git log --oneline -8 -- scripts/ ; git log -3 --stat --format='%h %ad %s' --date=format:'%m/%d …",
+          "activity": "명령: wc -l scripts/REVIEW-live.md; head -60 scripts/REVIEW-live.md; echo ----; tail -40 scripts/REVI…",
           "kind": "run",
-          "last": "2026-12-07T16:24:11Z",
-          "step": 8,
+          "last": "2026-12-07T16:24:18Z",
+          "step": 9,
           "lines": [
             "01:23 세션 시작 (모델 claude-opus-5-5)",
             "01:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
@@ -38,7 +38,8 @@
             "01:24 명령: cd /c/projects/ieum-status-dev && git status -sb | head; git log --oneline -25; ls; cat docs/handoff.md 2>/dev/null | head -80",
             "01:24 명령: cd /c/projects/claude-settings && git log --oneline --all -i --grep=\"31\" | head -30; git branch -a | head -30; ls scripts | head -80",
             "01:24 카드 31은 이미 Codex 8회차까지 끝났고, 그 뒤에 합격 기준 9가 추가됐습니다. 지금 남은 일이 무엇인지 기록을 확인하는 중입니다.",
-            "01:24 명령: git log --oneline -8 -- scripts/ ; git log -3 --stat --format='%h %ad %s' --date=format:'%m/%d %H:%M' dc58412 | head -30; ls docs 2>/dev/null; grep -…"
+            "01:24 명령: git log --oneline -8 -- scripts/ ; git log -3 --stat --format='%h %ad %s' --date=format:'%m/%d %H:%M' dc58412 | head -30; ls docs 2>/dev/null; grep -…",
+            "01:24 명령: wc -l scripts/REVIEW-live.md; head -60 scripts/REVIEW-live.md; echo ----; tail -40 scripts/REVIEW-live.md; git log -1 --format=%ad verify/card31; git…"
           ]
         }
       }
