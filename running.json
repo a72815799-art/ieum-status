@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:35:26Z",
+    "heartbeat": "2026-12-07T19:35:31Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:35:25Z",
+          "last": "2026-12-07T19:35:28Z",
           "step": 34,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Test hidden powershell window visibility",
           "kind": "run",
-          "last": "2026-12-07T19:35:14Z",
+          "last": "2026-12-07T19:35:29Z",
           "step": 65,
           "lines": [
             "04:32 [하위] 실제 공개 화면에서 카드 26·31의 프로젝트 이름이 `1208 0318`로 나옵니다. 원인을 찾습니다.",
