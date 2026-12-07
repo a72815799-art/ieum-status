@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:01:21Z",
+    "heartbeat": "2026-12-07T15:01:42Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:01:14Z",
-          "step": 97,
+          "last": "2026-12-07T15:01:29Z",
+          "step": 98,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: sed -i \"3s/import { webcrypto } from 'node:crypto';/import { createHash, webcrypto } from 'node…",
           "kind": "run",
-          "last": "2026-12-07T15:01:13Z",
+          "last": "2026-12-07T15:01:40Z",
           "step": 153,
           "lines": [
             "23:56 Codex 5회차를 기다립니다.",
