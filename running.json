@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:28:41Z",
+    "heartbeat": "2026-12-07T19:29:11Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:28:36Z",
+          "last": "2026-12-07T19:29:06Z",
           "step": 22,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Capture all scenarios at 1280 and 390",
+          "activity": "[하위] 명령: Dump DOM text for main scenario",
           "kind": "run",
-          "last": "2026-12-07T19:27:50Z",
-          "step": 37,
+          "last": "2026-12-07T19:29:10Z",
+          "step": 38,
           "lines": [
-            "04:25 [하위] 명령: Read prior attempt outputs",
-            "04:25 검증팀이 독립 검증을 하고 있습니다. 끝나면 결과를 받아 카드 상태를 정리하겠습니다.",
             "04:25 [하위] 시험을 먼저 돌립니다. 동시에 보고서 뼈대를 만들 준비를 합니다.",
             "04:25 명령: cd /c/projects/claude-settings && ls scripts | grep -i -E \"relay|중계|board|db|cards\" ; grep -rn -l \"현황판 중계\" 공통규칙*.md 2>/dev/null | head -3",
             "04:25 [하위] 명령: Run node test suite",
@@ -46,7 +44,9 @@
             "04:27 [하위] 읽기: live.html",
             "04:27 [하위] 로컬 서버를 띄우고 화면 장면을 찍습니다.",
             "04:27 [하위] 명령: Serve local site copy",
-            "04:27 [하위] 명령: Capture all scenarios at 1280 and 390"
+            "04:27 [하위] 명령: Capture all scenarios at 1280 and 390",
+            "04:29 [하위] DOM 내용을 글로 뽑아 판정하는 도구를 만듭니다.",
+            "04:29 [하위] 명령: Dump DOM text for main scenario"
           ]
         }
       }
