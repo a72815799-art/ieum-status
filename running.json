@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:12:06Z",
+    "heartbeat": "2026-12-07T15:12:26Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:11:47Z",
+          "last": "2026-12-07T15:12:17Z",
           "step": 114,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^# (tests|pass|fail)|^not ok|✖\" | head -20",
+          "activity": "명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | sed -n 1,…",
           "kind": "run",
-          "last": "2026-12-07T15:12:04Z",
-          "step": 200,
+          "last": "2026-12-07T15:12:26Z",
+          "step": 202,
           "lines": [
-            "00:09 읽기: 매뉴얼.pdf",
-            "00:09 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
             "00:09 명령: agent-browser eval \"document.body.innerText.includes('보호됨')+' '+document.fonts.check('16px \\\"Malgun Gothic\\\"')\" 2>&1|tail -1; agent-browser screensho…",
             "00:09 Codex 검토가 진행 중입니다(기록이 늘고 있음). 그동안 검증팀 작업트리를 준비합니다.",
             "00:09 명령: cd /c/projects/claude-settings && git worktree list; ls /c/projects | grep -i verify; git branch -a | grep -i verify | head",
@@ -46,7 +44,9 @@
             "00:10 명령: sed -n 1,14p scripts/test/results-publish.test.mjs; sed -n 181,205p scripts/test/results-publish.test.mjs",
             "00:10 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' function seedRemote(root) { const remote = path.join(root, 'remote.git'); const seed = path.join…",
             "00:11 시험을 돌립니다.",
-            "00:11 명령: node --test scripts/test/ 2>&1 | grep -E \"^# (tests|pass|fail)|^not ok|✖\" | head -20"
+            "00:11 명령: node --test scripts/test/ 2>&1 | grep -E \"^# (tests|pass|fail)|^not ok|✖\" | head -20",
+            "00:12 명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | grep -A15 \"not ok\" | head -30",
+            "00:12 명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | sed -n 1,40p"
           ]
         }
       }
