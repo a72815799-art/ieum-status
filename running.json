@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:39:06Z",
+    "heartbeat": "2026-12-07T14:39:12Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:39:05Z",
+          "last": "2026-12-07T14:39:08Z",
           "step": 74,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:39:06Z",
+          "activity": "이제 md-lite 8번(링크 글 안 코드)을 고칩니다.",
+          "kind": "say",
+          "last": "2026-12-07T14:39:07Z",
           "step": 93,
           "lines": [
-            "23:33 명령: grep -n -a -P \"\\x00\" scripts/results-publish.mjs | cat -A | cut -c1-120; sed -n 86p scripts/results-publish.mjs | od -c | sed -n 3,6p",
             "23:34 명령: perl -pi -e 's/\\x00/\\\\0/g' scripts/results-publish.mjs && tr -d -c '\\000' < scripts/results-publish.mjs | wc -c && sed -n 86p scripts/results-publish…",
             "23:34 명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -0777 -pe 's/\\x00/\\\\0/g' scripts/results-publish.mjs > …",
             "23:34 명령: python -c \" p='scripts/results-publish.mjs' b=open(p,'rb').read() b=b.replace(b'\\x00', bytes([92,48])) open(p,'wb').write(b) print(b.count(b'\\x00'))\"…",
@@ -46,7 +45,8 @@
             "23:38 명령: grep -n \"dryRun\\|STORE\\|localStorage\\|innerHTML\\|const lock\\|existsSync(path.join(dir\\|const dir = \" scripts/results-publish.mjs; grep -n \"dryRun\\|di…",
             "23:38 읽기: results-publish.mjs",
             "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
-            "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…"
+            "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…",
+            "23:39 이제 md-lite 8번(링크 글 안 코드)을 고칩니다."
           ]
         }
       }
