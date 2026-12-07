@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:33:50Z",
+    "heartbeat": "2026-12-07T16:33:55Z",
     "cards": [
       {
         "no": 26,
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "고치기: live.html",
           "kind": "edit",
-          "last": "2026-12-07T16:33:49Z",
-          "step": 73,
+          "last": "2026-12-07T16:33:54Z",
+          "step": 75,
           "lines": [
-            "01:32 읽기: 매뉴얼.md",
-            "01:32 고치기: 매뉴얼.md",
             "01:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #4 this session) First edit of C:\\projects\\…",
             "01:32 고치기: 매뉴얼.md",
             "01:32 Codex 결과를 기다립니다(로그 크기 확인).",
@@ -46,6 +44,8 @@
             "01:33 명령: cd /c/projects/claude-settings && ls node_modules 2>/dev/null | head; ls /c/projects/card31-verify-1208/verify 2>/dev/null | head; cat package.json 2…",
             "01:33 명령: cd /c/projects/ieum-status-dev && sed -n '/renderBoard(byNo) {/,$p' live.html | tail -25",
             "01:33 Now fix 1·2·4 in live.html.",
+            "01:33 고치기: live.html",
+            "01:33 고치기: live.html",
             "01:33 고치기: live.html"
           ]
         }
