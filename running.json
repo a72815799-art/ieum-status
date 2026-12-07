@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:00:07Z",
+    "heartbeat": "2026-12-07T15:00:16Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:59:52Z",
+          "last": "2026-12-07T15:00:13Z",
           "step": 94,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: results-publish.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T15:00:05Z",
-          "step": 150,
+          "activity": "명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publ…",
+          "kind": "run",
+          "last": "2026-12-07T15:00:16Z",
+          "step": 151,
           "lines": [
-            "23:56 4회차에 실제 문제 5개를 고쳤고 잠긴 페이지 스크립트·해시 방식이 바뀌어 5회차를 받습니다(이유 기록 후).",
             "23:56 명령: printf '\\n### 5회차를 하는 이유\\n4회차에 실제 문제 5개를 고쳤고, 잠긴 페이지 스크립트(열쇠를 먼저 주소에서 지움)와 원본 해시(열쇠 지문)가 바뀌어 다시 확인받는다. 실제 문제 수 6→5로 줄고 있음.\\n' >> scripts/REVIEW-live.…",
             "23:56 검토가 도는 동안 검증팀 자리를 준비합니다.",
             "23:56 명령: cd /c/projects/claude-settings-verify && git status -sb | head -2; git worktree list | head; ls docs/verify 2>/dev/null | tail -5; ls verify 2>/dev/n…",
@@ -46,7 +45,8 @@
             "23:59 읽기: results-publish.mjs",
             "23:59 고치기: results-publish.mjs",
             "00:00 고치기: results-publish.mjs",
-            "00:00 고치기: results-publish.mjs"
+            "00:00 고치기: results-publish.mjs",
+            "00:00 명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publish.mjs && grep -n \"PAGE_VERSION = \" scripts/results-p…"
           ]
         }
       }
