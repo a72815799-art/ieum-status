@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:05:26Z",
+    "heartbeat": "2026-12-07T15:05:36Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "훅이 `rm -rf` 때문에 다시 막았습니다. 지우지 않고 새 임시 폴더를 써서 확인합니다.",
-          "kind": "say",
-          "last": "2026-12-07T15:05:22Z",
-          "step": 165,
+          "activity": "명령: T=$(mktemp -d)/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html /c/projects/ieum-statu…",
+          "kind": "run",
+          "last": "2026-12-07T15:05:30Z",
+          "step": 166,
           "lines": [
-            "00:01 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 2",
             "00:02 이제 live.html에 PC 사본 경로·끝난 날·상담 보호 표시와 시험용 로컬 자료 읽기(`?src=local`)를 넣습니다.",
             "00:02 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"const BASE\\|function linkRow\" -A3 live.html | head -12",
             "00:02 고치기: live.html",
@@ -46,7 +45,8 @@
             "00:03 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "00:05 명령: T=/tmp/tmp.SRmmu8nanV/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects/ieum-status-results/results.json $T/resu…",
             "00:05 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
-            "00:05 훅이 `rm -rf` 때문에 다시 막았습니다. 지우지 않고 새 임시 폴더를 써서 확인합니다."
+            "00:05 훅이 `rm -rf` 때문에 다시 막았습니다. 지우지 않고 새 임시 폴더를 써서 확인합니다.",
+            "00:05 명령: T=$(mktemp -d)/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html /c/projects/ieum-status-results/results.json $T/; cp -r /c/projects/ieum-sta…"
           ]
         }
       }
