@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:17:21Z",
+    "heartbeat": "2026-12-07T15:17:26Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:17:18Z",
-          "step": 119,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T15:17:26Z",
+          "step": 120,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T15:17:20Z",
+          "last": "2026-12-07T15:17:23Z",
           "step": 223,
           "lines": [
             "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …",
