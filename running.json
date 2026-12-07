@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:46:03Z",
+    "heartbeat": "2026-12-07T14:46:13Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:45:46Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:46:12Z",
           "step": 79,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label …",
-          "kind": "run",
-          "last": "2026-12-07T14:46:01Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:46:06Z",
           "step": 113,
           "lines": [
             "23:41 고치기: md-lite.mjs",
