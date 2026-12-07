@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:21:46Z",
+    "heartbeat": "2026-12-07T15:22:00Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:21:21Z",
+          "last": "2026-12-07T15:21:48Z",
           "step": 122,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "node 시험 188개가 모두 통과했습니다. 8회차를 기록하고 검토를 마칩니다.",
-          "kind": "say",
-          "last": "2026-12-07T15:21:42Z",
-          "step": 231,
+          "activity": "명령: node scripts/results-publish.mjs --print && cat >> scripts/REVIEW-live.md <<'EOF' ### 8회차 (12/0…",
+          "kind": "run",
+          "last": "2026-12-07T15:21:59Z",
+          "step": 232,
           "lines": [
-            "00:17 Codex 7회차 지적 3개를 고칩니다(모두 작은 수정, 실제 문제).",
             "00:17 읽기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
@@ -46,7 +45,8 @@
             "00:19 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review8-out.md\" ] && break; sleep 10; done; cat \"$TEMP/c31-review8-out.md\"",
             "00:19 고치기: results-publish.mjs",
             "00:20 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' for (const missing of ['doneAt', 'pcPath']) { test(`publish 기준 7-4 — 이미 비공개인 옛 상담 항목에 ${missing}…",
-            "00:21 node 시험 188개가 모두 통과했습니다. 8회차를 기록하고 검토를 마칩니다."
+            "00:21 node 시험 188개가 모두 통과했습니다. 8회차를 기록하고 검토를 마칩니다.",
+            "00:21 명령: node scripts/results-publish.mjs --print && cat >> scripts/REVIEW-live.md <<'EOF' ### 8회차 (12/08 00:25, Codex 읽기 전용 · Claude가 고침) 지적 3개 → 실제 문제로 판단해 …"
           ]
         }
       }
