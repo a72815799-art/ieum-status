@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:25:50Z",
+    "heartbeat": "2026-12-07T16:25:54Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -n 116,135p scripts/cards-export.mjs; grep -n \"stateKind\\|stateBadge\" scripts/test/cards-ex…",
-          "kind": "run",
-          "last": "2026-12-07T16:25:49Z",
-          "step": 18,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:25:54Z",
+          "step": 19,
           "lines": [
-            "01:23 명령: python - <<'EOF' p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(PC) | 개발 지시 — 밤샘 지킴이 12/08 01:18 되살림(진행 중이었으나 PC 세션 끊김, 마지막 움직임 108분 전…",
             "01:23 명령: git status -sb | head -3; node scripts/status-report.mjs dev work 구현 ieum-status >/dev/null 2>&1; cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md",
             "01:23 명령: cd /c/projects && ls -d ieum-status* 2>/dev/null; cd ieum-status 2>/dev/null && git status -sb | head -5 && git pull -q; git log --oneline -15; ls; l…",
             "01:23 ↳ 오류: Exit code 2 ieum-status ieum-status-dev ieum-status-results ieum-status.lock ## main...origin/main …",
@@ -46,7 +45,8 @@
             "01:25 명령: git add -A docs && git commit -qm \"카드 31: 최종보고 초안(검증 결과 빈칸)\" && git pull -q --rebase && git log --oneline -2 && git status -sb | head -1",
             "01:25 명령: cd /c/projects/claude-settings && grep -n \"heartbeat\\|cards: \\[\\]\\|filter\" scripts/running-report.mjs | head -30; grep -n \"kind\\|badge\\|section\" scri…",
             "01:25 합격 기준 9(기계 기록이 없으면 '작업 중'으로 그리지 않기)를 구현합니다. 먼저 상태 판정 함수부터 손봅니다.",
-            "01:25 명령: sed -n 116,135p scripts/cards-export.mjs; grep -n \"stateKind\\|stateBadge\" scripts/test/cards-export.test.mjs | head"
+            "01:25 명령: sed -n 116,135p scripts/cards-export.mjs; grep -n \"stateKind\\|stateBadge\" scripts/test/cards-export.test.mjs | head",
+            "01:25 명령: sed -n 15,60p scripts/test/cards-export.test.mjs"
           ]
         }
       }
