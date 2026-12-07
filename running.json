@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:34:21Z",
+    "heartbeat": "2026-12-07T19:34:31Z",
     "cards": [
       {
         "no": 26,
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "[하위] 생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T19:34:21Z",
-          "step": 58,
+          "last": "2026-12-07T19:34:30Z",
+          "step": 60,
           "lines": [
-            "04:31 [하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다.",
-            "04:31 [하위] 명령: Fetch public data and summarize",
             "04:31 [하위] ↳ 오류: Exit code 1 total 112 drwxr-xr-x 1 shkim 197121 0 Dec 8 04:31 . drwxr-xr-x 1 shkim 197121 0 Dec 8 0…",
             "04:31 [하위] 공개 live.html이 저장소 본과 다릅니다. 차이를 봅니다.",
             "04:31 [하위] 명령: Diff public vs repo live.html",
@@ -46,7 +44,9 @@
             "04:33 [하위] 로그는 한글 정상·진행 글 흐름·마지막 보고까지 맞습니다. 창 자체를 찍기 위해 창 핸들이 없으면 화면 전체를 찍도록 검증 도구를 고칩니다.",
             "04:33 [하위] 고치기: window-test.ps1",
             "04:33 [하위] 명령: Capture runner window and after close",
-            "04:34 [하위] 읽기: S04_window_running.png"
+            "04:34 [하위] 읽기: S04_window_running.png",
+            "04:34 [하위] 명령: Find all window-spawning paths",
+            "04:34 [하위] 명령: Read runner template and spawn code"
           ]
         }
       }
