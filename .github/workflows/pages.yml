@@ -1,0 +1,40 @@
+# 현황판이 1분 안에 새 자료를 보게 하는 공개 주소(GitHub Pages) — 2026-12-07 작업대장 카드 3
+# raw.githubusercontent.com은 5분 캐시라 느리다. push마다 Pages로 다시 내보내면 30초쯤에 새것이 보인다.
+# Actions로 배포하면 가지 방식 Pages의 "시간당 10번" 제한이 없다. 공개 저장소라 0원.
+#   https://a72815799-art.github.io/ieum-status/cards.json
+#   https://a72815799-art.github.io/ieum-status/running.json
+#   https://a72815799-art.github.io/ieum-status/status.json
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 밀린 배포는 가장 새것 하나만 남는다
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - name: 내보낼 파일만 모으기
+        run: |
+          mkdir _site
+          for f in status.json cards.json running.json; do [ -f "$f" ] && cp "$f" _site/; done
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4

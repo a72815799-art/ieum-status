@@ -29,7 +29,7 @@ PC의 Claude Code 대화가 시작하거나 멈출 때 훅(`claude-settings/scri
 claude-settings의 `전달메모/작업대장.md`가 push될 때마다 GitHub Action(`cards-export`)이 자동으로 만든다(사람·AI 손 없음, 보통 1분 안).
 공개 범위는 성화 12/06 결정 (가) 카드 전부. 키·토큰 모양 글은 `(가림)`으로 바뀐다.
 
-읽는 주소: https://raw.githubusercontent.com/a72815799-art/ieum-status/main/cards.json
+읽는 주소(빠름, push 뒤 1분 안): https://a72815799-art.github.io/ieum-status/cards.json  (raw.githubusercontent.com 주소는 5분 캐시라 늦을 수 있음)
 
 - `generatedAt`(UTC), `source.commit`·`source.committedAt`(작업대장 커밋), `usagePercent`(사용량 줄, 없으면 null)
 - `needsAnswer`: `[{no, text}]` — 작업대장 "성화 답 필요" 목록
@@ -39,7 +39,14 @@ claude-settings의 `전달메모/작업대장.md`가 push될 때마다 GitHub Ac
 
 PC 감시(dev-watch)가 카드 세션을 띄울 때 만드는 잠금 파일을 세어 올린다(15분마다 + 세션 시작·끝).
 
-읽는 주소: https://raw.githubusercontent.com/a72815799-art/ieum-status/main/running.json
+읽는 주소(빠름): https://a72815799-art.github.io/ieum-status/running.json
 
 - `[{pc, heartbeat, cards:[{no, since}]}]` — `pc`는 PC 이름의 해시 8자(이름 자체는 안 올림)
 - `heartbeat`가 20분 넘게 묵었으면 그 PC는 꺼졌거나 감시가 멈춘 것 → 그 PC의 `cards`는 "확인 안 됨"으로 본다
+
+## 빠른 주소(GitHub Pages, 12/07)
+
+main에 push될 때마다 이 세 파일(status.json·cards.json·running.json)만 Pages로 내보낸다(보통 30~60초). 현황판은 이 주소를 읽는다. 브라우저 캐시를 피하려면 주소 뒤에 을 붙인다.
+- https://a72815799-art.github.io/ieum-status/status.json
+- https://a72815799-art.github.io/ieum-status/cards.json
+- https://a72815799-art.github.io/ieum-status/running.json
