@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:22:00Z",
+    "heartbeat": "2026-12-07T15:22:03Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node scripts/results-publish.mjs --print && cat >> scripts/REVIEW-live.md <<'EOF' ### 8회차 (12/0…",
-          "kind": "run",
-          "last": "2026-12-07T15:21:59Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:22:03Z",
           "step": 232,
           "lines": [
             "00:17 읽기: results-publish.mjs",
