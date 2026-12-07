@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:01:01Z",
+    "heartbeat": "2026-12-07T15:01:06Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:00:55Z",
-          "step": 95,
+          "last": "2026-12-07T15:01:05Z",
+          "step": 96,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
-          "kind": "say",
-          "last": "2026-12-07T15:00:54Z",
-          "step": 151,
+          "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish 기준 7-4 — 상담 프로젝트는 잠긴 페이지도 없이…",
+          "kind": "run",
+          "last": "2026-12-07T15:01:05Z",
+          "step": 152,
           "lines": [
-            "23:56 검토가 도는 동안 검증팀 자리를 준비합니다.",
             "23:56 명령: cd /c/projects/claude-settings-verify && git status -sb | head -2; git worktree list | head; ls docs/verify 2>/dev/null | tail -5; ls verify 2>/dev/n…",
             "23:56 Codex 5회차를 기다립니다.",
             "23:56 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/c31-review5-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-revie…",
@@ -46,7 +45,8 @@
             "00:00 고치기: results-publish.mjs",
             "00:00 고치기: results-publish.mjs",
             "00:00 명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publish.mjs && grep -n \"PAGE_VERSION = \" scripts/results-p…",
-            "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음)."
+            "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
+            "00:01 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish 기준 7-4 — 상담 프로젝트는 잠긴 페이지도 없이 이름·끝난 날·PC 경로만, 다른 프로젝트는 PC 경로 칸', (t) => { const roo…"
           ]
         }
       }
