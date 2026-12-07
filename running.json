@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:22:26Z",
+    "heartbeat": "2026-12-07T14:22:32Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:22:23Z",
-          "step": 30,
+          "last": "2026-12-07T14:22:30Z",
+          "step": 31,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: dev-watch\\.ps1",
-          "kind": "find",
-          "last": "2026-12-07T14:22:21Z",
-          "step": 40,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:22:31Z",
+          "step": 41,
           "lines": [
-            "23:20 만들어졌습니다. 이제 브라우저로 실제로 열리는지(열쇠 있을 때·없을 때) 확인합니다.",
             "23:20 명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:8765…",
             "23:21 명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser open \"http://localhost:8765/r/psych-report/run.html#k…",
             "23:21 읽기: manual.png",
@@ -46,7 +45,8 @@
             "23:22 명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1",
             "23:22 고치기: dev-watch.ps1",
             "23:22 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
-            "23:22 찾기: dev-watch\\.ps1"
+            "23:22 찾기: dev-watch\\.ps1",
+            "23:22 고치기: dev-watch.ps1"
           ]
         }
       }
