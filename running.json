@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:10:37Z",
+    "heartbeat": "2026-12-07T15:10:43Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:10:35Z",
-          "step": 112,
+          "last": "2026-12-07T15:10:42Z",
+          "step": 113,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:10:36Z",
-          "step": 197,
+          "activity": "명령: sed -n 1,14p scripts/test/results-publish.test.mjs; sed -n 181,205p scripts/test/results-publis…",
+          "kind": "run",
+          "last": "2026-12-07T15:10:40Z",
+          "step": 198,
           "lines": [
-            "00:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
             "00:08 고치기: 매뉴얼.md",
             "00:08 매뉴얼 PDF를 다시 만듭니다.",
             "00:08 명령: D=$(mktemp -d) && node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs';import fs from 'fs'; f…",
@@ -46,7 +45,8 @@
             "00:10 고치기: results-publish.mjs",
             "00:10 고치기: results-publish.mjs",
             "00:10 시험을 추가하려고 기존 시험 모양을 봅니다.",
-            "00:10 명령: grep -n \"^test\\|^describe\\|^function\\|^const\\|^async function\" scripts/test/results-publish.test.mjs | head -60; sed -n 300,380p scripts/test/results…"
+            "00:10 명령: grep -n \"^test\\|^describe\\|^function\\|^const\\|^async function\" scripts/test/results-publish.test.mjs | head -60; sed -n 300,380p scripts/test/results…",
+            "00:10 명령: sed -n 1,14p scripts/test/results-publish.test.mjs; sed -n 181,205p scripts/test/results-publish.test.mjs"
           ]
         }
       }
