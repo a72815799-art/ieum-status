@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:41:13Z",
+    "heartbeat": "2026-12-07T14:41:23Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:40:55Z",
+          "last": "2026-12-07T14:41:22Z",
           "step": 76,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:41:12Z",
-          "step": 103,
+          "activity": "명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publis…",
+          "kind": "run",
+          "last": "2026-12-07T14:41:16Z",
+          "step": 104,
           "lines": [
-            "23:36 Codex 답을 기다립니다.",
-            "23:36 명령: cd /c/projects/claude-settings && start=$(stat -c %Y .codex-runs/review3-prompt.txt); until [ -f .codex-runs/review3-out.md ] && [ $(stat -c %Y .code…",
             "23:38 명령: grep -n \"dryRun\\|STORE\\|localStorage\\|innerHTML\\|const lock\\|existsSync(path.join(dir\\|const dir = \" scripts/results-publish.mjs; grep -n \"dryRun\\|di…",
             "23:38 읽기: results-publish.mjs",
             "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
@@ -46,7 +44,9 @@
             "23:40 읽기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
-            "23:41 고치기: md-lite.mjs"
+            "23:41 고치기: md-lite.mjs",
+            "23:41 링크 글 속 코드 시험과 '올리기 실패 뒤 다시 실행' 시험을 더합니다.",
+            "23:41 명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publish.test.mjs; tail -15 scripts/test/md-lite.test.mjs"
           ]
         }
       }
