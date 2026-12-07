@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:57Z",
+    "heartbeat": "2026-12-07T15:30:07Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Render manual PDF in browser",
-          "kind": "run",
-          "last": "2026-12-07T15:29:54Z",
-          "step": 276,
+          "activity": "[하위] 읽기: pdf_p1.png",
+          "kind": "read",
+          "last": "2026-12-07T15:30:03Z",
+          "step": 277,
           "lines": [
-            "00:26 [하위] 명령: Open locked run page with key in fresh session",
             "00:27 [하위] S17: 프로그램이 바로 열리고 주소에 열쇠 없음, localStorage 비어 있음. 이어서 열쇠 없이·틀린 열쇠·깨진 값을 봅니다.",
             "00:27 [하위] 명령: Test no/wrong/broken key behavior",
             "00:27 [하위] S19 통과(열쇠 없음·틀림·깨짐·빈 값 모두 안내 화면). 이제 S18 매뉴얼·최종보고입니다.",
@@ -46,7 +45,8 @@
             "00:29 [하위] 명령: Render PDF page and list fonts",
             "00:29 [하위] 읽기: 매뉴얼.pdf",
             "00:29 [하위] ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
-            "00:29 [하위] 명령: Render manual PDF in browser"
+            "00:29 [하위] 명령: Render manual PDF in browser",
+            "00:30 [하위] 읽기: pdf_p1.png"
           ]
         }
       }
