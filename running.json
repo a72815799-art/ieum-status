@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:41:23Z",
+    "heartbeat": "2026-12-07T14:41:28Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publis…",
+          "activity": "명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속…",
           "kind": "run",
-          "last": "2026-12-07T14:41:16Z",
-          "step": 104,
+          "last": "2026-12-07T14:41:25Z",
+          "step": 105,
           "lines": [
-            "23:38 명령: grep -n \"dryRun\\|STORE\\|localStorage\\|innerHTML\\|const lock\\|existsSync(path.join(dir\\|const dir = \" scripts/results-publish.mjs; grep -n \"dryRun\\|di…",
             "23:38 읽기: results-publish.mjs",
             "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
             "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…",
@@ -46,7 +45,8 @@
             "23:41 고치기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
             "23:41 링크 글 속 코드 시험과 '올리기 실패 뒤 다시 실행' 시험을 더합니다.",
-            "23:41 명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publish.test.mjs; tail -15 scripts/test/md-lite.test.mjs"
+            "23:41 명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publish.test.mjs; tail -15 scripts/test/md-lite.test.mjs",
+            "23:41 명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속 자리표 글자는 지움', () => { const html = mdToHtml('[`run.htm…"
           ]
         }
       }
