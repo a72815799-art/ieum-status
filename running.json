@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:51:55Z",
+    "heartbeat": "2026-12-07T14:52:06Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:51:32Z",
+          "last": "2026-12-07T14:52:02Z",
           "step": 82,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고쳤습니다. 이번 고침의 시험(열쇠 바뀌면 다시 올림, 그 밖 파일 이름 숨김, 오래된 브라우저에서도 열쇠가 주소에서 지워짐)을 더합니다.",
-          "kind": "say",
-          "last": "2026-12-07T14:51:50Z",
-          "step": 123,
+          "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('pickChanged — 열쇠 지문(salt)이 바뀌면 같은 원본…",
+          "kind": "run",
+          "last": "2026-12-07T14:52:01Z",
+          "step": 124,
           "lines": [
-            "23:44 명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 문제 6개를 고쳤고, 그중 열쇠 저장 방식(기기에 저장 안 함)·자료실 전용 복제본·실패 시 되돌…",
             "23:44 4회차 검토를 기다립니다.",
             "23:44 명령: until [ -s .codex-runs/c31-review4-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-review4-log.txt) )) -gt 420 ]; then ech…",
             "23:46 명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label = no ?\\|createHash('sha256').update\\|if (!window.crypt…",
@@ -46,7 +45,8 @@
             "23:50 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; node --test scripts/test/ 2…",
             "23:50 쓰기: fix4.mjs",
             "23:51 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; tr -d -c '\\000' < scripts/r…",
-            "23:51 고쳤습니다. 이번 고침의 시험(열쇠 바뀌면 다시 올림, 그 밖 파일 이름 숨김, 오래된 브라우저에서도 열쇠가 주소에서 지워짐)을 더합니다."
+            "23:51 고쳤습니다. 이번 고침의 시험(열쇠 바뀌면 다시 올림, 그 밖 파일 이름 숨김, 오래된 브라우저에서도 열쇠가 주소에서 지워짐)을 더합니다.",
+            "23:51 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('pickChanged — 열쇠 지문(salt)이 바뀌면 같은 원본도 다시 올림(Codex 4회차 4번)', (t) => { const root = fixture(…"
           ]
         }
       }
