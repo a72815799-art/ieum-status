@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:24:33Z",
+    "heartbeat": "2026-12-07T18:24:38Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "도구 쓰는 중",
-          "kind": "tool",
-          "last": "2026-12-07T18:24:31Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-07T18:24:34Z",
           "step": 14,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "명령: ls scripts | grep -i -E \"plan|live|verify|results|cards|running\" ; grep -n \"^#\" scripts/PLAN-li…",
+          "activity": "명령: grep -rln \"S28\\|S27\" --include=*.md . 2>/dev/null | grep -v node_modules | head; git show origi…",
           "kind": "run",
-          "last": "2026-12-07T18:24:32Z",
-          "step": 12,
+          "last": "2026-12-07T18:24:37Z",
+          "step": 13,
           "lines": [
-            "03:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
             "03:23 카드 31은 `개발 지시` 상태입니다. 앞 세션이 아직 살아 있는지 먼저 확인합니다.",
             "03:23 명령: date; cd /c/projects; ls -d ieum-status* 2>/dev/null; cd ieum-status 2>/dev/null && git status -sb | head; git log --oneline -8 --format='%h %ci %s';…",
             "03:23 이 세션이 카드 31 로그를 쓰고 있습니다. 카드 상태를 '진행 중'으로 바꾸고, 개발 작업트리의 진척을 봅니다.",
@@ -46,7 +45,8 @@
             "03:24 앞 검증팀은 02:08까지 캡처만 남기고 보고서 없이 끊겼습니다. 검증 대상 커밋을 확정합니다.",
             "03:24 명령: git fetch -q origin && git log --oneline 94402e0..origin/master --format='%h %ci %s' | grep -v \"실행 신호\" | head -20; git diff --stat 94402e0 origin/mas…",
             "03:24 코드는 94402e0 이후 바뀌지 않았습니다. 검증팀에 줄 계획·점검표 파일 위치를 찾습니다.",
-            "03:24 명령: ls scripts | grep -i -E \"plan|live|verify|results|cards|running\" ; grep -n \"^#\" scripts/PLAN-live.md 2>/dev/null | head -40"
+            "03:24 명령: ls scripts | grep -i -E \"plan|live|verify|results|cards|running\" ; grep -n \"^#\" scripts/PLAN-live.md 2>/dev/null | head -40",
+            "03:24 명령: grep -rln \"S28\\|S27\" --include=*.md . 2>/dev/null | grep -v node_modules | head; git show origin/master --stat | head -3; wc -c 전달메모/지시문/ieum-status-…"
           ]
         }
       }
