@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:17:25Z",
+    "heartbeat": "2026-12-07T14:17:32Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects && npm ls -g --depth=0 2>/dev/null | head -30; ls /c/projects; for p in psych-re…",
+          "activity": "명령: $d = [Environment]::GetFolderPath('MyDocuments'); Get-ChildItem \"$d\\이음랩\" -Recurse -Depth 2 | Se…",
           "kind": "run",
-          "last": "2026-12-07T14:17:23Z",
-          "step": 18,
+          "last": "2026-12-07T14:17:31Z",
+          "step": 19,
           "lines": [
-            "23:14 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
-            "23:14 명령: cat \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; ls /c/projects | grep -i -E \"status|ieum\"",
             "23:14 명령: sed -i '62s/| 개발실(PC) | 개발 지시(이어서) |/| 개발실(PC) | 진행 중(12\\/07 23:3x PC 개발실) |/' 전달메모/작업대장.md && sed -n '62p' 전달메모/작업대장.md | cut -c1-200 && date \"+%H:%…",
             "23:14 명령: sed -i '62s/진행 중(12\\/07 23:3x PC 개발실)/진행 중(12\\/07 23:14 PC 개발실)/' 전달메모/작업대장.md && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 31 진행 중 (PC 개발실) C…",
             "23:15 명령: git pull --rebase -q 2>&1 | tail -3; sed -n '/^| 31 |/p' 전달메모/작업대장.md | cut -c1-160; git push -q 2>&1 | tail -2; git log --oneline -3",
@@ -46,7 +44,9 @@
             "23:17 기준 6~8은 현황판 화면(총괄 artifact)과 결과물 공개 방법이 걸려 있어 구조를 먼저 봅니다.",
             "23:17 명령: gh repo view --json visibility -q .visibility; ls scripts/test; ls package.json node_modules 2>&1 | head -3; wc -l /c/projects/ieum-status/live.html …",
             "23:17 명령: cd /c/projects/ieum-status && cat live.html",
-            "23:17 명령: cd /c/projects && npm ls -g --depth=0 2>/dev/null | head -30; ls /c/projects; for p in psych-report family-quiz gugudan-11-15 bowen-expert counsel-pr…"
+            "23:17 명령: cd /c/projects && npm ls -g --depth=0 2>/dev/null | head -30; ls /c/projects; for p in psych-report family-quiz gugudan-11-15 bowen-expert counsel-pr…",
+            "23:17 ↳ 오류: Exit code 2 C:\\Users\\~\\AppData\\Roaming\\npm +-- @anthropic-ai/claude-code@2.1.333 +-- @google/ge…",
+            "23:17 명령: $d = [Environment]::GetFolderPath('MyDocuments'); Get-ChildItem \"$d\\이음랩\" -Recurse -Depth 2 | Select-Object FullName, Length | Format-Table -AutoSize …"
           ]
         }
       }
