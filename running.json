@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:27:31Z",
+    "heartbeat": "2026-12-07T19:27:36Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:27:30Z",
-          "step": 17,
+          "last": "2026-12-07T19:27:36Z",
+          "step": 18,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 보고서 뼈대를 먼저 만들고, live.html 코드를 읽습니다.",
-          "kind": "say",
-          "last": "2026-12-07T19:27:29Z",
-          "step": 33,
+          "activity": "[하위] 읽기: live.html",
+          "kind": "read",
+          "last": "2026-12-07T19:27:36Z",
+          "step": 35,
           "lines": [
-            "04:25 [하위] 명령: Read REVIEW-live.md",
-            "04:25 [하위] 읽기: bew1lnf3h.txt",
             "04:25 [하위] 이전 시도의 검증 도구를 확인합니다.",
             "04:25 [하위] 명령: Inspect previous verify tools",
             "04:25 명령: cd /c/projects/ieum-status && git log -1 --format=%cd origin/main; ls docs docs/progress 2>/dev/null; grep -c -E \"자료실|서류상\" docs/매뉴얼.md; grep -n -E \"^…",
@@ -46,7 +44,9 @@
             "04:27 [하위] 명령: Make fresh local copy of public site",
             "04:27 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "04:27 [하위] 명령: Recreate local copy of public site",
-            "04:27 [하위] 보고서 뼈대를 먼저 만들고, live.html 코드를 읽습니다."
+            "04:27 [하위] 보고서 뼈대를 먼저 만들고, live.html 코드를 읽습니다.",
+            "04:27 [하위] 쓰기: 검증보고_card31.md",
+            "04:27 [하위] 읽기: live.html"
           ]
         }
       }
