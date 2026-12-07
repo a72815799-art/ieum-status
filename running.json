@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:40:13Z",
+    "heartbeat": "2026-12-07T14:40:23Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:39:47Z",
+          "last": "2026-12-07T14:40:17Z",
           "step": 75,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^✖|Error|expected|actual\" | head -8",
           "kind": "run",
-          "last": "2026-12-07T14:39:54Z",
+          "last": "2026-12-07T14:40:21Z",
           "step": 95,
           "lines": [
             "23:35 해시가 같아 '바뀐 것 없음'이 맞습니다(앞 실행에서 새 페이지 모양으로 이미 다시 올림). 커밋하고 Codex 코드 검토 3회차를 부릅니다.",
