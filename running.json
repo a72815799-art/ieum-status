@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:09:06Z",
+    "heartbeat": "2026-12-07T17:09:15Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: grep -n -i \"live-run\\|NoExit\\|Exit(0)\\|WindowStyle\\|Start-Process\\|OutputEncoding\\|chcp\\|u…",
+          "activity": "[하위] 명령: sed -n 170,260p scripts/dev-watch-lib.ps1; sed -n 100,204p scripts/live-run.mjs",
           "kind": "run",
-          "last": "2026-12-07T17:09:06Z",
-          "step": 264,
+          "last": "2026-12-07T17:09:09Z",
+          "step": 265,
           "lines": [
-            "02:05 [하위] 도구: browser_take_screenshot",
             "02:05 [하위] 쓰기: poll-running.mjs",
             "02:05 [하위] 명령: node verify/poll-running.mjs 12 10 > /c/tmp/v31/poll1.txt 2>&1",
             "02:05 [하위] 명령: cd /c/projects/ieum-status-dev && git fetch -q; git ls-tree -r --name-only origin/main | grep -E \"^r/\" | sed 's#/[^/]*$##' | sort | uniq -c; ech…",
@@ -46,7 +45,8 @@
             "02:08 [하위] 도구: browser_take_screenshot",
             "02:08 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i '/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) |/d' 전달메모/작업대장.md && git diff --stat | ta…",
             "02:09 [하위] 명령: cat /c/tmp/v31/poll1.txt",
-            "02:09 [하위] 명령: grep -n -i \"live-run\\|NoExit\\|Exit(0)\\|WindowStyle\\|Start-Process\\|OutputEncoding\\|chcp\\|utf\" scripts/dev-watch-lib.ps1 | head -40; grep -n \"spa…"
+            "02:09 [하위] 명령: grep -n -i \"live-run\\|NoExit\\|Exit(0)\\|WindowStyle\\|Start-Process\\|OutputEncoding\\|chcp\\|utf\" scripts/dev-watch-lib.ps1 | head -40; grep -n \"spa…",
+            "02:09 [하위] 명령: sed -n 170,260p scripts/dev-watch-lib.ps1; sed -n 100,204p scripts/live-run.mjs"
           ]
         }
       }
