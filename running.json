@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:35Z",
+    "heartbeat": "2026-12-07T17:01:42Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:01:06Z",
+          "last": "2026-12-07T17:01:36Z",
           "step": 221,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T17:01:31Z",
-          "step": 169,
+          "activity": "[하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-stat…",
+          "kind": "run",
+          "last": "2026-12-07T17:01:40Z",
+          "step": 170,
           "lines": [
-            "01:57 [하위] 명령: sed -n 1,72p scripts/REVIEW-live.md; sed -n 131,142p scripts/REVIEW-live.md; sed -n 224,244p scripts/REVIEW-live.md",
             "01:57 고치기: 최종보고.md",
             "01:58 [하위] Step ①: 시험부터 돌립니다.",
             "01:58 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/ 2>&1 | tail -15",
@@ -46,7 +45,8 @@
             "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…",
             "02:01 [하위] ↳ 오류: Exit code 1 94402e0 카드 31: Codex 12회차 — 미래 시각을 기록 고르기·글자에서도 거름, 시험 3개. 검토 마침 0185967 카드 31: Codex 1…",
             "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\"",
-            "02:01 [하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30"
+            "02:01 [하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30",
+            "02:01 [하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-status-dev/live.html /c/tmp/v31/site/ && cp /c/tmp/v31/pub…"
           ]
         }
       }
