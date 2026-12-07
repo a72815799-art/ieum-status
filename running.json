@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:18Z",
+    "heartbeat": "2026-12-07T15:29:23Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Check manual statements on key, archive, timing",
+          "activity": "[하위] 명령: Read manual archive section and check PDF",
           "kind": "run",
-          "last": "2026-12-07T15:29:16Z",
-          "step": 270,
+          "last": "2026-12-07T15:29:23Z",
+          "step": 271,
           "lines": [
-            "00:26 [하위] 명령: Inspect results.json",
             "00:26 [하위] 명령: Check private logic and question cards",
             "00:26 [하위] 명령: List projects and check run.html status",
             "00:26 [하위] 명령: Check why 아이템발굴 not in results",
@@ -46,7 +45,8 @@
             "00:29 [하위] 명령: Inspect key handling code",
             "00:29 [하위] 명령: Read lock page script",
             "00:29 [하위] 잠긴 페이지는 열쇠를 기억하지 않고 예전 기억도 지웁니다. 매뉴얼이 이와 맞는지 확인합니다.",
-            "00:29 [하위] 명령: Check manual statements on key, archive, timing"
+            "00:29 [하위] 명령: Check manual statements on key, archive, timing",
+            "00:29 [하위] 명령: Read manual archive section and check PDF"
           ]
         }
       }
