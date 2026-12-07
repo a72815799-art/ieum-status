@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:26:41Z",
+    "heartbeat": "2026-12-07T19:26:51Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "카드 31 검증을 다시 시작했습니다. 검증팀은 아직 돌고 있어서 결과는 나오지 않았습니다.",
-          "kind": "say",
-          "last": "2026-12-07T19:25:41Z",
-          "step": 29,
+          "activity": "[하위] 명령: Run PowerShell tests",
+          "kind": "run",
+          "last": "2026-12-07T19:26:48Z",
+          "step": 30,
           "lines": [
-            "04:24 명령: git checkout -q verify/card31 && git merge -q --ff-only origin/master && git log --oneline -1 && node C:/projects/claude-settings/scripts/status-repo…",
             "04:24 검증팀(기억 없는 새 하위 세션)을 띄웁니다.",
             "04:25 하위 세션: 카드 31 독립 검증팀",
             "04:25 [하위] 먼저 작업 폴더 상태와 읽을 문서를 확인합니다.",
@@ -46,7 +45,8 @@
             "04:25 명령: cd /c/projects/claude-settings && ls scripts | grep -i -E \"relay|중계|board|db|cards\" ; grep -rn -l \"현황판 중계\" 공통규칙*.md 2>/dev/null | head -3",
             "04:25 [하위] 명령: Run node test suite",
             "04:25 명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8",
-            "04:25 카드 31 검증을 다시 시작했습니다. 검증팀은 아직 돌고 있어서 결과는 나오지 않았습니다."
+            "04:25 카드 31 검증을 다시 시작했습니다. 검증팀은 아직 돌고 있어서 결과는 나오지 않았습니다.",
+            "04:26 [하위] 명령: Run PowerShell tests"
           ]
         }
       }
