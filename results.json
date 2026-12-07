@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T15:53:22Z",
+  "generatedAt": "2026-12-07T16:01:15Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -78,10 +78,10 @@
       ]
     },
     "counsel-practice": {
-      "srcHash": "d005456654a1bfb2",
-      "srcTime": "2026-12-05T00:04:03Z",
+      "srcHash": "feb7b242802526cb",
+      "srcTime": "2026-12-07T15:59:01Z",
       "doneAt": "2026-12-05T00:04:03Z",
-      "updated": "2026-12-07T15:03:38Z",
+      "updated": "2026-12-07T16:01:15Z",
       "pcPath": "문서\\이음랩\\counsel-practice\\",
       "private": true,
       "links": []
