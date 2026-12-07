@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:17:17Z",
+    "heartbeat": "2026-12-07T15:17:21Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-07T15:17:16Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:17:18Z",
           "step": 119,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: results-publish.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T15:17:17Z",
-          "step": 222,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:17:20Z",
+          "step": 223,
           "lines": [
-            "00:15 Now the 검증 절차 addition and the round 6 record.",
             "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …",
             "00:15 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …",
@@ -44,6 +43,7 @@
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
             "00:17 읽기: results-publish.mjs",
+            "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs"
