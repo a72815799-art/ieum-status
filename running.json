@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:23:21Z",
+    "heartbeat": "2026-12-07T15:23:27Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T15:23:19Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:23:24Z",
           "step": 122,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: ^# 최종 보고",
-          "kind": "find",
-          "last": "2026-12-07T15:23:20Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:23:25Z",
           "step": 243,
           "lines": [
             "00:20 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' for (const missing of ['doneAt', 'pcPath']) { test(`publish 기준 7-4 — 이미 비공개인 옛 상담 항목에 ${missing}…",
