@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>이음랩 — 지금 무엇을 하는지</title>
 <!-- 작업대장 카드 31 (2026-12-07 개발실). running.json(실제 실행 신호 + 진행 글)과 cards.json(카드 제목·프로젝트)을
-     15초마다 다시 읽는다. 사람·AI가 손으로 쓰는 단계 없음. 현황판(총괄 화면)도 같은 주소를 읽어 같은 모양을 그릴 수 있다. -->
+     10초마다 다시 읽는다. 사람·AI가 손으로 쓰는 단계 없음. 현황판(총괄 화면)도 같은 주소를 읽어 같은 모양을 그릴 수 있다. -->
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --sub:#5b6476; --line:#e3e6ec; --run:#0a7d3c; --warn:#b35c00; --off:#8a94a6; }
   * { box-sizing:border-box; }
@@ -65,7 +65,7 @@ async function load() {
     ]);
     data = { running: Array.isArray(r) ? r : [], cards: Array.isArray(c.cards) ? c.cards : [] };
     fetchedAt = new Date(); lastErr = '';
-  } catch (e) { lastErr = '자료를 못 읽었습니다(인터넷 확인). 15초 뒤 다시 시도합니다.'; }
+  } catch (e) { lastErr = '자료를 못 읽었습니다(인터넷 확인). 10초 뒤 다시 시도합니다.'; }
   render();
 }
 
@@ -113,12 +113,12 @@ function render() {
     }
     list.append(box);
   }
-  meta.textContent = lastErr || (fetchedAt ? `15초마다 새로 읽음 · 마지막으로 읽은 때 ${fetchedAt.toLocaleTimeString('ko-KR')}` : '불러오는 중…');
+  meta.textContent = lastErr || (fetchedAt ? `10초마다 새로 읽음 · 마지막으로 읽은 때 ${fetchedAt.toLocaleTimeString('ko-KR')}` : '불러오는 중…');
   meta.className = lastErr ? 'err' : '';
 }
 
 load();
-setInterval(load, 15000);
+setInterval(load, 10000);
 setInterval(render, 5000);   // '몇 초 전'만 다시 셈
 </script>
 </body>
