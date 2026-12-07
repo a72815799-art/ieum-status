@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:02:55Z",
+    "heartbeat": "2026-12-07T17:03:02Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:02:54Z",
+          "last": "2026-12-07T17:03:01Z",
           "step": 224,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 도구: browser_navigate",
+          "activity": "[하위] 도구: browser_take_screenshot",
           "kind": "tool",
-          "last": "2026-12-07T17:02:54Z",
-          "step": 187,
+          "last": "2026-12-07T17:03:01Z",
+          "step": 189,
           "lines": [
-            "02:01 [하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30",
-            "02:01 [하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-status-dev/live.html /c/tmp/v31/site/ && cp /c/tmp/v31/pub…",
             "02:01 [하위] 쓰기: scenario.mjs",
             "02:02 [하위] 명령: node scripts/cards-export.mjs verify/ledger-sample.md C:/tmp/v31/site/cards.json && node -e \"const c=require('C:/tmp/v31/site/cards.json');for(c…",
             "02:02 [하위] 명령: cd /c/tmp/v31/site && python -m http.server 8731 --bind 127.0.0.1",
@@ -46,7 +44,9 @@
             "02:02 [하위] 도구: browser_take_screenshot",
             "02:02 [하위] 읽기: V2_main_expand_390.png",
             "02:02 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site quiet9",
-            "02:02 [하위] 도구: browser_navigate"
+            "02:02 [하위] 도구: browser_navigate",
+            "02:02 [하위] 도구: browser_evaluate",
+            "02:03 [하위] 도구: browser_take_screenshot"
           ]
         }
       }
