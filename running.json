@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:07:35Z",
+    "heartbeat": "2026-12-07T17:07:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,17 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300",
+          "activity": "[하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드…",
           "kind": "run",
-          "last": "2026-12-07T17:07:34Z",
-          "step": 254,
+          "last": "2026-12-07T17:07:45Z",
+          "step": 259,
           "lines": [
-            "02:04 [하위] 도구: browser_evaluate",
-            "02:04 [하위] 도구: browser_navigate",
-            "02:04 [하위] 도구: browser_evaluate",
-            "02:04 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site/missing main && sleep 11",
-            "02:04 [하위] 도구: browser_evaluate",
-            "02:05 [하위] 도구: browser_resize",
             "02:05 [하위] 도구: browser_navigate",
             "02:05 [하위] 도구: browser_evaluate",
             "02:05 [하위] 도구: browser_take_screenshot",
@@ -46,7 +40,13 @@
             "02:06 [하위] 명령: cd /c/projects/claude-settings && git status --short | head; git pull -q --rebase && grep -n \"^| 99 \" 전달메모/작업대장.md",
             "02:07 [하위] 명령: cd /c/projects/claude-settings && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 완료 |/| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | …",
             "02:07 [하위] 쓰기: wait-card.mjs",
-            "02:07 [하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300"
+            "02:07 [하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300",
+            "02:07 [하위] 도구: browser_resize",
+            "02:07 [하위] 도구: browser_navigate",
+            "02:07 [하위] 도구: browser_evaluate",
+            "02:07 [하위] The real public site passes the criterion-9 judgement too. Capturing, then flipping card 99 to 완료 to time S15.",
+            "02:07 [하위] 도구: browser_take_screenshot",
+            "02:07 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 진행 중 |/| 99 | 검증 | 검증팀 시험 카드…"
           ]
         }
       }
