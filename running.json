@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:27:11Z",
+    "heartbeat": "2026-12-07T19:27:21Z",
     "cards": [
       {
         "no": 26,
@@ -22,16 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Run PowerShell tests",
+          "activity": "[하위] 명령: Make fresh local copy of public site",
           "kind": "run",
-          "last": "2026-12-07T19:27:10Z",
-          "step": 30,
+          "last": "2026-12-07T19:27:19Z",
+          "step": 32,
           "lines": [
-            "04:24 검증팀(기억 없는 새 하위 세션)을 띄웁니다.",
-            "04:25 하위 세션: 카드 31 독립 검증팀",
-            "04:25 [하위] 먼저 작업 폴더 상태와 읽을 문서를 확인합니다.",
-            "04:25 [하위] 명령: Show worktree status and files",
-            "04:25 검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다.",
             "04:25 명령: cd /c/projects/claude-settings && git pull -q --rebase && python - <<'EOF' import io p='전달메모/작업대장.md' s=io.open(p,encoding='utf-8').read() old='| 진행 …",
             "04:25 [하위] 명령: Read the instruction spec",
             "04:25 [하위] 명령: Read REVIEW-live.md",
@@ -46,7 +41,12 @@
             "04:25 [하위] 명령: Run node test suite",
             "04:25 명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8",
             "04:25 카드 31 검증을 다시 시작했습니다. 검증팀은 아직 돌고 있어서 결과는 나오지 않았습니다.",
-            "04:26 [하위] 명령: Run PowerShell tests"
+            "04:26 [하위] 명령: Run PowerShell tests",
+            "04:27 [하위] 시험 node 208/208, PowerShell 25/25 통과. 로컬 사이트 사본과 브라우저 도구를 확인합니다.",
+            "04:27 [하위] 명령: Check site copy and tools",
+            "04:27 [하위] 현재 공개본 기준으로 로컬 사이트 사본을 새로 만듭니다.",
+            "04:27 [하위] 명령: Make fresh local copy of public site",
+            "04:27 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…"
           ]
         }
       }
