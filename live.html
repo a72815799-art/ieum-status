@@ -168,8 +168,8 @@ function judge(row, k) {
   const lastIso = k.live?.last ?? k.since;
   const pcOk = withinMin(row.heartbeat, EVIDENCE_MIN);
   const moveOk = withinMin(lastIso, EVIDENCE_MIN);
-  const t = Date.parse(lastIso);
-  return { running: pcOk && moveOk, pcOk, last: Number.isFinite(t) ? lastIso : null };
+  // 깨진 시각·미래 시각은 '마지막 움직임'으로도 쓰지 않는다 — 기록 고르기·글자에도 안 섞이게(Codex 12회차 1번)
+  return { running: pcOk && moveOk, pcOk, last: withinMin(lastIso, Infinity) ? lastIso : null };
 }
 // 카드마다 기록 **하나**를 고른다 — 위쪽 칸·카드 목록·자동 보고 띠가 모두 이것을 쓴다(Codex 11회차 1번).
 //   고르는 차례: 돌고 있는 기록 → 그 카드의 마지막 움직임이 더 새 것 → PC 신호가 더 새 것.
@@ -219,9 +219,11 @@ function bridgeLine() {
     .filter((r) => r.cards.length && !withinMin(r.heartbeat, BRIDGE_LATE_MIN));
   const late = minsSince(iso) > BRIDGE_LATE_MIN || lateRows.length > 0;
   if (!late) { b.textContent = `자동 보고 ${agoText(iso)}`; b.className = ''; return; }
-  const worst = lateRows.length ? lateRows.map((r) => r.heartbeat).sort()[0] : iso;
+  // 끊긴 PC의 시각이 깨졌거나 미래면 'N분 전' 대신 '시각 이상'(0초 전으로 보이지 않게, Codex 12회차 1번)
+  const okBeats = lateRows.map((r) => r.heartbeat).filter((h) => withinMin(h, Infinity)).sort();
+  const worstText = !lateRows.length ? agoText(iso) : okBeats.length === lateRows.length ? agoText(okBeats[0]) : '시각 이상(PC 시계 확인)';
   const nos = lateRows.flatMap((r) => r.cards.map((k) => k.no));
-  b.textContent = `자동 보고 끊김 — 마지막 ${agoText(worst)}${nos.length ? ` (카드 ${nos.join(', ')}를 맡은 PC)` : ''}`;
+  b.textContent = `자동 보고 끊김 — 마지막 ${worstText}${nos.length ? ` (카드 ${nos.join(', ')}를 맡은 PC)` : ''}`;
   b.className = 'late';
 }
 // 자료실 한 줄 아래: 끝난 날 · PC 사본 경로(기준 7-2), 상담 프로젝트는 이것만(기준 7-4)
