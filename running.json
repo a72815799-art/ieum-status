@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:08:36Z",
+    "heartbeat": "2026-12-07T15:08:39Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "역슬래시가 빠졌습니다(셸 escape 문제). Edit 도구로 고칩니다.",
-          "kind": "say",
-          "last": "2026-12-07T15:08:35Z",
-          "step": 180,
+          "activity": "찾기: 문서.?이음랩",
+          "kind": "find",
+          "last": "2026-12-07T15:08:38Z",
+          "step": 182,
           "lines": [
-            "00:06 Push가 계속 엇갈립니다(상태 파일이 자주 올라감). 몇 번 다시 시도합니다.",
-            "00:06 명령: for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && echo ok && break; sleep 3; done; git log --oneline -1; git…",
-            "00:06 올라갔습니다(b93779d). 이제 검토 기록에 5회차를 적습니다.",
             "00:06 명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -2; grep -n \"^## \\|^### \" scripts/REVIEW-live.md | tail -25; wc -l scripts/REVIEW-li…",
             "00:06 명령: cd /c/projects/claude-settings && sed -n 1,30p scripts/REVIEW-live.md; sed -n 125,160p scripts/REVIEW-live.md; find / -maxdepth 4 -name \"c31-review5*…",
             "00:07 4회차 기록에 \"7-2~7-5는 지시문에 없다\"고 적었는데, 이것은 덧붙임 2를 놓쳐서 생긴 잘못입니다. 5회차 기록에서 이를 바로잡습니다.",
@@ -46,7 +43,10 @@
             "00:08 (이 알림은 Codex를 띄운 명령이 끝났다는 뜻이고, Codex 자체는 아직 돌고 있습니다.) README와 매뉴얼을 고칩니다.",
             "00:08 명령: ls -la \"$TEMP\"/c31-review6-* 2>&1; cd /c/projects/ieum-status-dev && sed -n 81,92p README.md; sed -n 95,115p docs/매뉴얼.md",
             "00:08 명령: node -e \" const fs=require('fs'); let r=fs.readFileSync('README.md','utf8'); r=r.replace('{ srcHash, srcTime, updated, links:[','{ srcHash, srcTime, …",
-            "00:08 역슬래시가 빠졌습니다(셸 escape 문제). Edit 도구로 고칩니다."
+            "00:08 역슬래시가 빠졌습니다(셸 escape 문제). Edit 도구로 고칩니다.",
+            "00:08 고치기: README.md",
+            "00:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…",
+            "00:08 찾기: 문서.?이음랩"
           ]
         }
       }
