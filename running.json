@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:15:16Z",
+    "heartbeat": "2026-12-07T14:15:19Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:15:15Z",
-          "step": 6,
+          "last": "2026-12-07T14:15:18Z",
+          "step": 7,
           "lines": []
         }
       },
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git fetch -q; git status -sb | head -3; git branch -r --contains de2c59d",
-          "kind": "run",
-          "last": "2026-12-07T14:15:14Z",
+          "activity": "카드 31을 '진행 중'으로 바꿔 올렸습니다. 이제 ieum-status 프로젝트 상태를 살펴봅니다.",
+          "kind": "say",
+          "last": "2026-12-07T14:15:19Z",
           "step": 7,
           "lines": [
             "23:14 세션 시작 (모델 claude-opus-5-5)",
@@ -35,7 +35,8 @@
             "23:14 명령: sed -i '62s/| 개발실(PC) | 개발 지시(이어서) |/| 개발실(PC) | 진행 중(12\\/07 23:3x PC 개발실) |/' 전달메모/작업대장.md && sed -n '62p' 전달메모/작업대장.md | cut -c1-200 && date \"+%H:%…",
             "23:14 명령: sed -i '62s/진행 중(12\\/07 23:3x PC 개발실)/진행 중(12\\/07 23:14 PC 개발실)/' 전달메모/작업대장.md && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 31 진행 중 (PC 개발실) C…",
             "23:15 명령: git pull --rebase -q 2>&1 | tail -3; sed -n '/^| 31 |/p' 전달메모/작업대장.md | cut -c1-160; git push -q 2>&1 | tail -2; git log --oneline -3",
-            "23:15 명령: git fetch -q; git status -sb | head -3; git branch -r --contains de2c59d"
+            "23:15 명령: git fetch -q; git status -sb | head -3; git branch -r --contains de2c59d",
+            "23:15 카드 31을 '진행 중'으로 바꿔 올렸습니다. 이제 ieum-status 프로젝트 상태를 살펴봅니다."
           ]
         }
       }
