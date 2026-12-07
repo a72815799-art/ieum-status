@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:27:01Z",
+    "heartbeat": "2026-12-07T19:27:11Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:26:36Z",
+          "last": "2026-12-07T19:27:06Z",
           "step": 16,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Run PowerShell tests",
           "kind": "run",
-          "last": "2026-12-07T19:26:52Z",
+          "last": "2026-12-07T19:27:10Z",
           "step": 30,
           "lines": [
             "04:24 검증팀(기억 없는 새 하위 세션)을 띄웁니다.",
