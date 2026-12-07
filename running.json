@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:21:52Z",
+    "heartbeat": "2026-12-07T14:21:55Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:21:47Z",
-          "step": 26,
+          "last": "2026-12-07T14:21:55Z",
+          "step": 27,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\"…",
+          "activity": "명령: grep -n \"badge\\|\\\\\\\\\\*\" scripts/cards-export.mjs | head; node --test scripts/test/cards-export.…",
           "kind": "run",
-          "last": "2026-12-07T14:21:50Z",
-          "step": 33,
+          "last": "2026-12-07T14:21:55Z",
+          "step": 34,
           "lines": [
-            "23:18 명령: cd /c/projects/claude-settings && cat scripts/running-report.mjs; grep -n \"running-report\\|cards-export\\|function \\|live-run\" scripts/dev-watch.ps1 |…",
             "23:18 명령: sed -n '1,40p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -c \"^|\" \"/c/Users/~/Documents/이음랩/psych-report/매뉴얼.md\"; grep -n \"^\\s*[-*] \\|^\\s*…",
             "23:18 ↳ 오류: Exit code 2 /usr/bin/bash: eval: line 4: unexpected EOF while looking for matching ``'",
             "23:18 명령: sed -n '1,30p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -n -E '^\\s*([-*]|[0-9]+\\.) |^>|!\\[|^~~~|^\\x60\\x60\\x60' \"/c/Users/~/Documents/이음랩…",
@@ -46,7 +45,8 @@
             "23:21 명령: cd /tmp && agent-browser open \"about:blank\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html#k=AAAAAAAAAAAAAAAAA…",
             "23:21 자료실 페이지가 잘 열립니다. 이제 `cards-export.mjs`에 배지·구역 칸을 더합니다(기준 6·8).",
             "23:21 명령: cd /c/projects/claude-settings && sed -n 1,54p scripts/cards-export.mjs; sed -n 95,134p scripts/cards-export.mjs",
-            "23:21 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" card.kind = stateKind(card.state); out.cards.push(car…"
+            "23:21 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" card.kind = stateKind(card.state); out.cards.push(car…",
+            "23:21 명령: grep -n \"badge\\|\\\\\\\\\\*\" scripts/cards-export.mjs | head; node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^not ok|# (pass|fail)\"; grep …"
           ]
         }
       }
