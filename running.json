@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:59:36Z",
+    "heartbeat": "2026-12-07T14:59:46Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:59:13Z",
+          "last": "2026-12-07T14:59:43Z",
           "step": 94,
           "lines": []
         }
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "고치기: dev-watch-lib.ps1",
           "kind": "edit",
-          "last": "2026-12-07T14:59:35Z",
-          "step": 144,
+          "last": "2026-12-07T14:59:44Z",
+          "step": 146,
           "lines": [
-            "23:55 명령: sed -i \"s/if (Date.now() - statSync(lock).mtimeMs > 180_000)/if (Date.now() - statSync(lock).mtimeMs > 360_000)/\" scripts/results-publish.mjs && grep…",
-            "23:56 명령: grep -n \"S20(원본\\|S8·S9(조용\" scripts/REVIEW-live.md | cut -c1-200",
             "23:56 역슬래시가 깨졌습니다. Edit 도구로 고칩니다.",
             "23:56 찾기: erify-sample",
             "23:56 명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8\"); s=s.replace(/이음랩[\\u000b]erify-sample/g, \"이음랩\"+Stri…",
@@ -46,7 +44,9 @@
             "23:59 읽기: dev-watch-lib.ps1",
             "23:59 찾기: @'|'@|\\{ROOT\\}'|Replace\\('\\{ROOT\\}'",
             "23:59 고치기: dev-watch-lib.ps1",
-            "23:59 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…"
+            "23:59 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
+            "23:59 찾기: RunnerTemplate",
+            "23:59 고치기: dev-watch-lib.ps1"
           ]
         }
       }
