@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:43:56Z",
+    "heartbeat": "2026-12-07T14:44:03Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:43:43Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-07T14:44:03Z",
           "step": 77,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/…",
           "kind": "run",
-          "last": "2026-12-07T14:43:50Z",
+          "last": "2026-12-07T14:44:03Z",
           "step": 109,
           "lines": [
             "23:40 고치기: results-publish.test.mjs",
