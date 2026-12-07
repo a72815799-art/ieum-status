@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:55:15Z",
+    "heartbeat": "2026-12-07T16:55:21Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings && node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail…",
           "kind": "run",
-          "last": "2026-12-07T16:55:12Z",
+          "last": "2026-12-07T16:55:16Z",
           "step": 145,
           "lines": [
             "01:51 고치기: live.html",
