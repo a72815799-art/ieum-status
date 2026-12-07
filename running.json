@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:30:37Z",
+    "heartbeat": "2026-12-07T15:30:42Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:30:08Z",
+          "last": "2026-12-07T15:30:38Z",
           "step": 129,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Find expand controls",
+          "activity": "[하위] 명령: Test expand double-click, persistence, rapid reload",
           "kind": "run",
-          "last": "2026-12-07T15:30:33Z",
-          "step": 279,
+          "last": "2026-12-07T15:30:41Z",
+          "step": 280,
           "lines": [
-            "00:27 [하위] 명령: Check manual/report rendering at two widths",
             "00:28 [하위] bowen-expert 매뉴얼에 날글 마크다운 흔적이 있어 확인합니다.",
             "00:28 [하위] 명령: Find raw markdown in bowen manual",
             "00:28 [하위] 명령: Find raw markdown lines in bowen manual",
@@ -46,7 +45,8 @@
             "00:30 [하위] 읽기: pdf_p1.png",
             "00:30 [하위] PDF 6쪽, 한글 정상. 이제 live.html을 휴대폰 폭·좁은 폭·엉뚱한 사용으로 봅니다.",
             "00:30 [하위] 명령: Check live.html narrow widths and archive text",
-            "00:30 [하위] 명령: Find expand controls"
+            "00:30 [하위] 명령: Find expand controls",
+            "00:30 [하위] 명령: Test expand double-click, persistence, rapid reload"
           ]
         }
       }
