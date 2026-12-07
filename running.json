@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:29:52Z",
+    "heartbeat": "2026-12-07T14:30:03Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:29:30Z",
+          "last": "2026-12-07T14:29:57Z",
           "step": 57,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:29:51Z",
-          "step": 69,
+          "activity": "명령: rm -f .codex-slots/claude-settings-dev-*.lock; git status --short; node --test scripts/test/ 2>…",
+          "kind": "run",
+          "last": "2026-12-07T14:29:56Z",
+          "step": 70,
           "lines": [
-            "23:24 명령: cd /c/projects/claude-settings && time node scripts/results-publish.mjs --print; sleep 60; curl -s \"https://a72815799-art.github.io/ieum-status/resul…",
             "23:25 공개 주소에 이미 올라가 있고(감시가 먼저 돌림), cards.json에도 새 칸이 보입니다. 공개 주소에서 열쇠로 여는 것까지 확인합니다.",
             "23:25 명령: K=$(tr -d '\\r\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browse…",
             "23:26 명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(0,60)\" 2>&1|tail -1",
@@ -46,7 +45,8 @@
             "23:27 Codex 시험 작성이 끝나기를 기다립니다.",
             "23:27 명령: sleep 1; tail -c 400 /c/projects/claude-settings/.codex-runs/tests31b-log.txt; ls /c/projects/claude-settings/scripts/test/",
             "23:28 Codex가 아직 쓰는 중입니다. 끝나면 알림이 옵니다.",
-            "23:28 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/tests31b-out.md ]; do sleep 15; done; cat .codex-runs/tests31b-out.md"
+            "23:28 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/tests31b-out.md ]; do sleep 15; done; cat .codex-runs/tests31b-out.md",
+            "23:29 명령: rm -f .codex-slots/claude-settings-dev-*.lock; git status --short; node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# |ℹ (tests|pass|fail)\""
           ]
         }
       }
