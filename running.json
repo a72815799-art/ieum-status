@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:34:24Z",
+    "heartbeat": "2026-12-07T18:34:34Z",
     "cards": [
       {
         "no": 31,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: 새로 불러온 휴대폰 폭에서 다시 확인",
           "kind": "run",
-          "last": "2026-12-07T18:34:23Z",
+          "last": "2026-12-07T18:34:26Z",
           "step": 62,
           "lines": [
             "03:29 [하위] 스킬: agent-browser",
