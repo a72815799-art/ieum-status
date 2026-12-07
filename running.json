@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:35:33Z",
+    "heartbeat": "2026-12-07T14:35:37Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:35:32Z",
-          "step": 68,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-07T14:35:36Z",
+          "step": 70,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: git add scripts/results-publish.mjs && git commit -qm \"카드 31: 자료실 페이지 판 번호를 원본 해시에 넣음(페이지 모양이 바…",
           "kind": "run",
-          "last": "2026-12-07T14:35:30Z",
+          "last": "2026-12-07T14:35:37Z",
           "step": 82,
           "lines": [
             "23:28 Codex가 아직 쓰는 중입니다. 끝나면 알림이 옵니다.",
