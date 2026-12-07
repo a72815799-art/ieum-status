@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:34:03Z",
+    "heartbeat": "2026-12-07T14:34:13Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: perl -pi -e 's/\\x00/\\\\0/g' scripts/results-publish.mjs && tr -d -c '\\000' < scripts/results-pub…",
           "kind": "run",
-          "last": "2026-12-07T14:34:02Z",
+          "last": "2026-12-07T14:34:06Z",
           "step": 79,
           "lines": [
             "23:27 명령: node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs'; import fs from 'node:fs'; fs.writeFileS…",
