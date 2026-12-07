@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:25:02Z",
+    "heartbeat": "2026-12-07T14:25:12Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings && time node scripts/results-publish.mjs --print; sleep 60; curl…",
           "kind": "run",
-          "last": "2026-12-07T14:24:37Z",
+          "last": "2026-12-07T14:25:03Z",
           "step": 55,
           "lines": [
             "23:22 Pages가 자료실 파일도 내보내게 했습니다. 이제 live.html에 '작업 중·기다림·자료실' 구역과 상태 칸 배지를 넣습니다.",
