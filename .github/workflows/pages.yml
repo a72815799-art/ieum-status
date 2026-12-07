@@ -28,7 +28,10 @@ jobs:
     environment:
       name: github-pages
     steps:
+      # 이벤트의 커밋이 아니라 그 순간 main의 최신을 내보낸다(늦은·다시 실행한 옛 실행이 새것을 덮지 않게, Codex 1회차 3번)
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: 내보낼 파일만 모으기
         run: |
           mkdir _site
