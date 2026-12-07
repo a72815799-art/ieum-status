@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:28:13Z",
+    "heartbeat": "2026-12-07T18:28:17Z",
     "cards": [
       {
         "no": 31,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: 공개 저장소 사본 상태 확인",
           "kind": "run",
-          "last": "2026-12-07T18:28:11Z",
+          "last": "2026-12-07T18:28:15Z",
           "step": 30,
           "lines": [
             "03:24 명령: grep -n \"점검표\\|^## \\|^### \" scripts/REVIEW-live.md | head -40",
