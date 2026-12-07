@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:00:18Z",
+    "heartbeat": "2026-12-07T17:00:35Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
-          "kind": "say",
-          "last": "2026-12-07T17:00:06Z",
-          "step": 161,
+          "activity": "[하위] 읽기: live.html",
+          "kind": "read",
+          "last": "2026-12-07T17:00:35Z",
+          "step": 162,
           "lines": [
-            "01:57 명령: node /c/projects/claude-settings/scripts/status-report.mjs dev work 검증 ieum-status >/dev/null 2>&1; cd /c/projects/card31-verify-1208 && git fetch -q…",
             "01:57 하위 세션: 카드 31 검증팀(기억 없음)",
             "01:57 검증팀이 도는 동안 최종 보고 초안의 검토 숫자를 고쳐 둡니다.",
             "01:57 [하위] 명령: git status | head -5 && git log --oneline -5 && ls scripts | head -80 && ls docs/verify docs/verify/card31 2>/dev/null; ls scripts/test",
@@ -46,7 +45,8 @@
             "01:58 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)\"",
             "01:59 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^(ℹ|✔|✖|#)\" | head -30; head -3…",
             "01:59 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 8",
-            "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로)."
+            "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
+            "02:00 [하위] 읽기: live.html"
           ]
         }
       }
