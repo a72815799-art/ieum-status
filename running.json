@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:32:50Z",
+    "heartbeat": "2026-12-07T16:32:57Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: git add docs && git commit -qm \"카드 31: 매뉴얼·최종보고 초안에 기준 9 설명 Co-Authored-By: Claude Opus 5.5 <[메…",
           "kind": "run",
-          "last": "2026-12-07T16:32:50Z",
+          "last": "2026-12-07T16:32:56Z",
           "step": 68,
           "lines": [
             "01:31 명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"카드 31 기준 9: '작업 중'은 PC 자동 기록으로만 — 서류만 진행 중이면 대기+⚠, 기계만 돌면 서류와 다름, 맨 위 자동 보고 N분…",
