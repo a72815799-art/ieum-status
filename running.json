@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:26:02Z",
+    "heartbeat": "2026-12-07T14:26:06Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-07T14:26:01Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:26:05Z",
           "step": 43,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(…",
           "kind": "run",
-          "last": "2026-12-07T14:26:02Z",
+          "last": "2026-12-07T14:26:05Z",
           "step": 57,
           "lines": [
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…",
