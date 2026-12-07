@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:19:21Z",
+    "heartbeat": "2026-12-07T14:19:32Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:19:20Z",
-          "step": 17,
+          "last": "2026-12-07T14:19:31Z",
+          "step": 20,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:19:07Z",
-          "step": 23,
+          "activity": "쓰기: md-lite.mjs",
+          "kind": "edit",
+          "last": "2026-12-07T14:19:31Z",
+          "step": 24,
           "lines": [
-            "23:15 ↳ 오류: Exit code 1 ## main...origin/main [ahead 1] 1dc72db 실행 신호: edd86360 카드 26,31 18340e1 실행 신호: edd8636…",
             "23:15 명령: git log --oneline --since=\"2026-12-07 12:00\" | grep -i -E \"31|live|실시간|진행\" | head -30; ls docs 2>/dev/null | head; ls scripts | head -50",
             "23:15 명령: git show --stat eeee8f0 | head; cat scripts/REVIEW-live.md | head -150",
             "23:15 명령: cd /c/projects/ieum-status && cat README.md | head -80; ls docs; ls -la .github/workflows 2>/dev/null; cd /c/projects/claude-settings && grep -rl \"자료…",
@@ -46,7 +45,8 @@
             "23:18 ↳ 오류: Exit code 2 /usr/bin/bash: eval: line 4: unexpected EOF while looking for matching ``'",
             "23:18 명령: sed -n '1,30p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -n -E '^\\s*([-*]|[0-9]+\\.) |^>|!\\[|^~~~|^\\x60\\x60\\x60' \"/c/Users/~/Documents/이음랩…",
             "23:19 쓰기: md-lite.mjs",
-            "23:19 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\claude-settings\\script…"
+            "23:19 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\claude-settings\\script…",
+            "23:19 쓰기: md-lite.mjs"
           ]
         }
       }
