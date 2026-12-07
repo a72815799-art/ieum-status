@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:30:41Z",
+    "heartbeat": "2026-12-07T19:31:01Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Simulate offline and recovery",
-          "kind": "run",
-          "last": "2026-12-07T19:30:29Z",
+          "activity": "[하위] S12 통과(안내 후 자동 회복, 기존 내용 유지). S3(펼치기 20줄·다시 읽어도 안 닫힘)를 확인합니다.",
+          "kind": "say",
+          "last": "2026-12-07T19:30:57Z",
           "step": 42,
           "lines": [
-            "04:27 [하위] 시험 node 208/208, PowerShell 25/25 통과. 로컬 사이트 사본과 브라우저 도구를 확인합니다.",
             "04:27 [하위] 명령: Check site copy and tools",
             "04:27 [하위] 현재 공개본 기준으로 로컬 사이트 사본을 새로 만듭니다.",
             "04:27 [하위] 명령: Make fresh local copy of public site",
@@ -46,7 +45,8 @@
             "04:29 [하위] 명령: Test broken and empty json files",
             "04:30 [하위] 깨진 running.json은 빨간 띠 안내가 나오지만, 깨진 cards.json은 안내 없이 카드 목록이 비는 것을 발견했습니다(기록). 인터넷 끊김을 재현합니다.",
             "04:30 [하위] 명령: Find offline option in agent-browser",
-            "04:30 [하위] 명령: Simulate offline and recovery"
+            "04:30 [하위] 명령: Simulate offline and recovery",
+            "04:30 [하위] S12 통과(안내 후 자동 회복, 기존 내용 유지). S3(펼치기 20줄·다시 읽어도 안 닫힘)를 확인합니다."
           ]
         }
       }
