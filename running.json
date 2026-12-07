@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:02:31Z",
+    "heartbeat": "2026-12-07T17:02:35Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: sleep 12; echo done",
-          "kind": "run",
-          "last": "2026-12-07T17:02:31Z",
-          "step": 182,
+          "activity": "[하위] 도구: browser_take_screenshot",
+          "kind": "tool",
+          "last": "2026-12-07T17:02:34Z",
+          "step": 184,
           "lines": [
-            "02:00 [하위] 명령: cd /c/tmp/v31/pub && diff <(tr -d '\\r' < live.html) <(tr -d '\\r' < /c/projects/ieum-status-dev/live.html) | head -20; cd /c/projects/ieum-status…",
-            "02:00 [하위] 명령: sed -n 1,182p scripts/live-format.mjs",
             "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…",
             "02:01 [하위] ↳ 오류: Exit code 1 94402e0 카드 31: Codex 12회차 — 미래 시각을 기록 고르기·글자에서도 거름, 시험 3개. 검토 마침 0185967 카드 31: Codex 1…",
             "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\"",
@@ -46,7 +44,9 @@
             "02:02 [하위] 도구: browser_resize",
             "02:02 [하위] 도구: browser_evaluate",
             "02:02 [하위] Wait 11s to confirm the expanded state survives the 10-second reload, then capture.",
-            "02:02 [하위] 명령: sleep 12; echo done"
+            "02:02 [하위] 명령: sleep 12; echo done",
+            "02:02 [하위] 도구: browser_evaluate",
+            "02:02 [하위] 도구: browser_take_screenshot"
           ]
         }
       }
