@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:28:57Z",
+    "heartbeat": "2026-12-07T15:29:01Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T15:28:56Z",
+          "last": "2026-12-07T15:29:00Z",
           "step": 128,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Find raw markdown lines in bowen manual",
+          "activity": "[하위] 명령: Check how live.html and locked pages handle key",
           "kind": "run",
-          "last": "2026-12-07T15:28:53Z",
-          "step": 266,
+          "last": "2026-12-07T15:29:01Z",
+          "step": 267,
           "lines": [
-            "00:25 [하위] 실제 세션(지금 이 검증 세션의 카드 31 줄)이 공개 화면에 보입니다. 명령 → 공개 반영 시간을 잽니다.",
             "00:25 [하위] 명령: Measure S2 latency (probe-S2-marker command)",
             "00:26 [하위] ↳ 오류: Exit code 1 start 00:25:48 seen after 18s [eval]:1 const r=require(\"C:/tmp/c31v/r.json\");console.lo…",
             "00:26 [하위] S2: 명령 시작 → 공개 running.json 반영 18초. 구조를 확인합니다.",
@@ -46,7 +45,8 @@
             "00:27 [하위] 명령: Check manual/report rendering at two widths",
             "00:28 [하위] bowen-expert 매뉴얼에 날글 마크다운 흔적이 있어 확인합니다.",
             "00:28 [하위] 명령: Find raw markdown in bowen manual",
-            "00:28 [하위] 명령: Find raw markdown lines in bowen manual"
+            "00:28 [하위] 명령: Find raw markdown lines in bowen manual",
+            "00:28 [하위] 명령: Check how live.html and locked pages handle key"
           ]
         }
       }
