@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:46:17Z",
+    "heartbeat": "2026-12-07T14:46:23Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:46:15Z",
+          "last": "2026-12-07T14:46:19Z",
           "step": 80,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:46:06Z",
-          "step": 113,
+          "activity": "명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() def rep(a,…",
+          "kind": "run",
+          "last": "2026-12-07T14:46:23Z",
+          "step": 114,
           "lines": [
-            "23:41 고치기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
             "23:41 링크 글 속 코드 시험과 '올리기 실패 뒤 다시 실행' 시험을 더합니다.",
@@ -46,7 +45,8 @@
             "23:44 명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 문제 6개를 고쳤고, 그중 열쇠 저장 방식(기기에 저장 안 함)·자료실 전용 복제본·실패 시 되돌…",
             "23:44 4회차 검토를 기다립니다.",
             "23:44 명령: until [ -s .codex-runs/c31-review4-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-review4-log.txt) )) -gt 420 ]; then ech…",
-            "23:46 명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label = no ?\\|createHash('sha256').update\\|if (!window.crypt…"
+            "23:46 명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label = no ?\\|createHash('sha256').update\\|if (!window.crypt…",
+            "23:46 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() def rep(a,b): global s assert a in s, a[:60] s=s.replace(a,b) # …"
           ]
         }
       }
