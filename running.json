@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:13:03Z",
+    "heartbeat": "2026-12-07T15:13:17Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T15:12:47Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-07T15:13:08Z",
           "step": 114,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; powershell -NoProfil…",
           "kind": "run",
-          "last": "2026-12-07T15:12:47Z",
+          "last": "2026-12-07T15:13:14Z",
           "step": 205,
           "lines": [
             "00:09 Codex 결과가 나오면 고칠 것이 생길 수 있어서, 작업트리는 수정 뒤에 만듭니다. Codex가 끝나기를 기다립니다.",
