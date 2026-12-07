@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:25:11Z",
+    "heartbeat": "2026-12-07T19:25:15Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:25:06Z",
-          "step": 12,
+          "last": "2026-12-07T19:25:14Z",
+          "step": 13,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다.",
-          "kind": "say",
-          "last": "2026-12-07T19:25:10Z",
-          "step": 19,
+          "activity": "[하위] 명령: Read REVIEW-live.md",
+          "kind": "run",
+          "last": "2026-12-07T19:25:14Z",
+          "step": 22,
           "lines": [
-            "04:23 명령: cd /c/projects && ls -d ieum-status* 2>/dev/null; cd ieum-status 2>/dev/null && git status -sb | head -5 && git log --oneline -15 && head -60 docs/ha…",
-            "04:23 ↳ 오류: Exit code 1 ieum-status ieum-status-dev ieum-status-results ieum-status.lock ## main...origin/main …",
-            "04:23 명령: cd /c/projects/ieum-status-dev && git status -sb | head -5 && git log --oneline -15 && git branch -a | head; ls; ls docs 2>/dev/null",
             "04:23 카드 31을 '진행 중'으로 잡았고, 이전 세션들이 어디까지 했는지 찾는 중입니다.",
             "04:23 명령: cd /c/projects/claude-settings && git log --all --oneline -40 --grep=\"31\" | head -30; git branch -a | grep -i -E \"31|live|status\"",
             "04:23 명령: git show --stat 8714ff1 | head -20; git log --oneline -8 verify/card31; git worktree list; ls docs/verify 2>/dev/null | grep -i 31",
@@ -46,7 +43,10 @@
             "04:25 하위 세션: 카드 31 독립 검증팀",
             "04:25 [하위] 먼저 작업 폴더 상태와 읽을 문서를 확인합니다.",
             "04:25 [하위] 명령: Show worktree status and files",
-            "04:25 검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다."
+            "04:25 검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다.",
+            "04:25 명령: cd /c/projects/claude-settings && git pull -q --rebase && python - <<'EOF' import io p='전달메모/작업대장.md' s=io.open(p,encoding='utf-8').read() old='| 진행 …",
+            "04:25 [하위] 명령: Read the instruction spec",
+            "04:25 [하위] 명령: Read REVIEW-live.md"
           ]
         }
       }
