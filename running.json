@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:47:36Z",
+    "heartbeat": "2026-12-07T16:47:45Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head",
           "kind": "run",
-          "last": "2026-12-07T16:47:32Z",
+          "last": "2026-12-07T16:47:36Z",
           "step": 119,
           "lines": [
             "01:46 명령: cd /c/projects/claude-settings && sed -n 66,95p scripts/cards-export.mjs",
