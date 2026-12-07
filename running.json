@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:40:46Z",
+    "heartbeat": "2026-12-07T14:40:53Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:40:45Z",
-          "step": 75,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T14:40:51Z",
+          "step": 76,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: results-publish.test.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T14:40:45Z",
-          "step": 97,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:40:51Z",
+          "step": 98,
           "lines": [
-            "23:35 Codex 3회차 검토가 돌고 있습니다. 끝나면 알림이 옵니다.",
             "23:35 명령: until [ -s .codex-runs/review3-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/review3-log.txt) )) -gt 400 ]; then echo STALL;…",
             "23:35 명령: cat .codex-runs/review3-out.md",
             "23:36 명령: ls -la --time-style=+%H:%M:%S .codex-runs/review3-*; date +%H:%M:%S; tail -c 300 .codex-runs/review3-log.txt",
@@ -46,7 +45,8 @@
             "23:39 명령: node --test scripts/test/ 2>&1 | grep -E \"^✖|Error|expected|actual\" | head -8",
             "23:40 명령: grep -n \"lockedPage S19\" -A30 scripts/test/results-publish.test.mjs | head -45",
             "23:40 고치기: results-publish.test.mjs",
-            "23:40 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…"
+            "23:40 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
+            "23:40 찾기: lockedPage"
           ]
         }
       }
