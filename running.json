@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:47:20Z",
+    "heartbeat": "2026-12-07T16:47:24Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:47:18Z",
-          "step": 211,
+          "last": "2026-12-07T16:47:22Z",
+          "step": 212,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-htm…",
-          "kind": "run",
-          "last": "2026-12-07T16:47:20Z",
-          "step": 116,
+          "activity": "고치기: live-html.test.mjs",
+          "kind": "edit",
+          "last": "2026-12-07T16:47:24Z",
+          "step": 117,
           "lines": [
-            "01:40 끝: 세션이 일을 마침",
             "01:45 세션 시작 (모델 claude-opus-5-5)",
             "01:45 명령: cat /c/projects/claude-settings/.codex-runs/c31-r10-out.md; cd /c/projects/ieum-status-dev && for i in 1 2 3 4; do git pull -q --rebase && git push -…",
             "01:46 명령: cd /c/projects/claude-settings && sed -n 66,95p scripts/cards-export.mjs",
@@ -46,7 +45,8 @@
             "01:47 고치기: live.html",
             "01:47 Now update the live.html tests to the new `cards.json` shape and add cases for #2 and #3.",
             "01:47 명령: cd /c/projects/claude-settings && grep -n \"card(.*'running'\" scripts/test/live-html.test.mjs",
-            "01:47 명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-html.test.mjs && grep -c \"paper(\" scripts/test/live-html.…"
+            "01:47 명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-html.test.mjs && grep -c \"paper(\" scripts/test/live-html.…",
+            "01:47 고치기: live-html.test.mjs"
           ]
         }
       }
