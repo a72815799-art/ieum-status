@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:05Z",
+    "heartbeat": "2026-12-07T17:01:11Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:00:36Z",
+          "last": "2026-12-07T17:01:06Z",
           "step": 221,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: sed -n 1,182p scripts/live-format.mjs",
+          "activity": "[하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | hea…",
           "kind": "run",
-          "last": "2026-12-07T17:00:59Z",
-          "step": 166,
+          "last": "2026-12-07T17:01:10Z",
+          "step": 167,
           "lines": [
-            "01:57 찾기: Codex 코드 검토 8회|node 시험 188",
             "01:57 최종보고의 검토 절: 이 파일만 가리키는 곳(자료실 사본은 자동 생성). 회차 9~12를 더함. 지시: \"개발 진행해. (… 작업대장 카드 31번 …)\"",
             "01:57 [하위] 명령: wc -l scripts/REVIEW-live.md scripts/live-*.mjs scripts/running-report.mjs scripts/cards-export.mjs scripts/results-publish.mjs /c/projects/ieum…",
             "01:57 고치기: 최종보고.md",
@@ -46,7 +45,8 @@
             "02:00 [하위] 명령: sed -n 1,169p scripts/cards-export.mjs",
             "02:00 [하위] 명령: mkdir -p /c/tmp/v31/pub && cd /c/tmp/v31/pub && for f in running.json cards.json results.json live.html; do curl -s -o $f \"https://a72815799-art…",
             "02:00 [하위] 명령: cd /c/tmp/v31/pub && diff <(tr -d '\\r' < live.html) <(tr -d '\\r' < /c/projects/ieum-status-dev/live.html) | head -20; cd /c/projects/ieum-status…",
-            "02:00 [하위] 명령: sed -n 1,182p scripts/live-format.mjs"
+            "02:00 [하위] 명령: sed -n 1,182p scripts/live-format.mjs",
+            "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…"
           ]
         }
       }
