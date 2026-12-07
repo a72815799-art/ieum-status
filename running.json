@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:22:12Z",
+    "heartbeat": "2026-12-07T14:22:15Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:22:08Z",
-          "step": 28,
+          "last": "2026-12-07T14:22:14Z",
+          "step": 29,
           "lines": []
         }
       },
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1",
-          "kind": "run",
-          "last": "2026-12-07T14:22:11Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:22:14Z",
           "step": 38,
           "lines": [
             "23:20 쓰기: results-publish.mjs",
