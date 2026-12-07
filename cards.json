@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T17:07:15Z",
+  "generatedAt": "2026-12-07T17:07:58Z",
   "source": {
-    "commit": "35779b9949939ac0611302dbd2cbddeda578e525",
-    "committedAt": "2026-12-07T17:07:03Z"
+    "commit": "8785cdb1764c88df05516fbc3a29700bbd370f42",
+    "committedAt": "2026-12-07T17:07:47Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -530,16 +530,16 @@
       "lane": "검증",
       "what": "검증팀 시험 카드(지어낸 것, 곧 지움)",
       "who": "검증팀(PC)",
-      "state": "진행 중",
+      "state": "완료",
       "next": "카드 31 S15 시간 재기",
       "due": "-",
       "updated": "12/08",
       "room": "-",
-      "head": "진행 중",
-      "kind": "running",
-      "badge": "대기",
-      "section": "wait",
-      "paperRunning": true
+      "head": "완료",
+      "kind": "done",
+      "badge": "완료",
+      "section": "archive",
+      "paperRunning": false
     }
   ]
 }
