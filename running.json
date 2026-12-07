@@ -1,8 +1,21 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:38:08Z",
+    "heartbeat": "2026-12-07T15:38:13Z",
     "cards": [
+      {
+        "no": 1,
+        "since": "2026-12-07T15:38:11Z",
+        "live": {
+          "project": "counsel-practice",
+          "private": true,
+          "activity": "세션 시작",
+          "kind": "start",
+          "last": "2026-12-07T15:38:12Z",
+          "step": 0,
+          "lines": []
+        }
+      },
       {
         "no": 26,
         "since": "2026-12-07T14:14:29Z",
@@ -11,8 +24,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:38:07Z",
-          "step": 143,
+          "last": "2026-12-07T15:38:11Z",
+          "step": 144,
           "lines": []
         }
       }
