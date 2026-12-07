@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:27:17Z",
+    "heartbeat": "2026-12-07T14:27:22Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat docs/매뉴얼.md; ls docs/progress",
           "kind": "run",
-          "last": "2026-12-07T14:27:16Z",
+          "last": "2026-12-07T14:27:17Z",
           "step": 62,
           "lines": [
             "23:23 명령: cd /c/projects/claude-settings && ls 전달메모/질문함/ | head -30; tail -30 전달메모/질문함/claude-settings.md 2>/dev/null | head -30",
