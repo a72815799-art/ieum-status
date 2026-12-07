@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:08:06Z",
+    "heartbeat": "2026-12-07T17:08:26Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:07:54Z",
+          "last": "2026-12-07T17:08:24Z",
           "step": 226,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드…",
-          "kind": "run",
-          "last": "2026-12-07T17:07:48Z",
-          "step": 259,
+          "activity": "[하위] 도구: browser_take_screenshot",
+          "kind": "tool",
+          "last": "2026-12-07T17:08:25Z",
+          "step": 261,
           "lines": [
-            "02:05 [하위] 도구: browser_navigate",
-            "02:05 [하위] 도구: browser_evaluate",
             "02:05 [하위] 도구: browser_take_screenshot",
             "02:05 [하위] 도구: browser_resize",
             "02:05 [하위] 도구: browser_evaluate",
@@ -46,7 +44,9 @@
             "02:07 [하위] 도구: browser_evaluate",
             "02:07 [하위] The real public site passes the criterion-9 judgement too. Capturing, then flipping card 99 to 완료 to time S15.",
             "02:07 [하위] 도구: browser_take_screenshot",
-            "02:07 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 진행 중 |/| 99 | 검증 | 검증팀 시험 카드…"
+            "02:07 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 진행 중 |/| 99 | 검증 | 검증팀 시험 카드…",
+            "02:08 [하위] 도구: browser_evaluate",
+            "02:08 [하위] 도구: browser_take_screenshot"
           ]
         }
       }
