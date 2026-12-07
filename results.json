@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T18:36:29Z",
+  "generatedAt": "2026-12-07T20:08:10Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -53,10 +53,10 @@
       ]
     },
     "bowen-expert": {
-      "srcHash": "787fb695029f00f3",
-      "srcTime": "2026-12-07T18:28:57Z",
+      "srcHash": "5db7f9a3dde9e3c5",
+      "srcTime": "2026-12-07T19:57:22Z",
       "doneAt": "2026-12-07T14:57:41Z",
-      "updated": "2026-12-07T18:36:29Z",
+      "updated": "2026-12-07T20:08:10Z",
       "pcPath": "문서\\이음랩\\bowen-expert\\",
       "private": false,
       "links": [
