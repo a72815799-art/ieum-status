@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T16:23:49Z",
+  "generatedAt": "2026-12-07T16:31:45Z",
   "source": {
-    "commit": "fa9d41efa2154671a8b07c22358e1c598d7ad0f0",
-    "committedAt": "2026-12-07T16:23:38Z"
+    "commit": "5b6a0452939e2bc6127ac6925243ecd62c022455",
+    "committedAt": "2026-12-07T16:31:30Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -23,6 +23,7 @@
       "due": "12/14~18 검증, 12/20 1차 끝",
       "updated": "12/08 01:05",
       "room": "counsel-practice",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -37,6 +38,7 @@
       "due": "-",
       "updated": "12/05",
       "room": "-",
+      "head": "성화 답 필요",
       "kind": "needs_answer",
       "badge": "성화 답 필요",
       "section": "wait"
@@ -51,6 +53,7 @@
       "due": "12/06",
       "updated": "12/07 15:35",
       "room": "",
+      "head": "완료 12/07 15",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -65,6 +68,7 @@
       "due": "-",
       "updated": "12/05",
       "room": "-",
+      "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
       "section": "wait"
@@ -79,6 +83,7 @@
       "due": "-",
       "updated": "12/04",
       "room": "-",
+      "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
       "section": "wait"
@@ -93,6 +98,7 @@
       "due": "-",
       "updated": "12/04",
       "room": "-",
+      "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
       "section": "wait"
@@ -107,6 +113,7 @@
       "due": "-",
       "updated": "12/05",
       "room": "-",
+      "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
       "section": "wait"
@@ -121,6 +128,7 @@
       "due": "-",
       "updated": "12/05",
       "room": "-",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -135,6 +143,7 @@
       "due": "12/20 이후",
       "updated": "12/05",
       "room": "-",
+      "head": "대기",
       "kind": "waiting",
       "badge": "대기",
       "section": "wait"
@@ -149,6 +158,7 @@
       "due": "12/06",
       "updated": "12/06 07:47",
       "room": "family-quiz",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -163,6 +173,7 @@
       "due": "-",
       "updated": "12/06 07:10",
       "room": "-",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -177,6 +188,7 @@
       "due": "12/06",
       "updated": "12/06 06:52",
       "room": "psych-report",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -191,6 +203,7 @@
       "due": "12/06",
       "updated": "12/06 07:47",
       "room": "psych-report",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -205,6 +218,7 @@
       "due": "12/06",
       "updated": "12/06 07:47",
       "room": "family-quiz",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -219,6 +233,7 @@
       "due": "12/06",
       "updated": "12/06 21:20",
       "room": "-",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -233,6 +248,7 @@
       "due": "② 성화 \"진행해\" 뒤",
       "updated": "12/06 21:40",
       "room": "-",
+      "head": "총괄 차례",
       "kind": "other",
       "badge": "총괄 차례",
       "section": "wait"
@@ -247,6 +263,7 @@
       "due": "12/06",
       "updated": "12/06 19:05",
       "room": "-",
+      "head": "진행 중",
       "kind": "running",
       "badge": "작업 중",
       "section": "work"
@@ -261,6 +278,7 @@
       "due": "12/07",
       "updated": "12/06 21:20",
       "room": "-",
+      "head": "총괄 차례",
       "kind": "other",
       "badge": "총괄 차례",
       "section": "wait"
@@ -275,6 +293,7 @@
       "due": "12/06 **감시견이 마케팅 12-1 실행(11:35)** · **감시견이 마케팅 12-2 실행(12:36, 동향 12-2 끝났는데 안 떠서)**",
       "updated": "12/06 19:45",
       "room": "-",
+      "head": "중단",
       "kind": "other",
       "badge": "중단",
       "section": "archive"
@@ -289,6 +308,7 @@
       "due": "12/06",
       "updated": "12/05",
       "room": "",
+      "head": "진행 중",
       "kind": "running",
       "badge": "작업 중",
       "section": "work"
@@ -303,6 +323,7 @@
       "due": "12/06",
       "updated": "12/05",
       "room": "-",
+      "head": "진행 중",
       "kind": "running",
       "badge": "작업 중",
       "section": "work"
@@ -317,6 +338,7 @@
       "due": "12/08",
       "updated": "12/06 23:10",
       "room": "psych-report",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -331,6 +353,7 @@
       "due": "12/07",
       "updated": "12/06 21:40",
       "room": "-",
+      "head": "진행 중",
       "kind": "running",
       "badge": "작업 중",
       "section": "work"
@@ -345,6 +368,7 @@
       "due": "12/08",
       "updated": "12/06 20:20",
       "room": "-",
+      "head": "대기",
       "kind": "waiting",
       "badge": "대기",
       "section": "wait"
@@ -359,6 +383,7 @@
       "due": "12/08",
       "updated": "12/07 17:35",
       "room": "psych-report",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -373,6 +398,7 @@
       "due": "1차 12/08 밤, 검증 12/09, 성화 사용 12/10",
       "updated": "12/07 23:15",
       "room": "bowen-expert",
+      "head": "진행 중",
       "kind": "running",
       "badge": "작업 중",
       "section": "work"
@@ -387,6 +413,7 @@
       "due": "12/07 07:00",
       "updated": "12/07 07:10",
       "room": "06:46 세션(06:15 시작): 14-105~14-125 끝(21창구 — C7 텀블벅·와디즈 하위, C1/C8 학부모·전문상담교사, C6 ココナラ·note, C3 해외 커플 결과지·Quenza·Notebird, C11 일본 가계도, C5 SYMBIS·Gottman, C8 마음사랑·인싸이트 가격표), 후보 합 71, 심사 실행 21건(14-119~125 심사 진행 중·대기) · 05:52 세션(05:15 시작): 14-85~14-104 끝(20창구 — C11 가족센터·C7 가족상담 하위·C8 보육교사/상담기관/예비부부/자서전/Wee·C1 텀블벅·C3/C4 교사 AI·가계도 경쟁), 후보 합 23, 심사 실행 20건 — 창구 닫힘: C11·C7 하위·C8 하위 대부분·Wee·가계도 경쟁. 총괄 알림: 마음토스·CareOps가 가족 회기 노트·가계도 초안 둘 다 있음(14-72 #1 전제 깨짐), 어르다 Pro 패턴 분석이 보웬식(가족 그리기 직접 경쟁 가능), 개정 평가제로 보육 서류 수요 축소, 전국 공통 공공 양식 확정은 Wee(나이스)·바우처(mhws) 둘뿐. 앞: 04:36 세션(04:15 시작): 14-74~14-84 끝(11창구), 후보 합 36, 심사 실행 11건(fire_trigger 전부 성공) — 상담사 문서 줄기 창구 닫힘 제안(14-83 경쟁표), 큐 14-85~87 추가 · 23:45 세션(23:15 시작, 실제 시각): 14-42~14-61 끝(20창구), 후보 합 96, 심사 실행 20건(전부 같은 세션 — fire_trigger 안전장치 거부, 도구 요청 #5), 이 세션 통과 36(누적 심사 보고서 합 96). **총괄 알림 3건**: ① 가족 그리기 경쟁 — 어르다 가계도(한국 무료+Pro 9,900, 앱·자동정렬·패턴분석)·Genogram Pro/GenogramAI(AI 초안 $9.99~29)·디바인 PLUS 5세대 가계도·우리家 이야기(가계도 플래너) → 14-55·56·60 묶어 가족 그리기 관제탑 메모 필요 ② 상담사 문서 줄기 경쟁 — 마음토스(축어록·사례개념화·AI 슈퍼비전 월 1.4만~) → 14-17·27·33·34·38 통과분 재검토 ③ 검사 결과지 재가공 저작권(㈜마음사랑·인싸이트) 다섯 번 지적 → 약관 확인. **묶음 보고 제안**: 2인 질문 100일 제품군 다섯 판(커플·예비부부·부모자녀·부부 워크숍 과정형·노부모 생애 기록), 생애 기록 줄기 ⓒ 단체판(복지관 1인 250만 위탁 자리), 세 줄기(상담 노트·자서전·가계도) 한 엔진 결정. 큐 14-62 미착수(다음 세션). 알림: 14-42~54 보고서 내 시각은 추정치(실제보다 빠름) · 22:53 세션: 14-35~14-37 끝(이 세션 누적 23창구), 후보 합 92, 심사 20건 예약+3건 세션 안 — 다음 세션은 큐 14-38부터(줄 추가 필요) · 22:38 세션: 14-1~14-30 끝(이 세션 20창구), 후보 합 82, 심사 실행 20건 — 다음 세션은 큐 14-31부터",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -401,6 +428,7 @@
       "due": "12/07",
       "updated": "12/06 22:45",
       "room": "-",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -415,6 +443,7 @@
       "due": "상시",
       "updated": "12/07 17:59",
       "room": "-",
+      "head": "대기",
       "kind": "waiting",
       "badge": "대기",
       "section": "wait"
@@ -429,6 +458,7 @@
       "due": "**12/07 13:56 3판 — 개발 창을 눈으로 보이게.** 성화 13:52 \"클릭하면 실제 작업하는 창으로 이동\"·13:54 \"내가 눈으로 확인 가능하게\". 세션을 숨김(-WindowStyle Hidden)으로 띄우던 것을 **작업 표시줄에 뜨는 창**으로 바꿈(Minimized, 창 제목 = 이음랩 개발실 — 카드 N · 프로젝트). 출력을 Tee-Object로 화면과 로그에 같이, 끝나면 60초 남았다 닫힘. `.dev-watch-window` 파일에 normal/minimized/hidden을 적어 바꿀 수 있음(기본 minimized). 성화 클릭 필요 없음 — 2판이 세션 중에도 pull하므로 다음 15분 주기에 자동으로 들어감. **12/07 13:45 1차 관문 결과: 반쯤 실패 → 고쳐서 2판 push.** 13:37:50 성화가 .bat 실행 → 새 감시 설치는 됨(reset 2ab838a, ps exit code 0). 그러나 **상담 연습실 세션이 안 떴다.** 원인: 돌고 있는 보웬 세션이 공용 로그 `.dev-watch.log`를 열어 잠그고 있어서, 감시의 Log와 새 세션의 출력이 모두 'IOException - 다른 프로세스가 사용 중'으로 실패 → 세션이 즉시 죽고 finally가 잠금·지시문 파일을 지움(흔적 0). **2판에서 고친 것 3가지**: ① 세션마다 제 로그 파일(.dev-watch-<id>.log) ② 감시의 Log를 try로 감싸 잠겨도 안 죽게(예비 .dev-watch-alt.log) ③ pull은 세션이 돌아도 하게(전에는 잠금이 있으면 건너뛰어 고친 파일이 PC에 들어올 수 없었다 — 자동복구만 미룸). **감시견·순찰 재시동 금지** — Windows 전용이라 클라우드 검증팀으로는 검증할 수 없다(PC 개발실만). **12/07 13:15 총괄이 고쳐서 push(커밋은 git log 참고). 성화 승인 13:02.** 고친 것 셋: ① **pull 자동복구** — pull(rebase) 실패 시 stash → fetch → `reset --hard origin/master`(회의용 복제본에서 이미 쓰던 방식). 12/06 22:38~12/07 06:38 33회 연속 실패로 밤새 아무도 못 깨운 고장. ② **병렬** — 할 일 카드를 하나에서 멈추지 않고 전부 모아, 카드마다 잠금(`.dev-watch-card<N>.lock`)을 걸고 `Start-Process`로 떼어 띄운다. 동시 수 기본 2(`.dev-watch-max` 파일에 1~5로 조절, 공통규칙 v2.22). 세션마다 맡을 카드 번호를 지시문에 박아 서로 같은 카드를 잡지 않게 함. ③ **좀비 감지** — '진행 중'인데 이 PC에 잠금이 없으면 로그에 '총괄 확인 필요'를 남긴다(카드 1이 얼어붙은 원인). 안전장치: 병렬이 하나도 못 뜨면 예전 방식(동기 1개)으로 돈다. **검증 못 한 것: Windows PowerShell 문법·동작 확인을 못 했다**(클라우드에 PowerShell 설치가 프록시로 막힘). 괄호·따옴표·here-string 균형만 확인함. **1차 관문 = 성화가 `이음랩_지금_실행.bat` 한 번 실행** → `.dev-watch-run.log`의 `ps exit code`가 0인지, `.dev-watch.log`에 '개발실 깨움(병렬 n/2)'이 찍히는지. 0이 아니면 이 커밋을 되돌린다. 그 뒤 개발실이 정식 검증(두 카드 동시 실행, 잠금 해제, 자동복구 작동)하고 보고서를 push.",
       "updated": "12/07 13:15",
       "room": "12/07 17:05",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
@@ -443,6 +473,7 @@
       "due": "12/08",
       "updated": "12/07 23:30",
       "room": "-",
+      "head": "진행 중",
       "kind": "running",
       "badge": "작업 중",
       "section": "work"
@@ -457,6 +488,7 @@
       "due": "12/09",
       "updated": "12/08 01:20",
       "room": "-",
+      "head": "대기",
       "kind": "waiting",
       "badge": "대기",
       "section": "wait"
@@ -471,6 +503,7 @@
       "due": "-",
       "updated": "12/08",
       "room": "-",
+      "head": "완료",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
