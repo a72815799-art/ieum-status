@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:23:22Z",
+    "heartbeat": "2026-12-07T16:23:25Z",
     "cards": [
       {
         "no": 26,
@@ -22,11 +22,13 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "세션 준비 중",
+          "activity": "세션 시작 (모델 claude-opus-5-5)",
           "kind": "start",
-          "last": "2026-12-07T16:23:21Z",
+          "last": "2026-12-07T16:23:24Z",
           "step": 0,
-          "lines": []
+          "lines": [
+            "01:23 세션 시작 (모델 claude-opus-5-5)"
+          ]
         }
       }
     ]
