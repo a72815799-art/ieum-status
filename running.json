@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:05:31Z",
+    "heartbeat": "2026-12-07T17:05:35Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T17:05:27Z",
-          "step": 246,
+          "activity": "[하위] 쓰기: poll-running.mjs",
+          "kind": "edit",
+          "last": "2026-12-07T17:05:33Z",
+          "step": 247,
           "lines": [
-            "02:04 [하위] 도구: browser_navigate",
             "02:04 [하위] 도구: browser_evaluate",
             "02:04 [하위] 도구: browser_take_screenshot",
             "02:04 [하위] 명령: cd /c/tmp/v31/site && for d in broken empty missing; do mkdir -p $d; cp live.html results.json cards.json $d/; done; printf '{\"pc\": broke' > bro…",
@@ -46,7 +45,8 @@
             "02:05 [하위] 도구: browser_take_screenshot",
             "02:05 [하위] 도구: browser_resize",
             "02:05 [하위] 도구: browser_evaluate",
-            "02:05 [하위] 도구: browser_take_screenshot"
+            "02:05 [하위] 도구: browser_take_screenshot",
+            "02:05 [하위] 쓰기: poll-running.mjs"
           ]
         }
       }
