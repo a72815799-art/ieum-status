@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:58:42Z",
+    "heartbeat": "2026-12-07T16:58:56Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --t…",
           "kind": "run",
-          "last": "2026-12-07T16:58:23Z",
+          "last": "2026-12-07T16:58:50Z",
           "step": 159,
           "lines": [
             "01:55 명령: cd /c/projects/claude-settings && node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head",
