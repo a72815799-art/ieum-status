@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:21:26Z",
+    "heartbeat": "2026-12-07T14:21:32Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open …",
-          "kind": "run",
-          "last": "2026-12-07T14:21:23Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:21:31Z",
           "step": 30,
           "lines": [
             "23:17 명령: cd /c/projects/ieum-status && cat live.html",
