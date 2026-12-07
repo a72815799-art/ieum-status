@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:24:49Z",
+    "heartbeat": "2026-12-07T18:24:53Z",
     "cards": [
       {
         "no": 31,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head -150",
           "kind": "run",
-          "last": "2026-12-07T18:24:43Z",
+          "last": "2026-12-07T18:24:53Z",
           "step": 16,
           "lines": [
             "03:23 명령: cd /c/projects/ieum-status-dev && git status -sb | head -15; git log --oneline -15 --format='%h %ci %s' ; echo ---; head -60 docs/handoff.md 2>/dev/n…",
