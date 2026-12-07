@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:31:41Z",
+    "heartbeat": "2026-12-07T19:31:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 읽기: S_main_390.png",
-          "kind": "read",
-          "last": "2026-12-07T19:31:40Z",
+          "activity": "[하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다.",
+          "kind": "say",
+          "last": "2026-12-07T19:31:43Z",
           "step": 45,
           "lines": [
-            "04:27 [하위] 명령: Recreate local copy of public site",
             "04:27 [하위] 보고서 뼈대를 먼저 만들고, live.html 코드를 읽습니다.",
             "04:27 [하위] 쓰기: 검증보고_card31.md",
             "04:27 [하위] 읽기: live.html",
@@ -46,7 +45,8 @@
             "04:31 [하위] 명령: Check expand 20 lines persists",
             "04:31 [하위] 화면 몇 장을 직접 눈으로 확인합니다.",
             "04:31 [하위] 읽기: S_judge9_1280.png",
-            "04:31 [하위] 읽기: S_main_390.png"
+            "04:31 [하위] 읽기: S_main_390.png",
+            "04:31 [하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다."
           ]
         }
       }
