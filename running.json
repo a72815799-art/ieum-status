@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T08:44:53Z",
+    "heartbeat": "2026-12-07T08:45:11Z",
     "cards": [
       {
         "no": 31,
@@ -9,12 +9,12 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "지연 시험 2 zybkeuae",
+          "activity": "지연 시험 3 impfqum",
           "kind": "run",
-          "last": "2026-12-07T08:44:52Z",
-          "step": 1,
+          "last": "2026-12-07T08:45:10Z",
+          "step": 2,
           "lines": [
-            "00:00 지연 시험 2 zybkeuae"
+            "00:00 지연 시험 3 impfqum"
           ]
         }
       }
