@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:07:19Z",
+    "heartbeat": "2026-12-07T17:07:25Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:06:54Z",
+          "last": "2026-12-07T17:07:24Z",
           "step": 226,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300",
           "kind": "run",
-          "last": "2026-12-07T17:07:17Z",
+          "last": "2026-12-07T17:07:20Z",
           "step": 254,
           "lines": [
             "02:04 [하위] 도구: browser_evaluate",
