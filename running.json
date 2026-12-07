@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:09:20Z",
+    "heartbeat": "2026-12-07T15:09:34Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:09:19Z",
-          "step": 105,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-07T15:09:34Z",
+          "step": 107,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: agent-browser eval \"document.body.innerText.includes('보호됨')+' '+document.fonts.check('16px \\\"Ma…",
+          "activity": "명령: cd /c/projects/claude-settings && git worktree list; ls /c/projects | grep -i verify; git branc…",
           "kind": "run",
-          "last": "2026-12-07T15:09:11Z",
-          "step": 188,
+          "last": "2026-12-07T15:09:32Z",
+          "step": 189,
           "lines": [
-            "00:08 Codex 자리가 1개 비어 있어 바로 씁니다.",
-            "00:08 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock; touch $L; echo $L > /tmp/c31lock; O=$(cygpath -w \"$TEMP\")/c31-review6-out.md; G=$(cygpath -w \"$TEM…",
             "00:08 Codex가 도는 동안 공개 저장소 README와 매뉴얼에 5회차 변경(상담 프로젝트 보호, 끝난 날·PC 사본)을 반영합니다.",
             "00:08 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"results.json\\|자료실\\|pcPath\\|private\" README.md docs/매뉴얼.md | head -30",
             "00:08 (이 알림은 Codex를 띄운 명령이 끝났다는 뜻이고, Codex 자체는 아직 돌고 있습니다.) README와 매뉴얼을 고칩니다.",
@@ -46,7 +44,9 @@
             "00:08 명령: D=$(mktemp -d) && node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs';import fs from 'fs'; f…",
             "00:09 읽기: 매뉴얼.pdf",
             "00:09 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
-            "00:09 명령: agent-browser eval \"document.body.innerText.includes('보호됨')+' '+document.fonts.check('16px \\\"Malgun Gothic\\\"')\" 2>&1|tail -1; agent-browser screensho…"
+            "00:09 명령: agent-browser eval \"document.body.innerText.includes('보호됨')+' '+document.fonts.check('16px \\\"Malgun Gothic\\\"')\" 2>&1|tail -1; agent-browser screensho…",
+            "00:09 Codex 검토가 진행 중입니다(기록이 늘고 있음). 그동안 검증팀 작업트리를 준비합니다.",
+            "00:09 명령: cd /c/projects/claude-settings && git worktree list; ls /c/projects | grep -i verify; git branch -a | grep -i verify | head"
           ]
         }
       }
