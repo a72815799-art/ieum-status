@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:05:16Z",
+    "heartbeat": "2026-12-07T17:05:26Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:04:54Z",
+          "last": "2026-12-07T17:05:24Z",
           "step": 226,
           "lines": []
         }
@@ -22,16 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 도구: browser_navigate",
+          "activity": "[하위] 도구: browser_take_screenshot",
           "kind": "tool",
-          "last": "2026-12-07T17:05:15Z",
-          "step": 241,
+          "last": "2026-12-07T17:05:25Z",
+          "step": 246,
           "lines": [
-            "02:04 [하위] 명령: sed 's/| 109 | 개발 | 상담 연습실 (끝남) | 개발실(PC) | 대기(12\\/08 00시부터 검증 요청) |/| 109 | 개발 | 상담 연습실 (끝남) | 개발실(PC) | 완료(12\\/08 검증 합격) |/' verify/ledger-sam…",
-            "02:04 [하위] 도구: browser_navigate",
-            "02:04 [하위] 도구: browser_evaluate",
-            "02:04 [하위] 도구: browser_take_screenshot",
-            "02:04 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site long",
             "02:04 [하위] 도구: browser_navigate",
             "02:04 [하위] 도구: browser_evaluate",
             "02:04 [하위] 도구: browser_take_screenshot",
@@ -46,7 +41,12 @@
             "02:04 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site/missing main && sleep 11",
             "02:04 [하위] 도구: browser_evaluate",
             "02:05 [하위] 도구: browser_resize",
-            "02:05 [하위] 도구: browser_navigate"
+            "02:05 [하위] 도구: browser_navigate",
+            "02:05 [하위] 도구: browser_evaluate",
+            "02:05 [하위] 도구: browser_take_screenshot",
+            "02:05 [하위] 도구: browser_resize",
+            "02:05 [하위] 도구: browser_evaluate",
+            "02:05 [하위] 도구: browser_take_screenshot"
           ]
         }
       }
