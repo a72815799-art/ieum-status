@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:38:21Z",
+    "heartbeat": "2026-12-07T16:38:28Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "하위 세션 실행 중",
-          "kind": "agent",
-          "last": "2026-12-07T16:38:20Z",
-          "step": 201,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T16:38:27Z",
+          "step": 203,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)\"",
           "kind": "run",
-          "last": "2026-12-07T16:37:52Z",
+          "last": "2026-12-07T16:38:22Z",
           "step": 89,
           "lines": [
             "01:33 고치기: live.html",
