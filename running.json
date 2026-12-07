@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:23:45Z",
+    "heartbeat": "2026-12-07T16:23:53Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:23:17Z",
-          "step": 183,
+          "last": "2026-12-07T16:23:51Z",
+          "step": 184,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: git status -sb | head -3; node scripts/status-report.mjs dev work 구현 ieum-status >/dev/null 2>&…",
           "kind": "run",
-          "last": "2026-12-07T16:23:43Z",
+          "last": "2026-12-07T16:23:52Z",
           "step": 4,
           "lines": [
             "01:23 세션 시작 (모델 claude-opus-5-5)",
