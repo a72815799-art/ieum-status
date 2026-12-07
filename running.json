@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:05:35Z",
+    "heartbeat": "2026-12-07T17:05:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 쓰기: poll-running.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T17:05:33Z",
-          "step": 247,
+          "activity": "[하위] 명령: cd /c/projects/ieum-status-dev && git fetch -q; git ls-tree -r --name-only origin/main | g…",
+          "kind": "run",
+          "last": "2026-12-07T17:05:44Z",
+          "step": 249,
           "lines": [
-            "02:04 [하위] 도구: browser_evaluate",
-            "02:04 [하위] 도구: browser_take_screenshot",
             "02:04 [하위] 명령: cd /c/tmp/v31/site && for d in broken empty missing; do mkdir -p $d; cp live.html results.json cards.json $d/; done; printf '{\"pc\": broke' > bro…",
             "02:04 [하위] 도구: browser_navigate",
             "02:04 [하위] 도구: browser_evaluate",
@@ -46,7 +44,9 @@
             "02:05 [하위] 도구: browser_resize",
             "02:05 [하위] 도구: browser_evaluate",
             "02:05 [하위] 도구: browser_take_screenshot",
-            "02:05 [하위] 쓰기: poll-running.mjs"
+            "02:05 [하위] 쓰기: poll-running.mjs",
+            "02:05 [하위] 명령: node verify/poll-running.mjs 12 10 > /c/tmp/v31/poll1.txt 2>&1",
+            "02:05 [하위] 명령: cd /c/projects/ieum-status-dev && git fetch -q; git ls-tree -r --name-only origin/main | grep -E \"^r/\" | sed 's#/[^/]*$##' | sort | uniq -c; ech…"
           ]
         }
       }
