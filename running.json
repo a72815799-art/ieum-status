@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:57:12Z",
+    "heartbeat": "2026-12-07T16:57:17Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node /c/projects/claude-settings/scripts/status-report.mjs dev work 검증 ieum-status >/dev/null 2…",
           "kind": "run",
-          "last": "2026-12-07T16:57:11Z",
+          "last": "2026-12-07T16:57:14Z",
           "step": 147,
           "lines": [
             "01:51 고치기: live.html",
