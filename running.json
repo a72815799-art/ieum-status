@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:24:53Z",
+    "heartbeat": "2026-12-07T18:24:57Z",
     "cards": [
       {
         "no": 31,
@@ -9,12 +9,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "명령: cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head -150",
+          "activity": "명령: grep -n \"점검표\\|^## \\|^### \" scripts/REVIEW-live.md | head -40",
           "kind": "run",
-          "last": "2026-12-07T18:24:53Z",
-          "step": 16,
+          "last": "2026-12-07T18:24:56Z",
+          "step": 17,
           "lines": [
-            "03:23 명령: cd /c/projects/ieum-status-dev && git status -sb | head -15; git log --oneline -15 --format='%h %ci %s' ; echo ---; head -60 docs/handoff.md 2>/dev/n…",
             "03:23 ↳ 오류: Exit code 1 ## main...origin/main [behind 60] e6b8af7 2026-12-08 01:58:07 +0900 카드 31: 최종보고 초안 — Co…",
             "03:23 앞 세션이 01:58에 최종보고 초안까지 쓰고 '검증' 단계에서 끊겼습니다. 보고서와 남은 일을 읽습니다.",
             "03:23 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1|tail -2; ls; ls docs docs/progress docs/verify 2>/dev/null; git log --oneline -1 --format…",
@@ -33,7 +32,8 @@
             "03:24 명령: grep -rln \"S28\\|S27\" --include=*.md . 2>/dev/null | grep -v node_modules | head; git show origin/master --stat | head -3; wc -c 전달메모/지시문/ieum-status-…",
             "03:24 명령: grep -n \"S1\\b\\|S24\\|점검표\\|검증 계획\\|S28\" 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head; grep -rn \"S28\" --include=*.md /c/projects/ieum-status-dev /c/projects…",
             "03:24 찾기: S24",
-            "03:24 명령: cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head -150"
+            "03:24 명령: cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head -150",
+            "03:24 명령: grep -n \"점검표\\|^## \\|^### \" scripts/REVIEW-live.md | head -40"
           ]
         }
       }
