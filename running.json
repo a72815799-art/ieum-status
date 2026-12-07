@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:00:41Z",
+    "heartbeat": "2026-12-07T17:00:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: sed -n 1,169p scripts/cards-export.mjs",
+          "activity": "[하위] 명령: mkdir -p /c/tmp/v31/pub && cd /c/tmp/v31/pub && for f in running.json cards.json results.j…",
           "kind": "run",
-          "last": "2026-12-07T17:00:40Z",
-          "step": 163,
+          "last": "2026-12-07T17:00:45Z",
+          "step": 164,
           "lines": [
-            "01:57 검증팀이 도는 동안 최종 보고 초안의 검토 숫자를 고쳐 둡니다.",
             "01:57 [하위] 명령: git status | head -5 && git log --oneline -5 && ls scripts | head -80 && ls docs/verify docs/verify/card31 2>/dev/null; ls scripts/test",
             "01:57 [하위] 읽기: ieum-status-2-지금무엇을하는지.md",
             "01:57 찾기: Codex 코드 검토 8회|node 시험 188",
@@ -46,7 +45,8 @@
             "01:59 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 8",
             "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
             "02:00 [하위] 읽기: live.html",
-            "02:00 [하위] 명령: sed -n 1,169p scripts/cards-export.mjs"
+            "02:00 [하위] 명령: sed -n 1,169p scripts/cards-export.mjs",
+            "02:00 [하위] 명령: mkdir -p /c/tmp/v31/pub && cd /c/tmp/v31/pub && for f in running.json cards.json results.json live.html; do curl -s -o $f \"https://a72815799-art…"
           ]
         }
       }
