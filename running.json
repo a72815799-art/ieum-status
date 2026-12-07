@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:18:32Z",
+    "heartbeat": "2026-12-07T14:18:42Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -n '1,30p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -n -E '^\\s*([-*]|[0-9]+\\.)…",
-          "kind": "run",
-          "last": "2026-12-07T14:18:31Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:18:33Z",
           "step": 22,
           "lines": [
             "23:15 카드 31을 '진행 중'으로 바꿔 올렸습니다. 이제 ieum-status 프로젝트 상태를 살펴봅니다.",
