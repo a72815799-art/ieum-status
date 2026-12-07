@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:59:50Z",
+    "heartbeat": "2026-12-07T14:59:56Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:59:43Z",
+          "last": "2026-12-07T14:59:52Z",
           "step": 94,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "읽기: results-publish.mjs",
-          "kind": "read",
-          "last": "2026-12-07T14:59:48Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:59:54Z",
           "step": 147,
           "lines": [
             "23:56 명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8\"); s=s.replace(/이음랩[\\u000b]erify-sample/g, \"이음랩\"+Stri…",
