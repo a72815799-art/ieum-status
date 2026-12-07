@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:51:26Z",
+    "heartbeat": "2026-12-07T14:51:35Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:51:05Z",
+          "last": "2026-12-07T14:51:32Z",
           "step": 82,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" sc…",
           "kind": "run",
-          "last": "2026-12-07T14:51:04Z",
+          "last": "2026-12-07T14:51:31Z",
           "step": 123,
           "lines": [
             "23:44 올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다.",
