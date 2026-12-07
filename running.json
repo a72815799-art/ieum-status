@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:30:04Z",
+    "heartbeat": "2026-12-07T16:30:10Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:30:02Z",
+          "last": "2026-12-07T16:30:06Z",
           "step": 193,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "고치기: live.html",
           "kind": "edit",
-          "last": "2026-12-07T16:30:04Z",
+          "last": "2026-12-07T16:30:05Z",
           "step": 41,
           "lines": [
             "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok|✖\" | head",
