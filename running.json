@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:31:14Z",
+    "heartbeat": "2026-12-07T19:31:41Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:31:06Z",
+          "last": "2026-12-07T19:31:40Z",
           "step": 22,
           "lines": []
         }
@@ -22,14 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Check expand 20 lines persists",
-          "kind": "run",
-          "last": "2026-12-07T19:31:05Z",
-          "step": 43,
+          "activity": "[하위] 읽기: S_main_390.png",
+          "kind": "read",
+          "last": "2026-12-07T19:31:40Z",
+          "step": 45,
           "lines": [
-            "04:27 [하위] 현재 공개본 기준으로 로컬 사이트 사본을 새로 만듭니다.",
-            "04:27 [하위] 명령: Make fresh local copy of public site",
-            "04:27 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "04:27 [하위] 명령: Recreate local copy of public site",
             "04:27 [하위] 보고서 뼈대를 먼저 만들고, live.html 코드를 읽습니다.",
             "04:27 [하위] 쓰기: 검증보고_card31.md",
@@ -46,7 +43,10 @@
             "04:30 [하위] 명령: Find offline option in agent-browser",
             "04:30 [하위] 명령: Simulate offline and recovery",
             "04:30 [하위] S12 통과(안내 후 자동 회복, 기존 내용 유지). S3(펼치기 20줄·다시 읽어도 안 닫힘)를 확인합니다.",
-            "04:31 [하위] 명령: Check expand 20 lines persists"
+            "04:31 [하위] 명령: Check expand 20 lines persists",
+            "04:31 [하위] 화면 몇 장을 직접 눈으로 확인합니다.",
+            "04:31 [하위] 읽기: S_judge9_1280.png",
+            "04:31 [하위] 읽기: S_main_390.png"
           ]
         }
       }
