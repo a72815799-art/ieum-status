@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:35:24Z",
+    "heartbeat": "2026-12-07T16:35:34Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"const head = \" scripts/cards-export.mjs; node --test scripts/test/ 2>&1 | grep -E \"^ℹ …",
-          "kind": "run",
-          "last": "2026-12-07T16:35:16Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:35:33Z",
           "step": 82,
           "lines": [
             "01:33 끝: 세션이 일을 마침",
