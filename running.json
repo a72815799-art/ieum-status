@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:03:26Z",
+    "heartbeat": "2026-12-07T15:03:57Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:03:13Z",
+          "last": "2026-12-07T15:03:43Z",
           "step": 99,
           "lines": []
         }
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7…",
+          "activity": "명령: T=/tmp/tmp.SRmmu8nanV/st; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects…",
           "kind": "run",
-          "last": "2026-12-07T15:03:24Z",
-          "step": 163,
+          "last": "2026-12-07T15:03:52Z",
+          "step": 164,
           "lines": [
-            "00:00 고치기: results-publish.mjs",
-            "00:00 고치기: results-publish.mjs",
-            "00:00 명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publish.mjs && grep -n \"PAGE_VERSION = \" scripts/results-p…",
             "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
             "00:01 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish 기준 7-4 — 상담 프로젝트는 잠긴 페이지도 없이 이름·끝난 날·PC 경로만, 다른 프로젝트는 PC 경로 칸', (t) => { const roo…",
             "00:01 명령: sed -i \"3s/import { webcrypto } from 'node:crypto';/import { createHash, webcrypto } from 'node:crypto';/\" scripts/test/results-publish.test.mjs && n…",
@@ -46,7 +43,10 @@
             "00:03 ↳ 오류: <tool_use_error>Found 2 matches of the string to replace, but replace_all is false. To replace all …",
             "00:03 고치기: live.html",
             "00:03 Commit and publish real data (counsel-practice 페이지가 지워져야 함).",
-            "00:03 명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7-5)와 Codex 5회차 — 상담 프로젝트는 이름·끝난 날·PC 경로만(페이지 안 만듦), re…"
+            "00:03 명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7-5)와 Codex 5회차 — 상담 프로젝트는 이름·끝난 날·PC 경로만(페이지 안 만듦), re…",
+            "00:03 상담 연습실 페이지는 지워지고 이름·PC 경로만 남았습니다. live.html을 로컬 자료로 확인합니다.",
+            "00:03 명령: T=/tmp/tmp.SRmmu8nanV/st; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects/ieum-status-results/results.json $T/results.json; rm …",
+            "00:03 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…"
           ]
         }
       }
