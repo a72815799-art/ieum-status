@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:24:03Z",
+    "heartbeat": "2026-12-07T18:24:13Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T18:24:02Z",
-          "step": 8,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T18:24:13Z",
+          "step": 11,
           "lines": []
         }
       },
@@ -22,9 +22,9 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "명령: node scripts/status-report.mjs dev work 검증 ieum-status >/dev/null 2>&1; git worktree list; git …",
-          "kind": "run",
-          "last": "2026-12-07T18:24:02Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T18:24:13Z",
           "step": 8,
           "lines": [
             "03:23 세션 시작 (모델 claude-opus-5-5)",
