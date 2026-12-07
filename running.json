@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:25:21Z",
+    "heartbeat": "2026-12-07T15:25:28Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Read BADGE table and list cards",
+          "activity": "[하위] 명령: Test stateBadge edge cases and compare ledger to public cards",
           "kind": "run",
-          "last": "2026-12-07T15:25:17Z",
-          "step": 251,
+          "last": "2026-12-07T15:25:26Z",
+          "step": 252,
           "lines": [
-            "00:22 [하위] 명령: List REVIEW-live.md sections",
             "00:22 검증 결과가 오기 전까지 보고서 본문(만든 것·검토·알림)을 먼저 써 둡니다. 검증 결과 칸은 결과를 받은 뒤 채웁니다.",
             "00:22 읽기: 최종보고.md",
             "00:22 [하위] 명령: Read criteria sections of REVIEW-live.md",
@@ -46,7 +45,8 @@
             "00:24 [하위] 명령: Download public data files",
             "00:25 [하위] 명령: Inspect cards.json badge/section",
             "00:25 [하위] 명령: Read stateBadge function",
-            "00:25 [하위] 명령: Read BADGE table and list cards"
+            "00:25 [하위] 명령: Read BADGE table and list cards",
+            "00:25 [하위] 명령: Test stateBadge edge cases and compare ledger to public cards"
           ]
         }
       }
