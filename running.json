@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:52:25Z",
+    "heartbeat": "2026-12-07T14:52:35Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:52:02Z",
+          "last": "2026-12-07T14:52:32Z",
           "step": 82,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('pickChanged — 열쇠 지문(salt)이 바뀌면 같은 원본…",
           "kind": "run",
-          "last": "2026-12-07T14:52:01Z",
+          "last": "2026-12-07T14:52:34Z",
           "step": 124,
           "lines": [
             "23:44 4회차 검토를 기다립니다.",
