@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:18:25Z",
+    "heartbeat": "2026-12-07T14:18:32Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:18:22Z",
-          "step": 20,
+          "activity": "명령: sed -n '1,30p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -n -E '^\\s*([-*]|[0-9]+\\.)…",
+          "kind": "run",
+          "last": "2026-12-07T14:18:31Z",
+          "step": 22,
           "lines": [
-            "23:14 명령: sed -i '62s/진행 중(12\\/07 23:3x PC 개발실)/진행 중(12\\/07 23:14 PC 개발실)/' 전달메모/작업대장.md && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 31 진행 중 (PC 개발실) C…",
-            "23:15 명령: git pull --rebase -q 2>&1 | tail -3; sed -n '/^| 31 |/p' 전달메모/작업대장.md | cut -c1-160; git push -q 2>&1 | tail -2; git log --oneline -3",
-            "23:15 명령: git fetch -q; git status -sb | head -3; git branch -r --contains de2c59d",
             "23:15 카드 31을 '진행 중'으로 바꿔 올렸습니다. 이제 ieum-status 프로젝트 상태를 살펴봅니다.",
             "23:15 명령: cd /c/projects/ieum-status && git pull -q 2>&1|tail -2; git status -sb | head; git log --oneline -15; head -60 docs/handoff.md; ls; cat ../ieum-statu…",
             "23:15 ↳ 오류: Exit code 1 ## main...origin/main [ahead 1] 1dc72db 실행 신호: edd86360 카드 26,31 18340e1 실행 신호: edd8636…",
@@ -46,7 +43,10 @@
             "23:17 명령: cd /c/projects && npm ls -g --depth=0 2>/dev/null | head -30; ls /c/projects; for p in psych-report family-quiz gugudan-11-15 bowen-expert counsel-pr…",
             "23:17 ↳ 오류: Exit code 2 C:\\Users\\~\\AppData\\Roaming\\npm +-- @anthropic-ai/claude-code@2.1.333 +-- @google/ge…",
             "23:17 명령: $d = [Environment]::GetFolderPath('MyDocuments'); Get-ChildItem \"$d\\이음랩\" -Recurse -Depth 2 | Select-Object FullName, Length | Format-Table -AutoSize …",
-            "23:18 명령: cd /c/projects/claude-settings && cat scripts/running-report.mjs; grep -n \"running-report\\|cards-export\\|function \\|live-run\" scripts/dev-watch.ps1 |…"
+            "23:18 명령: cd /c/projects/claude-settings && cat scripts/running-report.mjs; grep -n \"running-report\\|cards-export\\|function \\|live-run\" scripts/dev-watch.ps1 |…",
+            "23:18 명령: sed -n '1,40p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -c \"^|\" \"/c/Users/~/Documents/이음랩/psych-report/매뉴얼.md\"; grep -n \"^\\s*[-*] \\|^\\s*…",
+            "23:18 ↳ 오류: Exit code 2 /usr/bin/bash: eval: line 4: unexpected EOF while looking for matching ``'",
+            "23:18 명령: sed -n '1,30p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -n -E '^\\s*([-*]|[0-9]+\\.) |^>|!\\[|^~~~|^\\x60\\x60\\x60' \"/c/Users/~/Documents/이음랩…"
           ]
         }
       }
