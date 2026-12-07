@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:24:50Z",
+    "heartbeat": "2026-12-07T16:24:53Z",
     "cards": [
       {
         "no": 26,
@@ -22,10 +22,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T16:24:49Z",
-          "step": 11,
+          "activity": "명령: cd /c/projects/ieum-status-dev && git diff --stat; wc -c live.html; grep -n \"HEAD\\|SKEY\\|서류\\|끊김…",
+          "kind": "run",
+          "last": "2026-12-07T16:24:53Z",
+          "step": 12,
           "lines": [
             "01:23 세션 시작 (모델 claude-opus-5-5)",
             "01:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
@@ -41,7 +41,9 @@
             "01:24 명령: git log --oneline -8 -- scripts/ ; git log -3 --stat --format='%h %ad %s' --date=format:'%m/%d %H:%M' dc58412 | head -30; ls docs 2>/dev/null; grep -…",
             "01:24 명령: wc -l scripts/REVIEW-live.md; head -60 scripts/REVIEW-live.md; echo ----; tail -40 scripts/REVIEW-live.md; git log -1 --format=%ad verify/card31; git…",
             "01:24 명령: git worktree list; git status --short | head -20; ls -la .dev-watch-live-card31.json .dev-watch-card31.log 2>/dev/null; ls -t .dev-watch* 2>/dev/null…",
-            "01:24 명령: cd /c/projects/card31-verify-1208 && git status --short | head -20; ls docs/verify 2>/dev/null; ls; find . -newer scripts/REVIEW-live.md -type f -not…"
+            "01:24 명령: cd /c/projects/card31-verify-1208 && git status --short | head -20; ls docs/verify 2>/dev/null; ls; find . -newer scripts/REVIEW-live.md -type f -not…",
+            "01:24 검증팀이 1~8번 기준을 검증하다 세션이 끊긴 상태였습니다(캡처만 있고 보고서 없음). 그 뒤 추가된 합격 기준 9가 코드에 들어갔는지 확인합니다.",
+            "01:24 명령: cd /c/projects/ieum-status-dev && git diff --stat; wc -c live.html; grep -n \"HEAD\\|SKEY\\|서류\\|끊김\\|자동 보고\\|stateBadge\\|section\" live.html | head -50; gr…"
           ]
         }
       }
