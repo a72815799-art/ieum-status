@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:50:35Z",
+    "heartbeat": "2026-12-07T14:50:46Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:50:06Z",
+          "last": "2026-12-07T14:50:36Z",
           "step": 81,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" sc…",
           "kind": "run",
-          "last": "2026-12-07T14:50:15Z",
+          "last": "2026-12-07T14:50:42Z",
           "step": 121,
           "lines": [
             "23:43 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/매뉴얼.md'; s=open(p,encoding='utf-8').read() s=s.replace…",
