@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:25:15Z",
+    "heartbeat": "2026-12-07T19:25:21Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:25:14Z",
-          "step": 13,
+          "last": "2026-12-07T19:25:19Z",
+          "step": 14,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Read REVIEW-live.md",
+          "activity": "[하위] 명령: Inspect previous verify tools",
           "kind": "run",
-          "last": "2026-12-07T19:25:14Z",
-          "step": 22,
+          "last": "2026-12-07T19:25:20Z",
+          "step": 24,
           "lines": [
-            "04:23 카드 31을 '진행 중'으로 잡았고, 이전 세션들이 어디까지 했는지 찾는 중입니다.",
-            "04:23 명령: cd /c/projects/claude-settings && git log --all --oneline -40 --grep=\"31\" | head -30; git branch -a | grep -i -E \"31|live|status\"",
-            "04:23 명령: git show --stat 8714ff1 | head -20; git log --oneline -8 verify/card31; git worktree list; ls docs/verify 2>/dev/null | grep -i 31",
             "04:24 명령: git log --oneline -4 master; git merge-base --is-ancestor 94402e0 master && echo merged; cd /c/projects/card31-verify-1208 && git status -sb | head; …",
             "04:24 명령: find docs -type f | head -50; ls verify/out | head -40",
             "04:24 명령: find docs -type f -newer verify/scenario.mjs | grep -v old/ ; wc -l verify/out/*.md; cat verify/out/report.md | head -150",
@@ -46,7 +43,10 @@
             "04:25 검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다.",
             "04:25 명령: cd /c/projects/claude-settings && git pull -q --rebase && python - <<'EOF' import io p='전달메모/작업대장.md' s=io.open(p,encoding='utf-8').read() old='| 진행 …",
             "04:25 [하위] 명령: Read the instruction spec",
-            "04:25 [하위] 명령: Read REVIEW-live.md"
+            "04:25 [하위] 명령: Read REVIEW-live.md",
+            "04:25 [하위] 읽기: bew1lnf3h.txt",
+            "04:25 [하위] 이전 시도의 검증 도구를 확인합니다.",
+            "04:25 [하위] 명령: Inspect previous verify tools"
           ]
         }
       }
