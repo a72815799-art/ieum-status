@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:27:47Z",
+    "heartbeat": "2026-12-07T18:28:03Z",
     "cards": [
       {
         "no": 31,
@@ -9,12 +9,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: PowerShell 시험 실행",
-          "kind": "run",
-          "last": "2026-12-07T18:27:33Z",
+          "activity": "[하위] Node 208/208, PowerShell 25/25. 남은 검증 스크립트를 살펴봅니다.",
+          "kind": "say",
+          "last": "2026-12-07T18:28:02Z",
           "step": 27,
           "lines": [
-            "03:24 명령: grep -rln \"S28\\|S27\" --include=*.md . 2>/dev/null | grep -v node_modules | head; git show origin/master --stat | head -3; wc -c 전달메모/지시문/ieum-status-…",
             "03:24 명령: grep -n \"S1\\b\\|S24\\|점검표\\|검증 계획\\|S28\" 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head; grep -rn \"S28\" --include=*.md /c/projects/ieum-status-dev /c/projects…",
             "03:24 찾기: S24",
             "03:24 명령: cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head -150",
@@ -33,7 +32,8 @@
             "03:25 [하위] Node 시험부터 돌립니다.",
             "03:25 [하위] 명령: Node 시험 전부 실행",
             "03:27 [하위] 명령: PowerShell 시험 실행 방법 확인",
-            "03:27 [하위] 명령: PowerShell 시험 실행"
+            "03:27 [하위] 명령: PowerShell 시험 실행",
+            "03:28 [하위] Node 208/208, PowerShell 25/25. 남은 검증 스크립트를 살펴봅니다."
           ]
         }
       }
