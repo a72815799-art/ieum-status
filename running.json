@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:55:55Z",
+    "heartbeat": "2026-12-07T14:56:05Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:55:35Z",
+          "last": "2026-12-07T14:56:02Z",
           "step": 84,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i \"s/if (Date.now() - statSync(lock).mtimeMs > 180_000)/if (Date.now() - statSync(lock).mt…",
+          "activity": "명령: grep -n \"S20(원본\\|S8·S9(조용\" scripts/REVIEW-live.md | cut -c1-200",
           "kind": "run",
-          "last": "2026-12-07T14:55:53Z",
-          "step": 131,
+          "last": "2026-12-07T14:56:05Z",
+          "step": 132,
           "lines": [
-            "23:47 명령: cat > /tmp/fix4.mjs <<'EOF' import fs from 'node:fs'; const p = process.argv[2]; let s = fs.readFileSync(p, 'utf8'); const rep = (a, b) => { if (!s.i…",
             "23:49 파일 줄 끝이 CRLF로 바뀌어 있어 맞지 않았습니다. 줄 끝을 LF로 맞추고 다시 합니다.",
             "23:49 명령: sed -i \"s/let s = fs.readFileSync(p, 'utf8');/let s = fs.readFileSync(p, 'utf8').replace(\\/\\\\\\\\r\\\\\\\\n\\/g, '\\\\\\\\n');/\" /tmp/fix4.mjs && sed -n 3p /tmp…",
             "23:50 메모리 규칙대로(역슬래시 든 수정은 도구로) 스크립트를 Write 도구로 다시 씁니다.",
@@ -46,7 +45,8 @@
             "23:54 명령: node scripts/results-publish.mjs --print && grep -o '\"label\": \"[^\"]*\"' /c/projects/ieum-status-results/results.json | sort | uniq -c",
             "23:54 명령: ls -d /c/projects/ieum-status-results.lock 2>&1; cd /c/projects/ieum-status-results && git status -sb | head -3; git log --oneline -2; cd /c/projects…",
             "23:54 명령: sed -i \"s/const deadline = Date.now() + (opts.timeoutMs ?? 120_000);/const deadline = Date.now() + (opts.timeoutMs ?? 300_000);/; s/전체 시간 제한 기본 120초.…",
-            "23:55 명령: sed -i \"s/if (Date.now() - statSync(lock).mtimeMs > 180_000)/if (Date.now() - statSync(lock).mtimeMs > 360_000)/\" scripts/results-publish.mjs && grep…"
+            "23:55 명령: sed -i \"s/if (Date.now() - statSync(lock).mtimeMs > 180_000)/if (Date.now() - statSync(lock).mtimeMs > 360_000)/\" scripts/results-publish.mjs && grep…",
+            "23:56 명령: grep -n \"S20(원본\\|S8·S9(조용\" scripts/REVIEW-live.md | cut -c1-200"
           ]
         }
       }
