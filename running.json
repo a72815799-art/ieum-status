@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:27:37Z",
+    "heartbeat": "2026-12-07T15:27:57Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:27:26Z",
+          "last": "2026-12-07T15:27:53Z",
           "step": 128,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Test no/wrong/broken key behavior",
-          "kind": "run",
-          "last": "2026-12-07T15:27:14Z",
+          "activity": "[하위] S19 통과(열쇠 없음·틀림·깨짐·빈 값 모두 안내 화면). 이제 S18 매뉴얼·최종보고입니다.",
+          "kind": "say",
+          "last": "2026-12-07T15:27:54Z",
           "step": 263,
           "lines": [
-            "00:25 [하위] 명령: Read stateBadge function",
             "00:25 [하위] 명령: Read BADGE table and list cards",
             "00:25 [하위] 명령: Test stateBadge edge cases and compare ledger to public cards",
             "00:25 [하위] 카드 표는 작업대장과 31장 모두 일치. 이제 공개 live.html을 브라우저로 봅니다.",
@@ -46,7 +45,8 @@
             "00:26 [하위] 명령: Find session flag",
             "00:26 [하위] 명령: Open locked run page with key in fresh session",
             "00:27 [하위] S17: 프로그램이 바로 열리고 주소에 열쇠 없음, localStorage 비어 있음. 이어서 열쇠 없이·틀린 열쇠·깨진 값을 봅니다.",
-            "00:27 [하위] 명령: Test no/wrong/broken key behavior"
+            "00:27 [하위] 명령: Test no/wrong/broken key behavior",
+            "00:27 [하위] S19 통과(열쇠 없음·틀림·깨짐·빈 값 모두 안내 화면). 이제 S18 매뉴얼·최종보고입니다."
           ]
         }
       }
