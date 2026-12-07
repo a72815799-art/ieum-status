@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:09:15Z",
+    "heartbeat": "2026-12-07T17:09:21Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:08:54Z",
+          "last": "2026-12-07T17:09:17Z",
           "step": 226,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: sed -n 170,260p scripts/dev-watch-lib.ps1; sed -n 100,204p scripts/live-run.mjs",
+          "activity": "[하위] 명령: grep -n \"function claudeCommand\" -A10 scripts/live-run.mjs; grep -n \"RunnerTemplate\\|New-R…",
           "kind": "run",
-          "last": "2026-12-07T17:09:09Z",
-          "step": 265,
+          "last": "2026-12-07T17:09:18Z",
+          "step": 266,
           "lines": [
-            "02:05 [하위] 쓰기: poll-running.mjs",
             "02:05 [하위] 명령: node verify/poll-running.mjs 12 10 > /c/tmp/v31/poll1.txt 2>&1",
             "02:05 [하위] 명령: cd /c/projects/ieum-status-dev && git fetch -q; git ls-tree -r --name-only origin/main | grep -E \"^r/\" | sed 's#/[^/]*$##' | sort | uniq -c; ech…",
             "02:05 [하위] 명령: cd /c/projects/ieum-status-dev && echo \"key in public HEAD files: $(git grep -c -F -f /c/projects/card31-verify-1208/scripts/results-key.txt ori…",
@@ -46,7 +45,8 @@
             "02:08 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i '/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) |/d' 전달메모/작업대장.md && git diff --stat | ta…",
             "02:09 [하위] 명령: cat /c/tmp/v31/poll1.txt",
             "02:09 [하위] 명령: grep -n -i \"live-run\\|NoExit\\|Exit(0)\\|WindowStyle\\|Start-Process\\|OutputEncoding\\|chcp\\|utf\" scripts/dev-watch-lib.ps1 | head -40; grep -n \"spa…",
-            "02:09 [하위] 명령: sed -n 170,260p scripts/dev-watch-lib.ps1; sed -n 100,204p scripts/live-run.mjs"
+            "02:09 [하위] 명령: sed -n 170,260p scripts/dev-watch-lib.ps1; sed -n 100,204p scripts/live-run.mjs",
+            "02:09 [하위] 명령: grep -n \"function claudeCommand\" -A10 scripts/live-run.mjs; grep -n \"RunnerTemplate\\|New-RunnerText\\|Start-Process\" scripts/dev-watch.ps1 script…"
           ]
         }
       }
