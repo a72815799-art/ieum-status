@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:14:06Z",
+    "heartbeat": "2026-12-07T15:14:16Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: time node scripts/results-publish.mjs --print; node -e \"const j=require('C:/projects/ieum-statu…",
+          "activity": "명령: grep -n \"results-publish\" scripts/dev-watch-lib.ps1 scripts/dev-watch.ps1 && grep -n \"finally\" …",
           "kind": "run",
-          "last": "2026-12-07T15:14:05Z",
-          "step": 206,
+          "last": "2026-12-07T15:14:12Z",
+          "step": 207,
           "lines": [
-            "00:09 읽기: c31-review6-out.md",
             "00:09 Codex가 이전 미반영 지적 2개(5회차 2·3번)를 철회했고, 새 지적은 5개입니다. 모두 실제 문제로 보고, 코드를 열어 고칩니다.",
             "00:09 읽기: results-publish.mjs",
             "00:10 고치기: results-publish.mjs",
@@ -46,7 +45,8 @@
             "00:12 고치기: results-publish.mjs",
             "00:12 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; powershell -NoProfile -Command \"Invoke-Pester -Path scripts/test -PassThru…",
             "00:14 node 시험 182개가 모두 통과했습니다. PowerShell 파일은 이번에 바꾸지 않았습니다. 실제 올리기를 한 번 돌려 봅니다.",
-            "00:14 명령: time node scripts/results-publish.mjs --print; node -e \"const j=require('C:/projects/ieum-status-results/results.json');for(const [k,v] of Object.ent…"
+            "00:14 명령: time node scripts/results-publish.mjs --print; node -e \"const j=require('C:/projects/ieum-status-results/results.json');for(const [k,v] of Object.ent…",
+            "00:14 명령: grep -n \"results-publish\" scripts/dev-watch-lib.ps1 scripts/dev-watch.ps1 && grep -n \"finally\" scripts/dev-watch-lib.ps1 | head"
           ]
         }
       }
