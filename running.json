@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:30:15Z",
+    "heartbeat": "2026-12-07T19:30:21Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Test broken and empty json files",
+          "activity": "[하위] 명령: Find offline option in agent-browser",
           "kind": "run",
-          "last": "2026-12-07T19:30:13Z",
-          "step": 40,
+          "last": "2026-12-07T19:30:20Z",
+          "step": 41,
           "lines": [
-            "04:25 명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8",
-            "04:25 카드 31 검증을 다시 시작했습니다. 검증팀은 아직 돌고 있어서 결과는 나오지 않았습니다.",
             "04:26 [하위] 명령: Run PowerShell tests",
             "04:27 [하위] 시험 node 208/208, PowerShell 25/25 통과. 로컬 사이트 사본과 브라우저 도구를 확인합니다.",
             "04:27 [하위] 명령: Check site copy and tools",
@@ -46,7 +44,9 @@
             "04:29 [하위] 명령: Dump DOM text for main scenario",
             "04:29 [하위] main 장면은 기대대로입니다. 나머지 시나리오의 핵심 글자를 뽑습니다.",
             "04:29 [하위] 명령: Dump key DOM text for boundary scenarios",
-            "04:29 [하위] 명령: Test broken and empty json files"
+            "04:29 [하위] 명령: Test broken and empty json files",
+            "04:30 [하위] 깨진 running.json은 빨간 띠 안내가 나오지만, 깨진 cards.json은 안내 없이 카드 목록이 비는 것을 발견했습니다(기록). 인터넷 끊김을 재현합니다.",
+            "04:30 [하위] 명령: Find offline option in agent-browser"
           ]
         }
       }
