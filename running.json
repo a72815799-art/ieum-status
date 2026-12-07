@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:00:02Z",
+    "heartbeat": "2026-12-07T17:00:06Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-07T16:59:56Z",
-          "step": 220,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T17:00:05Z",
+          "step": 221,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts…",
           "kind": "run",
-          "last": "2026-12-07T17:00:01Z",
+          "last": "2026-12-07T17:00:02Z",
           "step": 161,
           "lines": [
             "01:57 Codex 검토를 마쳤습니다(12회). 이제 기억 없는 검증팀을 verify 작업트리에서 띄웁니다. 먼저 작업트리를 최신 코드로 맞춥니다.",
