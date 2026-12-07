@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:23:36Z",
+    "heartbeat": "2026-12-07T14:23:42Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:23:36Z",
-          "step": 46,
+          "activity": "명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localh…",
+          "kind": "run",
+          "last": "2026-12-07T14:23:40Z",
+          "step": 47,
           "lines": [
-            "23:21 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" card.kind = stateKind(card.state); out.cards.push(car…",
-            "23:21 명령: grep -n \"badge\\|\\\\\\\\\\*\" scripts/cards-export.mjs | head; node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^not ok|# (pass|fail)\"; grep …",
             "23:21 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^not ok|^# (pass|fail)\"; sed -n 38,46p scripts/test/cards-export.test.mjs; sed -n 132,…",
             "23:22 Old expected objects lack the new fields — 테스트가 옛 모양을 가정한 것이라 기대값에 두 칸을 더합니다(이유를 검토 기록에 적겠습니다).",
             "23:22 명령: sed -i \"s/room: '시험방', kind: 'done',$/room: '시험방', kind: 'done', badge: '완료', section: 'archive',/\" scripts/test/cards-export.test.mjs && node --test…",
@@ -46,7 +44,9 @@
             "23:23 로컬에서 화면을 확인합니다(시험용 사본은 자료 주소만 로컬로 바꿈).",
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…",
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/claude-settings && node scripts/cards-export.mjs 전달메모/작업대장.md $T/cards.json && curl -s https://a72815799-art…",
-            "23:23 읽기: live1280.png"
+            "23:23 읽기: live1280.png",
+            "23:23 화면이 기대대로 나옵니다(상태 칸 배지·자료실 자동 이동·링크 차례). 휴대폰 폭도 봅니다.",
+            "23:23 명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localhost:8765/live.html >/dev/null 2>&1; sleep 3; agent-bro…"
           ]
         }
       }
