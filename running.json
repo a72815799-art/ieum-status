@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:29:00Z",
+    "heartbeat": "2026-12-07T16:29:04Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T16:28:59Z",
-          "step": 26,
+          "activity": "명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok\" | head",
+          "kind": "run",
+          "last": "2026-12-07T16:29:03Z",
+          "step": 28,
           "lines": [
-            "01:24 명령: cd /c/projects/card31-verify-1208 && git status --short | head -20; ls docs/verify 2>/dev/null; ls; find . -newer scripts/REVIEW-live.md -type f -not…",
-            "01:24 검증팀이 1~8번 기준을 검증하다 세션이 끊긴 상태였습니다(캡처만 있고 보고서 없음). 그 뒤 추가된 합격 기준 9가 코드에 들어갔는지 확인합니다.",
             "01:24 명령: cd /c/projects/ieum-status-dev && git diff --stat; wc -c live.html; grep -n \"HEAD\\|SKEY\\|서류\\|끊김\\|자동 보고\\|stateBadge\\|section\" live.html | head -50; gr…",
             "01:24 명령: cd /c/projects/claude-settings && sed -n 40,75p scripts/cards-export.mjs; cd /c/projects/ieum-status-dev && sed -n 55,200p live.html",
             "01:25 명령: cd /c/projects/claude-settings && git show --stat d809a47 | head; git show d809a47 | grep -n \"HEAD\\|SKEY\" | head -20; cat /c/projects/ieum-status-dev…",
@@ -46,7 +44,9 @@
             "01:28 읽기: cards-export.test.mjs",
             "01:28 고치기: cards-export.test.mjs",
             "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok|✖\" | head",
-            "01:28 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…"
+            "01:28 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
+            "01:28 고치기: cards-export.test.mjs",
+            "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok\" | head"
           ]
         }
       }
