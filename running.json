@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:44:51Z",
+    "heartbeat": "2026-12-07T19:45:01Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-07T19:44:45Z",
-          "step": 93,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T19:45:01Z",
+          "step": 95,
           "lines": []
         }
       }
