@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:17:57Z",
+    "heartbeat": "2026-12-07T15:18:07Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish — 원격 주소가 다른 복제본은 실패로 끝내고 손대지…",
           "kind": "run",
-          "last": "2026-12-07T15:17:34Z",
+          "last": "2026-12-07T15:18:01Z",
           "step": 225,
           "lines": [
             "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …",
