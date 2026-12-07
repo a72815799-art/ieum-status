@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:36:14Z",
+    "heartbeat": "2026-12-07T16:36:20Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:35:49Z",
+          "last": "2026-12-07T16:36:16Z",
           "step": 199,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail)|Error|expected…",
-          "kind": "run",
-          "last": "2026-12-07T16:36:12Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:36:14Z",
           "step": 84,
           "lines": [
             "01:33 명령: cd /c/projects/claude-settings && ls node_modules 2>/dev/null | head; ls /c/projects/card31-verify-1208/verify 2>/dev/null | head; cat package.json 2…",
