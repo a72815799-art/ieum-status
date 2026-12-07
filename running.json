@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:32:47Z",
+    "heartbeat": "2026-12-07T15:32:51Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Add test card 99 and wait for it in public cards.json",
           "kind": "run",
-          "last": "2026-12-07T15:32:43Z",
+          "last": "2026-12-07T15:32:47Z",
           "step": 288,
           "lines": [
             "00:29 [하위] ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
