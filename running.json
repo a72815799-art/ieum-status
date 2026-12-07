@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:37Z",
+    "heartbeat": "2026-12-07T15:29:42Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:29:11Z",
+          "last": "2026-12-07T15:29:38Z",
           "step": 129,
           "lines": []
         }
@@ -24,10 +24,9 @@
           "private": false,
           "activity": "[하위] 생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T15:29:36Z",
-          "step": 272,
+          "last": "2026-12-07T15:29:41Z",
+          "step": 273,
           "lines": [
-            "00:26 [하위] 명령: List projects and check run.html status",
             "00:26 [하위] 명령: Check why 아이템발굴 not in results",
             "00:26 [하위] 잠긴 페이지(S17~S19)를 새 브라우저 세션에서 엽니다. 열쇠는 출력에서 가립니다.",
             "00:26 [하위] 명령: Check agent-browser session options",
@@ -46,7 +45,8 @@
             "00:29 [하위] 잠긴 페이지는 열쇠를 기억하지 않고 예전 기억도 지웁니다. 매뉴얼이 이와 맞는지 확인합니다.",
             "00:29 [하위] 명령: Check manual statements on key, archive, timing",
             "00:29 [하위] 명령: Read manual archive section and check PDF",
-            "00:29 [하위] 명령: Extract text from manual PDF"
+            "00:29 [하위] 명령: Extract text from manual PDF",
+            "00:29 [하위] 명령: Extract PDF text with pypdf"
           ]
         }
       }
