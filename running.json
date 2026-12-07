@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:39:34Z",
+    "heartbeat": "2026-12-07T16:39:44Z",
     "cards": [
       {
         "no": 26,
@@ -22,15 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "도구: browser_run_code_unsafe",
-          "kind": "tool",
-          "last": "2026-12-07T16:39:32Z",
-          "step": 97,
+          "activity": "명령: cd /c/projects/claude-settings/.codex-runs && until [ -s c31-r10-out.md ] || ! pgrep -f \"c31-r1…",
+          "kind": "run",
+          "last": "2026-12-07T16:39:44Z",
+          "step": 100,
           "lines": [
-            "01:35 시험 190/190 통과. 5번(시험 공백): live.html을 가짜 화면(DOM)에서 돌리는 자동 시험을 만듭니다.",
-            "01:36 쓰기: live-html.test.mjs",
-            "01:36 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…",
-            "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail)|Error|expected|actual\" | head -40",
             "01:36 쓰기: live-html.test.mjs",
             "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|\\+ |\\- \" | head -40",
             "01:36 명령: node --test --test-name-pattern=\"S24 합격\" scripts/test/live-html.test.mjs 2>&1 | grep -A12 \"AssertionError\" | head -20",
@@ -46,7 +42,11 @@
             "01:39 명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head",
             "01:39 명령: node -e \" import('./scripts/md-lite.mjs').then(m=>{const fs=require('fs');fs.writeFileSync('.codex-runs/manual31.html',m.mdPage(fs.readFileSync('C:/p…",
             "01:39 도구: ToolSearch",
-            "01:39 도구: browser_run_code_unsafe"
+            "01:39 도구: browser_run_code_unsafe",
+            "01:39 명령: cd /c/projects/ieum-status-dev && wc -c docs/매뉴얼.md docs/매뉴얼.pdf; (pdftotext -enc UTF-8 docs/매뉴얼.pdf - 2>/dev/null | grep -m3 \"서류상\\|자동 보고\") || echo n…",
+            "01:39 매뉴얼 PDF를 다시 만들었고 한글이 정상으로 나옵니다. 이제 Codex 10회차가 끝나기를 기다립니다.",
+            "01:39 도구: ToolSearch",
+            "01:39 명령: cd /c/projects/claude-settings/.codex-runs && until [ -s c31-r10-out.md ] || ! pgrep -f \"c31-r10\" >/dev/null 2>&1 && [ $(( $(date +%s) - $(stat -c %Y…"
           ]
         }
       }
