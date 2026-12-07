@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:04:56Z",
+    "heartbeat": "2026-12-07T15:05:16Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:04:43Z",
+          "last": "2026-12-07T15:05:13Z",
           "step": 99,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: T=/tmp/tmp.SRmmu8nanV/st; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects…",
-          "kind": "run",
-          "last": "2026-12-07T15:04:53Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:05:13Z",
           "step": 164,
           "lines": [
             "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
