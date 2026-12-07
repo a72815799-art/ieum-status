@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:17:32Z",
+    "heartbeat": "2026-12-07T14:17:42Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: $d = [Environment]::GetFolderPath('MyDocuments'); Get-ChildItem \"$d\\이음랩\" -Recurse -Depth 2 | Se…",
-          "kind": "run",
-          "last": "2026-12-07T14:17:31Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:17:41Z",
           "step": 19,
           "lines": [
             "23:14 명령: sed -i '62s/| 개발실(PC) | 개발 지시(이어서) |/| 개발실(PC) | 진행 중(12\\/07 23:3x PC 개발실) |/' 전달메모/작업대장.md && sed -n '62p' 전달메모/작업대장.md | cut -c1-200 && date \"+%H:%…",
