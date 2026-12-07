@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:29:21Z",
+    "heartbeat": "2026-12-07T19:29:31Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:29:06Z",
+          "last": "2026-12-07T19:29:27Z",
           "step": 22,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] main 장면은 기대대로입니다. 나머지 시나리오의 핵심 글자를 뽑습니다.",
-          "kind": "say",
-          "last": "2026-12-07T19:29:19Z",
-          "step": 38,
+          "activity": "[하위] 명령: Dump key DOM text for boundary scenarios",
+          "kind": "run",
+          "last": "2026-12-07T19:29:26Z",
+          "step": 39,
           "lines": [
-            "04:25 명령: cd /c/projects/claude-settings && ls scripts | grep -i -E \"relay|중계|board|db|cards\" ; grep -rn -l \"현황판 중계\" 공통규칙*.md 2>/dev/null | head -3",
             "04:25 [하위] 명령: Run node test suite",
             "04:25 명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8",
             "04:25 카드 31 검증을 다시 시작했습니다. 검증팀은 아직 돌고 있어서 결과는 나오지 않았습니다.",
@@ -46,7 +45,8 @@
             "04:27 [하위] 명령: Capture all scenarios at 1280 and 390",
             "04:29 [하위] DOM 내용을 글로 뽑아 판정하는 도구를 만듭니다.",
             "04:29 [하위] 명령: Dump DOM text for main scenario",
-            "04:29 [하위] main 장면은 기대대로입니다. 나머지 시나리오의 핵심 글자를 뽑습니다."
+            "04:29 [하위] main 장면은 기대대로입니다. 나머지 시나리오의 핵심 글자를 뽑습니다.",
+            "04:29 [하위] 명령: Dump key DOM text for boundary scenarios"
           ]
         }
       }
