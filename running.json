@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:33:41Z",
+    "heartbeat": "2026-12-07T19:33:44Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T19:33:39Z",
-          "step": 56,
+          "activity": "[하위] 명령: Capture runner window and after close",
+          "kind": "run",
+          "last": "2026-12-07T19:33:42Z",
+          "step": 57,
           "lines": [
-            "04:31 [하위] 읽기: S_judge9_1280.png",
             "04:31 [하위] 읽기: S_main_390.png",
             "04:31 [하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다.",
             "04:31 [하위] 명령: Fetch public data and summarize",
@@ -46,7 +45,8 @@
             "04:33 [하위] 창은 29초 뒤 닫혔고 잠금·live·실행기 파일도 지워졌습니다. 글 깨짐은 bash로 옮길 때 생긴 것이므로 로그 파일을 UTF-8로 직접 읽습니다.",
             "04:33 [하위] 명령: Read session log as UTF-8",
             "04:33 [하위] 로그는 한글 정상·진행 글 흐름·마지막 보고까지 맞습니다. 창 자체를 찍기 위해 창 핸들이 없으면 화면 전체를 찍도록 검증 도구를 고칩니다.",
-            "04:33 [하위] 고치기: window-test.ps1"
+            "04:33 [하위] 고치기: window-test.ps1",
+            "04:33 [하위] 명령: Capture runner window and after close"
           ]
         }
       }
