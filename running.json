@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:34:42Z",
+    "heartbeat": "2026-12-07T14:34:53Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:34:20Z",
+          "last": "2026-12-07T14:34:50Z",
           "step": 67,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -…",
+          "activity": "명령: python -c \" p='scripts/results-publish.mjs' b=open(p,'rb').read() b=b.replace(b'\\x00', bytes([9…",
           "kind": "run",
-          "last": "2026-12-07T14:34:42Z",
-          "step": 80,
+          "last": "2026-12-07T14:34:52Z",
+          "step": 81,
           "lines": [
-            "23:27 명령: cd /c/projects/ieum-status-dev && git add docs/매뉴얼.pdf && git commit -qm \"매뉴얼 PDF 갱신 (카드 31 자료실·배지) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && for…",
             "23:27 Codex 시험 작성이 끝나기를 기다립니다.",
             "23:27 명령: sleep 1; tail -c 400 /c/projects/claude-settings/.codex-runs/tests31b-log.txt; ls /c/projects/claude-settings/scripts/test/",
             "23:28 Codex가 아직 쓰는 중입니다. 끝나면 알림이 옵니다.",
@@ -46,7 +45,8 @@
             "23:33 명령: node -e 'const fs=require(\"fs\");const p=\"scripts/results-publish.mjs\";fs.writeFileSync(p,fs.readFileSync(p,\"utf8\").replace(\"\\u0000\",\"\\\\0\"))' && tr -d…",
             "23:33 명령: grep -n -a -P \"\\x00\" scripts/results-publish.mjs | cat -A | cut -c1-120; sed -n 86p scripts/results-publish.mjs | od -c | sed -n 3,6p",
             "23:34 명령: perl -pi -e 's/\\x00/\\\\0/g' scripts/results-publish.mjs && tr -d -c '\\000' < scripts/results-publish.mjs | wc -c && sed -n 86p scripts/results-publish…",
-            "23:34 명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -0777 -pe 's/\\x00/\\\\0/g' scripts/results-publish.mjs > …"
+            "23:34 명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -0777 -pe 's/\\x00/\\\\0/g' scripts/results-publish.mjs > …",
+            "23:34 명령: python -c \" p='scripts/results-publish.mjs' b=open(p,'rb').read() b=b.replace(b'\\x00', bytes([92,48])) open(p,'wb').write(b) print(b.count(b'\\x00'))\"…"
           ]
         }
       }
