@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:54:25Z",
+    "heartbeat": "2026-12-07T14:54:35Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node scripts/results-publish.mjs --print && grep -o '\"label\": \"[^\"]*\"' /c/projects/ieum-status-…",
+          "activity": "명령: ls -d /c/projects/ieum-status-results.lock 2>&1; cd /c/projects/ieum-status-results && git stat…",
           "kind": "run",
-          "last": "2026-12-07T14:54:10Z",
-          "step": 128,
+          "last": "2026-12-07T14:54:33Z",
+          "step": 129,
           "lines": [
-            "23:47 고치기: results-publish.mjs",
             "23:47 고치기: results-publish.mjs",
             "23:47 Now the remaining simple replacements (no backslash issues) via node:",
             "23:47 명령: cat > /tmp/fix4.mjs <<'EOF' import fs from 'node:fs'; const p = process.argv[2]; let s = fs.readFileSync(p, 'utf8'); const rep = (a, b) => { if (!s.i…",
@@ -46,7 +45,8 @@
             "23:53 제 시험 기대값의 차례가 틀렸습니다(파일 이름 차례로 나옴 — 제품 동작은 맞음). 시험을 고칩니다.",
             "23:53 명령: sed -i \"s/ assert.deepEqual(labels, \\['실행', '최종보고(2차)', '최종보고(1차)', '그 밖 자료 1', '실행 방법'\\]);/ assert.deepEqual(labels, ['실행', '최종보고(2차)', '그 밖 자료 1', …",
             "23:54 176/176. 실제로 다시 올리고(열쇠 지문이 해시에 들어가 전부 새로 잠김) 기록합니다.",
-            "23:54 명령: node scripts/results-publish.mjs --print && grep -o '\"label\": \"[^\"]*\"' /c/projects/ieum-status-results/results.json | sort | uniq -c"
+            "23:54 명령: node scripts/results-publish.mjs --print && grep -o '\"label\": \"[^\"]*\"' /c/projects/ieum-status-results/results.json | sort | uniq -c",
+            "23:54 명령: ls -d /c/projects/ieum-status-results.lock 2>&1; cd /c/projects/ieum-status-results && git status -sb | head -3; git log --oneline -2; cd /c/projects…"
           ]
         }
       }
