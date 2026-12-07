@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:27:02Z",
+    "heartbeat": "2026-12-07T14:27:12Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:26:46Z",
+          "last": "2026-12-07T14:27:11Z",
           "step": 48,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "Codex가 시험을 쓰는 동안(그동안 claude-settings 파일은 건드리지 않음) ieum-status 설명서를 고칩니다.",
-          "kind": "say",
-          "last": "2026-12-07T14:26:57Z",
-          "step": 60,
+          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && cat >> README.md <<'EOF' ### cards.js…",
+          "kind": "run",
+          "last": "2026-12-07T14:27:12Z",
+          "step": 61,
           "lines": [
-            "23:23 명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localhost:8765/live.html >/dev/null 2>&1; sleep 3; agent-bro…",
             "23:23 가로 넘침 없음(390/390). 이제 커밋합니다. 열쇠를 비공개 저장소에 두는 결정은 질문함에 '스스로 정함'으로 남기겠습니다.",
             "23:23 명령: cd /c/projects/claude-settings && ls 전달메모/질문함/ | head -30; tail -30 전달메모/질문함/claude-settings.md 2>/dev/null | head -30",
             "23:23 명령: tail -25 전달메모/질문함/이음랩.md",
@@ -46,7 +45,8 @@
             "23:26 명령: cd /c/projects/claude-settings && python - <<'EOF' p='scripts/REVIEW-live.md' s=open(p,encoding='utf-8').read() s=s.replace(\"## 구현(개발실 12/07)\",\"\"\"## …",
             "23:26 명령: git add scripts/REVIEW-live.md && git commit -qm \"카드 31: 기준 6·7·8 계획·점검표·실측 Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && git pull -q --rebase && git…",
             "23:26 명령: cat > .codex-runs/tests31b-prompt.txt <<'EOF' 너는 시험 작성자다. 저장소 claude-settings의 작업대장 카드 31 '덧붙인 합격 기준 6·7·8'에 대한 자동 시험을 쓴다. 먼저 읽을 것: scripts/REVIEW-li…",
-            "23:26 Codex가 시험을 쓰는 동안(그동안 claude-settings 파일은 건드리지 않음) ieum-status 설명서를 고칩니다."
+            "23:26 Codex가 시험을 쓰는 동안(그동안 claude-settings 파일은 건드리지 않음) ieum-status 설명서를 고칩니다.",
+            "23:27 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && cat >> README.md <<'EOF' ### cards.json의 `badge`·`section` — 배지와 구역(2026-12-07, 카드 31 기준 6·…"
           ]
         }
       }
