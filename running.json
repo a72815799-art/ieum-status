@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:24:57Z",
+    "heartbeat": "2026-12-07T18:25:03Z",
     "cards": [
       {
         "no": 31,
@@ -9,9 +9,9 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "명령: grep -n \"점검표\\|^## \\|^### \" scripts/REVIEW-live.md | head -40",
-          "kind": "run",
-          "last": "2026-12-07T18:24:56Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T18:25:03Z",
           "step": 17,
           "lines": [
             "03:23 ↳ 오류: Exit code 1 ## main...origin/main [behind 60] e6b8af7 2026-12-08 01:58:07 +0900 카드 31: 최종보고 초안 — Co…",
