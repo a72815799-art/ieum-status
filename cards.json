@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T16:00:10Z",
+  "generatedAt": "2026-12-07T16:00:33Z",
   "source": {
-    "commit": "ab953cc50f80904a2f4c7aec99cd7ed33d18e240",
-    "committedAt": "2026-12-07T15:59:53Z"
+    "commit": "15a57a01ff5ab3f4f5736e485b65d0c86e9d4b40",
+    "committedAt": "2026-12-07T16:00:20Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
