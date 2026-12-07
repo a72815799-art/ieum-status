@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:15:34Z",
+    "heartbeat": "2026-12-07T14:15:41Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:15:33Z",
-          "step": 8,
+          "last": "2026-12-07T14:15:38Z",
+          "step": 9,
           "lines": []
         }
       },
@@ -24,8 +24,8 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T14:15:33Z",
-          "step": 10,
+          "last": "2026-12-07T14:15:40Z",
+          "step": 12,
           "lines": [
             "23:14 세션 시작 (모델 claude-opus-5-5)",
             "23:14 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
@@ -40,7 +40,9 @@
             "23:15 명령: cd /c/projects/ieum-status && git pull -q 2>&1|tail -2; git status -sb | head; git log --oneline -15; head -60 docs/handoff.md; ls; cat ../ieum-statu…",
             "23:15 ↳ 오류: Exit code 1 ## main...origin/main [ahead 1] 1dc72db 실행 신호: edd86360 카드 26,31 18340e1 실행 신호: edd8636…",
             "23:15 명령: git log --oneline --since=\"2026-12-07 12:00\" | grep -i -E \"31|live|실시간|진행\" | head -30; ls docs 2>/dev/null | head; ls scripts | head -50",
-            "23:15 명령: git show --stat eeee8f0 | head; cat scripts/REVIEW-live.md | head -150"
+            "23:15 명령: git show --stat eeee8f0 | head; cat scripts/REVIEW-live.md | head -150",
+            "23:15 명령: cd /c/projects/ieum-status && cat README.md | head -80; ls docs; ls -la .github/workflows 2>/dev/null; cd /c/projects/claude-settings && grep -rl \"자료…",
+            "23:15 명령: cat 전달메모/인계_2026-12-07_1805.md | head -80; grep -rn -i \"artifact\\|현황판 화면\\|status-board\\|현황판.html\" 관제탑지침/*.md 2>/dev/null | head -20"
           ]
         }
       }
