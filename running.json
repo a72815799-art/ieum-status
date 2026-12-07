@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:20:32Z",
+    "heartbeat": "2026-12-07T14:20:42Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:20:28Z",
-          "step": 23,
+          "last": "2026-12-07T14:20:39Z",
+          "step": 25,
           "lines": []
         }
       },
@@ -24,10 +24,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T14:19:47Z",
-          "step": 24,
+          "last": "2026-12-07T14:20:41Z",
+          "step": 25,
           "lines": [
-            "23:15 명령: git log --oneline --since=\"2026-12-07 12:00\" | grep -i -E \"31|live|실시간|진행\" | head -30; ls docs 2>/dev/null | head; ls scripts | head -50",
             "23:15 명령: git show --stat eeee8f0 | head; cat scripts/REVIEW-live.md | head -150",
             "23:15 명령: cd /c/projects/ieum-status && cat README.md | head -80; ls docs; ls -la .github/workflows 2>/dev/null; cd /c/projects/claude-settings && grep -rl \"자료…",
             "23:15 명령: cat 전달메모/인계_2026-12-07_1805.md | head -80; grep -rn -i \"artifact\\|현황판 화면\\|status-board\\|현황판.html\" 관제탑지침/*.md 2>/dev/null | head -20",
@@ -46,7 +45,8 @@
             "23:18 명령: sed -n '1,30p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -n -E '^\\s*([-*]|[0-9]+\\.) |^>|!\\[|^~~~|^\\x60\\x60\\x60' \"/c/Users/~/Documents/이음랩…",
             "23:19 쓰기: md-lite.mjs",
             "23:19 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\claude-settings\\script…",
-            "23:19 쓰기: md-lite.mjs"
+            "23:19 쓰기: md-lite.mjs",
+            "23:20 쓰기: results-publish.mjs"
           ]
         }
       }
