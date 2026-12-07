@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:59:25Z",
+    "heartbeat": "2026-12-07T14:59:36Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:59:25Z",
-          "step": 142,
+          "activity": "고치기: dev-watch-lib.ps1",
+          "kind": "edit",
+          "last": "2026-12-07T14:59:35Z",
+          "step": 144,
           "lines": [
-            "23:54 명령: node scripts/results-publish.mjs --print && grep -o '\"label\": \"[^\"]*\"' /c/projects/ieum-status-results/results.json | sort | uniq -c",
-            "23:54 명령: ls -d /c/projects/ieum-status-results.lock 2>&1; cd /c/projects/ieum-status-results && git status -sb | head -3; git log --oneline -2; cd /c/projects…",
-            "23:54 명령: sed -i \"s/const deadline = Date.now() + (opts.timeoutMs ?? 120_000);/const deadline = Date.now() + (opts.timeoutMs ?? 300_000);/; s/전체 시간 제한 기본 120초.…",
             "23:55 명령: sed -i \"s/if (Date.now() - statSync(lock).mtimeMs > 180_000)/if (Date.now() - statSync(lock).mtimeMs > 360_000)/\" scripts/results-publish.mjs && grep…",
             "23:56 명령: grep -n \"S20(원본\\|S8·S9(조용\" scripts/REVIEW-live.md | cut -c1-200",
             "23:56 역슬래시가 깨졌습니다. Edit 도구로 고칩니다.",
@@ -46,7 +43,10 @@
             "23:58 Codex가 \"원 지시문 57~60줄\"을 근거로 듭니다. 지시문이 그 사이 바뀌었는지 확인합니다.",
             "23:58 명령: git log --oneline -5 -- \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; wc -l \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; sed -n 40,80p \"전달메모/지시문/ieum-status-2-지금무엇을…",
             "23:59 명령: grep -n \"running-report\\|Exit(0)\\|Start-Sleep\\|끝:\" scripts/dev-watch-lib.ps1 | head -20",
-            "23:59 읽기: dev-watch-lib.ps1"
+            "23:59 읽기: dev-watch-lib.ps1",
+            "23:59 찾기: @'|'@|\\{ROOT\\}'|Replace\\('\\{ROOT\\}'",
+            "23:59 고치기: dev-watch-lib.ps1",
+            "23:59 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…"
           ]
         }
       }
