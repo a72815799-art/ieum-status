@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:12:36Z",
+    "heartbeat": "2026-12-07T15:12:48Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:12:17Z",
+          "last": "2026-12-07T15:12:47Z",
           "step": 114,
           "lines": []
         }
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:12:35Z",
-          "step": 202,
+          "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; powershell -NoProfil…",
+          "kind": "run",
+          "last": "2026-12-07T15:12:47Z",
+          "step": 205,
           "lines": [
-            "00:09 명령: agent-browser eval \"document.body.innerText.includes('보호됨')+' '+document.fonts.check('16px \\\"Malgun Gothic\\\"')\" 2>&1|tail -1; agent-browser screensho…",
-            "00:09 Codex 검토가 진행 중입니다(기록이 늘고 있음). 그동안 검증팀 작업트리를 준비합니다.",
-            "00:09 명령: cd /c/projects/claude-settings && git worktree list; ls /c/projects | grep -i verify; git branch -a | grep -i verify | head",
             "00:09 Codex 결과가 나오면 고칠 것이 생길 수 있어서, 작업트리는 수정 뒤에 만듭니다. Codex가 끝나기를 기다립니다.",
             "00:09 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review6-out.md\" ] && break; sleep 10; done; ls -la \"$TEMP\"/c31-review6-*; tail -c 300 \"$TEMP/c31-review6-out…",
             "00:09 읽기: c31-review6-out.md",
@@ -46,7 +43,10 @@
             "00:11 시험을 돌립니다.",
             "00:11 명령: node --test scripts/test/ 2>&1 | grep -E \"^# (tests|pass|fail)|^not ok|✖\" | head -20",
             "00:12 명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | grep -A15 \"not ok\" | head -30",
-            "00:12 명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | sed -n 1,40p"
+            "00:12 명령: node --test --test-name-pattern=\"6회차 3번\" scripts/test/results-publish.test.mjs 2>&1 | sed -n 1,40p",
+            "00:12 고치기: results-publish.mjs",
+            "00:12 고치기: results-publish.mjs",
+            "00:12 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; powershell -NoProfile -Command \"Invoke-Pester -Path scripts/test -PassThru…"
           ]
         }
       }
