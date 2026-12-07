@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:24:54Z",
+    "heartbeat": "2026-12-07T19:25:11Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:24:47Z",
+          "last": "2026-12-07T19:25:06Z",
           "step": 12,
           "lines": []
         }
@@ -22,15 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "검증팀(기억 없는 새 하위 세션)을 띄웁니다.",
+          "activity": "검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다.",
           "kind": "say",
-          "last": "2026-12-07T19:24:44Z",
-          "step": 17,
+          "last": "2026-12-07T19:25:10Z",
+          "step": 19,
           "lines": [
-            "04:23 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3 && grep -n \"31\" 전달메모/작업대장.md | head -20",
-            "04:23 명령: grep -n \"^| 31 |\" 전달메모/작업대장.md; sed -n 1,30p 전달메모/작업대장.md | cut -c1-300",
-            "04:23 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=io.open(p,encoding='utf-8').read() old='| 개발실(PC) | 개발 지시 — 밤샘 지킴이 04:20 되살림(3번째, 세션 끊김) |' assert s.co…",
-            "04:23 명령: git status -sb | head -3; cat \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"",
             "04:23 명령: cd /c/projects && ls -d ieum-status* 2>/dev/null; cd ieum-status 2>/dev/null && git status -sb | head -5 && git log --oneline -15 && head -60 docs/ha…",
             "04:23 ↳ 오류: Exit code 1 ieum-status ieum-status-dev ieum-status-results ieum-status.lock ## main...origin/main …",
             "04:23 명령: cd /c/projects/ieum-status-dev && git status -sb | head -5 && git log --oneline -15 && git branch -a | head; ls; ls docs 2>/dev/null",
@@ -46,7 +42,11 @@
             "04:24 명령: git checkout -q --detach origin/master 2>&1 | head -3; git status -sb | head -2; grep -n -E \"^#|검증|점검표|S1[0-9]|S2[0-9]\" scripts/REVIEW-live.md | head…",
             "04:24 명령: git log --all --oneline -- 'docs/verify/*31*' 'docs/verify/card31*' | head; git ls-tree -r --name-only origin/verify/card31 2>/dev/null | grep docs/v…",
             "04:24 명령: git checkout -q verify/card31 && git merge -q --ff-only origin/master && git log --oneline -1 && node C:/projects/claude-settings/scripts/status-repo…",
-            "04:24 검증팀(기억 없는 새 하위 세션)을 띄웁니다."
+            "04:24 검증팀(기억 없는 새 하위 세션)을 띄웁니다.",
+            "04:25 하위 세션: 카드 31 독립 검증팀",
+            "04:25 [하위] 먼저 작업 폴더 상태와 읽을 문서를 확인합니다.",
+            "04:25 [하위] 명령: Show worktree status and files",
+            "04:25 검증팀이 돌고 있는 동안 작업대장 카드에 진행 상황을 적어 둡니다."
           ]
         }
       }
