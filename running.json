@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:20:06Z",
+    "heartbeat": "2026-12-07T15:20:11Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' for (const missing of ['doneAt', 'pcPath']…",
           "kind": "run",
-          "last": "2026-12-07T15:20:06Z",
+          "last": "2026-12-07T15:20:09Z",
           "step": 231,
           "lines": [
             "00:16 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review7-out.md\" ] && break; sleep 10; done; ls -la \"$TEMP\"/c31-review7-*; cat \"$TEMP/c31-review7-out.md\"",
