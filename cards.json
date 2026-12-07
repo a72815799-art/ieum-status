@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T16:31:45Z",
+  "generatedAt": "2026-12-07T16:39:01Z",
   "source": {
-    "commit": "5b6a0452939e2bc6127ac6925243ecd62c022455",
-    "committedAt": "2026-12-07T16:31:30Z"
+    "commit": "4b1ee2a95ea5a3e27f32565a761b26aa4f7a1ab1",
+    "committedAt": "2026-12-07T16:38:49Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -53,7 +53,7 @@
       "due": "12/06",
       "updated": "12/07 15:35",
       "room": "",
-      "head": "완료 12/07 15",
+      "head": "완료 12/07 15:35",
       "kind": "done",
       "badge": "완료",
       "section": "archive"
