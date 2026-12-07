@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:25:28Z",
+    "heartbeat": "2026-12-07T15:25:37Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T15:25:12Z",
-          "step": 125,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:25:36Z",
+          "step": 126,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Test stateBadge edge cases and compare ledger to public cards",
+          "activity": "[하위] 명령: Open public live.html at 1280 width",
           "kind": "run",
-          "last": "2026-12-07T15:25:26Z",
-          "step": 252,
+          "last": "2026-12-07T15:25:34Z",
+          "step": 253,
           "lines": [
-            "00:22 검증 결과가 오기 전까지 보고서 본문(만든 것·검토·알림)을 먼저 써 둡니다. 검증 결과 칸은 결과를 받은 뒤 채웁니다.",
-            "00:22 읽기: 최종보고.md",
             "00:22 [하위] 명령: Read criteria sections of REVIEW-live.md",
             "00:22 [하위] 시험부터 돌립니다.",
             "00:23 [하위] 명령: Run node test suite",
@@ -46,7 +44,9 @@
             "00:25 [하위] 명령: Inspect cards.json badge/section",
             "00:25 [하위] 명령: Read stateBadge function",
             "00:25 [하위] 명령: Read BADGE table and list cards",
-            "00:25 [하위] 명령: Test stateBadge edge cases and compare ledger to public cards"
+            "00:25 [하위] 명령: Test stateBadge edge cases and compare ledger to public cards",
+            "00:25 [하위] 카드 표는 작업대장과 31장 모두 일치. 이제 공개 live.html을 브라우저로 봅니다.",
+            "00:25 [하위] 명령: Open public live.html at 1280 width"
           ]
         }
       }
