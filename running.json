@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:47:04Z",
+    "heartbeat": "2026-12-07T16:47:15Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "읽기: live.html",
-          "kind": "read",
-          "last": "2026-12-07T16:46:55Z",
-          "step": 112,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:47:15Z",
+          "step": 114,
           "lines": [
-            "01:39 명령: cd /c/projects/claude-settings/.codex-runs && until [ -s c31-r10-out.md ] || ! pgrep -f \"c31-r10\" >/dev/null 2>&1 && [ $(( $(date +%s) - $(stat -c %Y…",
-            "01:39 Meanwhile, commit the regenerated manual PDF.",
             "01:39 명령: git add docs/매뉴얼.pdf && git commit -qm \"카드 31: 매뉴얼 PDF 다시 만듦(기준 9 설명) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && for i in 1 2 3; do git pull -q --…",
             "01:40 Codex 10회차 결과를 기다립니다(끝나면 알림이 옵니다).",
             "01:40 현황판: 이번 차례에는 작업대장을 바꾸지 않았습니다(카드 31은 앞 차례에 이미 '진행 중'으로 push됨). 이 PC 세션에는 현황판 DB 도구도 없어서, 현황판은 PC 감시와 매시 현황판 중계가 작업대장을 보고 맞춥니다.",
@@ -46,7 +44,9 @@
             "01:46 명령: cd /c/projects/ieum-status-dev && grep -n \"pcStale\\|lastMove\\|function machineOf\\|isPaperRunning\\|function paperBadge\\|lateRows\\|const last = \\|const…",
             "01:46 읽기: live.html",
             "01:46 고치기: live.html",
-            "01:46 읽기: live.html"
+            "01:46 읽기: live.html",
+            "01:47 고치기: live.html",
+            "01:47 고치기: live.html"
           ]
         }
       }
