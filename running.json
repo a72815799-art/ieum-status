@@ -1,7 +1,34 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:23:08Z",
-    "cards": []
+    "heartbeat": "2026-12-07T18:23:12Z",
+    "cards": [
+      {
+        "no": 26,
+        "since": "2026-12-07T18:23:11Z",
+        "live": {
+          "project": "1208 0318",
+          "private": true,
+          "activity": "세션 시작",
+          "kind": "start",
+          "last": "2026-12-07T18:23:12Z",
+          "step": 0,
+          "lines": []
+        }
+      },
+      {
+        "no": 31,
+        "since": "2026-12-07T18:23:11Z",
+        "live": {
+          "project": "1208 0318",
+          "private": false,
+          "activity": "세션 준비 중",
+          "kind": "start",
+          "last": "2026-12-07T18:23:12Z",
+          "step": 0,
+          "lines": []
+        }
+      }
+    ]
   }
 ]
