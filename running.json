@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:33:44Z",
+    "heartbeat": "2026-12-07T16:33:50Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:33:18Z",
+          "last": "2026-12-07T16:33:48Z",
           "step": 197,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && sed -n '/renderBoard(byNo) {/,$p' live.html | tail -25",
-          "kind": "run",
-          "last": "2026-12-07T16:33:42Z",
-          "step": 72,
+          "activity": "고치기: live.html",
+          "kind": "edit",
+          "last": "2026-12-07T16:33:49Z",
+          "step": 73,
           "lines": [
-            "01:32 고치기: 최종보고.md",
-            "01:32 명령: cd /c/projects/ieum-status-dev && grep -n \"작업 중\\|돌고 있\" docs/매뉴얼.md | head -20",
             "01:32 읽기: 매뉴얼.md",
             "01:32 고치기: 매뉴얼.md",
             "01:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #4 this session) First edit of C:\\projects\\…",
@@ -46,7 +44,9 @@
             "01:33 명령: cat /c/projects/claude-settings/.codex-runs/c31-r9-out.md",
             "01:33 Codex 9회차: 지적 5개, 모두 실제 문제로 보고 고칩니다.",
             "01:33 명령: cd /c/projects/claude-settings && ls node_modules 2>/dev/null | head; ls /c/projects/card31-verify-1208/verify 2>/dev/null | head; cat package.json 2…",
-            "01:33 명령: cd /c/projects/ieum-status-dev && sed -n '/renderBoard(byNo) {/,$p' live.html | tail -25"
+            "01:33 명령: cd /c/projects/ieum-status-dev && sed -n '/renderBoard(byNo) {/,$p' live.html | tail -25",
+            "01:33 Now fix 1·2·4 in live.html.",
+            "01:33 고치기: live.html"
           ]
         }
       }
