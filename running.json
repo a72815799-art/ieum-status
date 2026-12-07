@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:04:15Z",
+    "heartbeat": "2026-12-07T15:04:26Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: T=/tmp/tmp.SRmmu8nanV/st; cp /c/projects/ieum-status-dev/live.html $T/live.html; cp /c/projects…",
           "kind": "run",
-          "last": "2026-12-07T15:03:52Z",
+          "last": "2026-12-07T15:04:23Z",
           "step": 164,
           "lines": [
             "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
