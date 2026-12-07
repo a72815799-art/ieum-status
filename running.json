@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:00:38Z",
+    "heartbeat": "2026-12-07T15:00:46Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:00:13Z",
-          "step": 94,
+          "last": "2026-12-07T15:00:43Z",
+          "step": 95,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publ…",
           "kind": "run",
-          "last": "2026-12-07T15:00:16Z",
+          "last": "2026-12-07T15:00:43Z",
           "step": 151,
           "lines": [
             "23:56 명령: printf '\\n### 5회차를 하는 이유\\n4회차에 실제 문제 5개를 고쳤고, 잠긴 페이지 스크립트(열쇠를 먼저 주소에서 지움)와 원본 해시(열쇠 지문)가 바뀌어 다시 확인받는다. 실제 문제 수 6→5로 줄고 있음.\\n' >> scripts/REVIEW-live.…",
