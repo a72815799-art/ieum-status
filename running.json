@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:23:42Z",
+    "heartbeat": "2026-12-07T14:23:52Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:23:26Z",
+          "last": "2026-12-07T14:23:47Z",
           "step": 37,
           "lines": []
         }
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localh…",
+          "activity": "명령: tail -25 전달메모/질문함/이음랩.md",
           "kind": "run",
-          "last": "2026-12-07T14:23:40Z",
-          "step": 47,
+          "last": "2026-12-07T14:23:51Z",
+          "step": 49,
           "lines": [
-            "23:21 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^not ok|^# (pass|fail)\"; sed -n 38,46p scripts/test/cards-export.test.mjs; sed -n 132,…",
-            "23:22 Old expected objects lack the new fields — 테스트가 옛 모양을 가정한 것이라 기대값에 두 칸을 더합니다(이유를 검토 기록에 적겠습니다).",
-            "23:22 명령: sed -i \"s/room: '시험방', kind: 'done',$/room: '시험방', kind: 'done', badge: '완료', section: 'archive',/\" scripts/test/cards-export.test.mjs && node --test…",
             "23:22 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | tail -8",
             "23:22 이제 감시(dev-watch)가 15분마다 자료실 올리기를 부르게 붙입니다.",
             "23:22 명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1",
@@ -46,7 +43,10 @@
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/claude-settings && node scripts/cards-export.mjs 전달메모/작업대장.md $T/cards.json && curl -s https://a72815799-art…",
             "23:23 읽기: live1280.png",
             "23:23 화면이 기대대로 나옵니다(상태 칸 배지·자료실 자동 이동·링크 차례). 휴대폰 폭도 봅니다.",
-            "23:23 명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localhost:8765/live.html >/dev/null 2>&1; sleep 3; agent-bro…"
+            "23:23 명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localhost:8765/live.html >/dev/null 2>&1; sleep 3; agent-bro…",
+            "23:23 가로 넘침 없음(390/390). 이제 커밋합니다. 열쇠를 비공개 저장소에 두는 결정은 질문함에 '스스로 정함'으로 남기겠습니다.",
+            "23:23 명령: cd /c/projects/claude-settings && ls 전달메모/질문함/ | head -30; tail -30 전달메모/질문함/claude-settings.md 2>/dev/null | head -30",
+            "23:23 명령: tail -25 전달메모/질문함/이음랩.md"
           ]
         }
       }
