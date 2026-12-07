@@ -3,7 +3,7 @@
 이음랩 현황판이 읽는 **상태 표시 파일** 하나만 있는 공개 저장소입니다.
 PC의 Claude Code 대화가 시작하거나 멈출 때 훅(`claude-settings/scripts/status-hook.mjs`)이 자동으로 자기 줄을 바꿉니다.
 
-읽는 주소: https://raw.githubusercontent.com/a72815799-art/ieum-status/main/status.json
+읽는 주소(빠름): https://a72815799-art.github.io/ieum-status/status.json (예전 주소 https://raw.githubusercontent.com/a72815799-art/ieum-status/main/status.json 는 5분 캐시라 늦을 수 있음)
 
 ## status.json 한 줄에 들어가는 것 (다섯 칸뿐)
 

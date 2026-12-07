@@ -40,4 +40,32 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - uses: actions/deploy-pages@v4
+      # 검증팀 12/07 불합격 원인: GitHub 쪽 일시 오류("Deployment failed, try again later", 묶음 못 찾음)로
+      # 배포가 가끔(36번 중 4번) 실패하고 다음 push까지 옛 자료가 남았다 → 같은 실행 안에서 새 묶음으로 두 번 더 시도한다.
+      - id: d1
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.d1.outcome == 'failure'
+        run: sleep 15
+      - if: steps.d1.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          name: github-pages-retry1
+      - id: d2
+        if: steps.d1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-retry1
+      - if: steps.d2.outcome == 'failure'
+        run: sleep 30
+      - if: steps.d2.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          name: github-pages-retry2
+      - if: steps.d2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-retry2
