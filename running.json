@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:11Z",
+    "heartbeat": "2026-12-07T17:01:15Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | hea…",
+          "activity": "[하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(J…",
           "kind": "run",
-          "last": "2026-12-07T17:01:10Z",
-          "step": 167,
+          "last": "2026-12-07T17:01:14Z",
+          "step": 168,
           "lines": [
-            "01:57 최종보고의 검토 절: 이 파일만 가리키는 곳(자료실 사본은 자동 생성). 회차 9~12를 더함. 지시: \"개발 진행해. (… 작업대장 카드 31번 …)\"",
-            "01:57 [하위] 명령: wc -l scripts/REVIEW-live.md scripts/live-*.mjs scripts/running-report.mjs scripts/cards-export.mjs scripts/results-publish.mjs /c/projects/ieum…",
             "01:57 고치기: 최종보고.md",
             "01:57 [하위] 명령: sed -n 1,72p scripts/REVIEW-live.md; sed -n 131,142p scripts/REVIEW-live.md; sed -n 224,244p scripts/REVIEW-live.md",
             "01:57 고치기: 최종보고.md",
@@ -46,7 +44,9 @@
             "02:00 [하위] 명령: mkdir -p /c/tmp/v31/pub && cd /c/tmp/v31/pub && for f in running.json cards.json results.json live.html; do curl -s -o $f \"https://a72815799-art…",
             "02:00 [하위] 명령: cd /c/tmp/v31/pub && diff <(tr -d '\\r' < live.html) <(tr -d '\\r' < /c/projects/ieum-status-dev/live.html) | head -20; cd /c/projects/ieum-status…",
             "02:00 [하위] 명령: sed -n 1,182p scripts/live-format.mjs",
-            "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…"
+            "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…",
+            "02:01 [하위] ↳ 오류: Exit code 1 94402e0 카드 31: Codex 12회차 — 미래 시각을 기록 고르기·글자에서도 거름, 시험 3개. 검토 마침 0185967 카드 31: Codex 1…",
+            "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\""
           ]
         }
       }
