@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:25:14Z",
+    "heartbeat": "2026-12-07T16:25:20Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:24:47Z",
+          "last": "2026-12-07T16:25:17Z",
           "step": 184,
           "lines": []
         }
@@ -22,10 +22,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && git show --stat d809a47 | head; git show d809a47 | grep -n \"H…",
+          "activity": "명령: cd /c/projects/ieum-status-dev && git log --oneline -3 -- live.html; git remote -v | head -1; g…",
           "kind": "run",
-          "last": "2026-12-07T16:25:12Z",
-          "step": 14,
+          "last": "2026-12-07T16:25:17Z",
+          "step": 15,
           "lines": [
             "01:23 세션 시작 (모델 claude-opus-5-5)",
             "01:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
@@ -45,7 +45,8 @@
             "01:24 검증팀이 1~8번 기준을 검증하다 세션이 끊긴 상태였습니다(캡처만 있고 보고서 없음). 그 뒤 추가된 합격 기준 9가 코드에 들어갔는지 확인합니다.",
             "01:24 명령: cd /c/projects/ieum-status-dev && git diff --stat; wc -c live.html; grep -n \"HEAD\\|SKEY\\|서류\\|끊김\\|자동 보고\\|stateBadge\\|section\" live.html | head -50; gr…",
             "01:24 명령: cd /c/projects/claude-settings && sed -n 40,75p scripts/cards-export.mjs; cd /c/projects/ieum-status-dev && sed -n 55,200p live.html",
-            "01:25 명령: cd /c/projects/claude-settings && git show --stat d809a47 | head; git show d809a47 | grep -n \"HEAD\\|SKEY\" | head -20; cat /c/projects/ieum-status-dev…"
+            "01:25 명령: cd /c/projects/claude-settings && git show --stat d809a47 | head; git show d809a47 | grep -n \"HEAD\\|SKEY\" | head -20; cat /c/projects/ieum-status-dev…",
+            "01:25 명령: cd /c/projects/ieum-status-dev && git log --oneline -3 -- live.html; git remote -v | head -1; git fetch -q && git status -sb | head -2; git diff | he…"
           ]
         }
       }
