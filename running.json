@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:33:58Z",
+    "heartbeat": "2026-12-07T15:34:07Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-07T15:33:45Z",
-          "step": 132,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T15:34:07Z",
+          "step": 133,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Mark card 99 done and time archive appearance",
           "kind": "run",
-          "last": "2026-12-07T15:33:51Z",
+          "last": "2026-12-07T15:34:07Z",
           "step": 289,
           "lines": [
             "00:30 [하위] 읽기: pdf_p1.png",
