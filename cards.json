@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T06:21:36Z",
+  "generatedAt": "2026-12-07T06:22:25Z",
   "source": {
-    "commit": "7f48493bb3b72967bb38533ef4a2e4a5e57b2f83",
-    "committedAt": "2026-12-07T06:21:25Z"
+    "commit": "1d1a204731c9e6f4cf2b32b08a7283f6a90b9374",
+    "committedAt": "2026-12-07T06:22:12Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -378,12 +378,12 @@
       "lane": "운영",
       "what": "검증 시험(카드 3) — 검증팀이 곧 지움",
       "who": "검증팀",
-      "state": "검증 요청",
+      "state": "대기 연속1",
       "next": "시험",
       "due": "-",
       "updated": "-",
       "room": "",
-      "kind": "verify_wait"
+      "kind": "waiting"
     }
   ]
 }
