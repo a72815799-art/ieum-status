@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:23:52Z",
+    "heartbeat": "2026-12-07T14:23:56Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: tail -25 전달메모/질문함/이음랩.md",
+          "activity": "명령: grep -n \"^### \" 전달메모/질문함/이음랩.md | tail -3",
           "kind": "run",
-          "last": "2026-12-07T14:23:51Z",
-          "step": 49,
+          "last": "2026-12-07T14:23:54Z",
+          "step": 50,
           "lines": [
-            "23:22 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | tail -8",
             "23:22 이제 감시(dev-watch)가 15분마다 자료실 올리기를 부르게 붙입니다.",
             "23:22 명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1",
             "23:22 고치기: dev-watch.ps1",
@@ -46,7 +45,8 @@
             "23:23 명령: cd /tmp && agent-browser set viewport 390 844 >/dev/null 2>&1; agent-browser open http://localhost:8765/live.html >/dev/null 2>&1; sleep 3; agent-bro…",
             "23:23 가로 넘침 없음(390/390). 이제 커밋합니다. 열쇠를 비공개 저장소에 두는 결정은 질문함에 '스스로 정함'으로 남기겠습니다.",
             "23:23 명령: cd /c/projects/claude-settings && ls 전달메모/질문함/ | head -30; tail -30 전달메모/질문함/claude-settings.md 2>/dev/null | head -30",
-            "23:23 명령: tail -25 전달메모/질문함/이음랩.md"
+            "23:23 명령: tail -25 전달메모/질문함/이음랩.md",
+            "23:23 명령: grep -n \"^### \" 전달메모/질문함/이음랩.md | tail -3"
           ]
         }
       }
