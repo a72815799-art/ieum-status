@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:28:20Z",
+    "heartbeat": "2026-12-07T16:28:30Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:28:17Z",
-          "step": 184,
+          "last": "2026-12-07T16:28:28Z",
+          "step": 185,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: grep -n \"stateHead\\|replace(/\" scripts/cards-export.mjs | head; node --test scripts/test/ 2>&1 …",
           "kind": "run",
-          "last": "2026-12-07T16:27:59Z",
+          "last": "2026-12-07T16:28:29Z",
           "step": 21,
           "lines": [
             "01:23 ↳ 오류: Exit code 2 ieum-status ieum-status-dev ieum-status-results ieum-status.lock ## main...origin/main …",
