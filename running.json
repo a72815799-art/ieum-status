@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:26:06Z",
+    "heartbeat": "2026-12-07T14:26:13Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T14:26:05Z",
+          "last": "2026-12-07T14:26:13Z",
           "step": 43,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(…",
-          "kind": "run",
-          "last": "2026-12-07T14:26:05Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:26:09Z",
           "step": 57,
           "lines": [
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…",
