@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:51:25Z",
+    "heartbeat": "2026-12-07T16:51:31Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:50:56Z",
+          "last": "2026-12-07T16:51:26Z",
           "step": 215,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i 's/`node scripts\\/cards-export.mjs`로 cards.json을/`node scripts\\/cards-export.mjs <시험 작업대…",
-          "kind": "run",
-          "last": "2026-12-07T16:51:24Z",
-          "step": 130,
+          "activity": "읽기: live.html",
+          "kind": "read",
+          "last": "2026-12-07T16:51:27Z",
+          "step": 131,
           "lines": [
-            "01:47 Now update the live.html tests to the new `cards.json` shape and add cases for #2 and #3.",
-            "01:47 명령: cd /c/projects/claude-settings && grep -n \"card(.*'running'\" scripts/test/live-html.test.mjs",
             "01:47 명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-html.test.mjs && grep -c \"paper(\" scripts/test/live-html.…",
             "01:47 고치기: live-html.test.mjs",
             "01:47 고치기: live-html.test.mjs",
@@ -46,7 +44,9 @@
             "01:51 명령: node - <<'EOF' const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8'); const a=\"push → cards.json에 section work 확인 →…",
             "01:51 명령: tail -30 scripts/cards-export.mjs | grep -n \"process\\.\\|--\" | head",
             "01:51 명령: sed -n 1,20p scripts/cards-export.mjs | grep -n \"node\\|사용\"",
-            "01:51 명령: sed -i 's/`node scripts\\/cards-export.mjs`로 cards.json을/`node scripts\\/cards-export.mjs <시험 작업대장> <사본 폴더>\\/cards.json`으로 cards.json을/' scripts/REVIEW…"
+            "01:51 명령: sed -i 's/`node scripts\\/cards-export.mjs`로 cards.json을/`node scripts\\/cards-export.mjs <시험 작업대장> <사본 폴더>\\/cards.json`으로 cards.json을/' scripts/REVIEW…",
+            "01:51 Now #1 and #2 in live.html: one chosen record per card, and future timestamps don't count.",
+            "01:51 읽기: live.html"
           ]
         }
       }
