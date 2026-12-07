@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:25:25Z",
+    "heartbeat": "2026-12-07T19:25:32Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:25:23Z",
-          "step": 15,
+          "last": "2026-12-07T19:25:30Z",
+          "step": 16,
           "lines": []
         }
       },
@@ -22,16 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Read prior attempt outputs",
+          "activity": "명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8",
           "kind": "run",
-          "last": "2026-12-07T19:25:24Z",
-          "step": 26,
+          "last": "2026-12-07T19:25:31Z",
+          "step": 29,
           "lines": [
-            "04:24 명령: find docs -type f -newer verify/scenario.mjs | grep -v old/ ; wc -l verify/out/*.md; cat verify/out/report.md | head -150",
-            "04:24 명령: git fetch -q origin && git log --oneline -1 origin/master; git grep -l \"S28\" origin/master -- . | head; git grep -l \"카드 31\" origin/master -- '*.md' |…",
-            "04:24 검증 단계에서 끊긴 상태라, 카드 31의 계획·점검표 위치를 확인하고 검증팀을 다시 띄우려 합니다.",
-            "04:24 명령: git ls-tree --name-only origin/master scripts/ | grep -i -E \"live|PLAN|REVIEW|verify|archive|자료\" ; git ls-tree -r --name-only origin/master | grep -i…",
-            "04:24 명령: git checkout -q --detach origin/master 2>&1 | head -3; git status -sb | head -2; grep -n -E \"^#|검증|점검표|S1[0-9]|S2[0-9]\" scripts/REVIEW-live.md | head…",
             "04:24 명령: git log --all --oneline -- 'docs/verify/*31*' 'docs/verify/card31*' | head; git ls-tree -r --name-only origin/verify/card31 2>/dev/null | grep docs/v…",
             "04:24 명령: git checkout -q verify/card31 && git merge -q --ff-only origin/master && git log --oneline -1 && node C:/projects/claude-settings/scripts/status-repo…",
             "04:24 검증팀(기억 없는 새 하위 세션)을 띄웁니다.",
@@ -46,7 +41,12 @@
             "04:25 [하위] 이전 시도의 검증 도구를 확인합니다.",
             "04:25 [하위] 명령: Inspect previous verify tools",
             "04:25 명령: cd /c/projects/ieum-status && git log -1 --format=%cd origin/main; ls docs docs/progress 2>/dev/null; grep -c -E \"자료실|서류상\" docs/매뉴얼.md; grep -n -E \"^…",
-            "04:25 [하위] 명령: Read prior attempt outputs"
+            "04:25 [하위] 명령: Read prior attempt outputs",
+            "04:25 검증팀이 독립 검증을 하고 있습니다. 끝나면 결과를 받아 카드 상태를 정리하겠습니다.",
+            "04:25 [하위] 시험을 먼저 돌립니다. 동시에 보고서 뼈대를 만들 준비를 합니다.",
+            "04:25 명령: cd /c/projects/claude-settings && ls scripts | grep -i -E \"relay|중계|board|db|cards\" ; grep -rn -l \"현황판 중계\" 공통규칙*.md 2>/dev/null | head -3",
+            "04:25 [하위] 명령: Run node test suite",
+            "04:25 명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8"
           ]
         }
       }
