@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:33:38Z",
+    "heartbeat": "2026-12-07T14:33:52Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:33:23Z",
+          "last": "2026-12-07T14:33:50Z",
           "step": 67,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node -e 'const fs=require(\"fs\");const p=\"scripts/results-publish.mjs\";fs.writeFileSync(p,fs.rea…",
           "kind": "run",
-          "last": "2026-12-07T14:33:14Z",
+          "last": "2026-12-07T14:33:41Z",
           "step": 77,
           "lines": [
             "23:27 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/tests31b-out.md ] || ! pgrep -f \"codex\" >/dev/null 2>&1 && [ $(( $(date +%s) - $(stat -c %Y …",
