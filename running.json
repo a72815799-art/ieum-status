@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:44:16Z",
+    "heartbeat": "2026-12-07T14:44:23Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 …",
-          "kind": "run",
-          "last": "2026-12-07T14:44:15Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:44:22Z",
           "step": 111,
           "lines": [
             "23:40 고치기: results-publish.test.mjs",
