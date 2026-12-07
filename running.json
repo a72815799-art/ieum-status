@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:07Z",
+    "heartbeat": "2026-12-07T15:29:12Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:29:03Z",
-          "step": 128,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T15:29:11Z",
+          "step": 129,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Inspect key handling code",
+          "activity": "[하위] 명령: Read lock page script",
           "kind": "run",
-          "last": "2026-12-07T15:29:07Z",
-          "step": 268,
+          "last": "2026-12-07T15:29:11Z",
+          "step": 269,
           "lines": [
-            "00:26 [하위] ↳ 오류: Exit code 1 start 00:25:48 seen after 18s [eval]:1 const r=require(\"C:/tmp/c31v/r.json\");console.lo…",
             "00:26 [하위] S2: 명령 시작 → 공개 running.json 반영 18초. 구조를 확인합니다.",
             "00:26 [하위] 명령: Inspect running.json structure",
             "00:26 [하위] 명령: Inspect results.json",
@@ -46,7 +45,8 @@
             "00:28 [하위] 명령: Find raw markdown in bowen manual",
             "00:28 [하위] 명령: Find raw markdown lines in bowen manual",
             "00:28 [하위] 명령: Check how live.html and locked pages handle key",
-            "00:29 [하위] 명령: Inspect key handling code"
+            "00:29 [하위] 명령: Inspect key handling code",
+            "00:29 [하위] 명령: Read lock page script"
           ]
         }
       }
