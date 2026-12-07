@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이음랩 — 지금 무엇을 하는지</title>
+<!-- 작업대장 카드 31 (2026-12-07 개발실). running.json(실제 실행 신호 + 진행 글)과 cards.json(카드 제목·프로젝트)을
+     15초마다 다시 읽는다. 사람·AI가 손으로 쓰는 단계 없음. 현황판(총괄 화면)도 같은 주소를 읽어 같은 모양을 그릴 수 있다. -->
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --sub:#5b6476; --line:#e3e6ec; --run:#0a7d3c; --warn:#b35c00; --off:#8a94a6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:16px 20px 8px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  #meta { color:var(--sub); font-size:13px; }
+  #meta.err { color:#b00020; }
+  main { padding:8px 20px 40px; display:grid; gap:12px; max-width:980px; }
+  .room { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .top { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:baseline; }
+  .badge { font-size:13px; font-weight:700; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .b-run { background:#e3f5ea; color:var(--run); }
+  .b-quiet { background:#fff1e0; color:var(--warn); }
+  .b-off { background:#eceff3; color:var(--off); }
+  .proj { font-weight:700; }
+  .title { color:var(--sub); font-size:14px; }
+  .now { margin:8px 0 2px; font-size:16px; line-height:1.45; word-break:break-word; }
+  .ago { color:var(--sub); font-size:13px; }
+  details { margin-top:8px; }
+  summary { cursor:pointer; color:#2457c5; font-size:14px; }
+  ol { margin:6px 0 0; padding-left:0; list-style:none; font-family:ui-monospace,Consolas,"D2Coding",monospace; font-size:12.5px; line-height:1.55; }
+  ol li { border-top:1px dashed var(--line); padding:2px 0; word-break:break-word; }
+  .empty { color:var(--sub); background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>지금 무엇을 하는지</h1>
+  <div id="meta">불러오는 중…</div>
+</header>
+<main id="list"></main>
+<script>
+const BASE = location.hostname.endsWith('github.io') ? './' : 'https://a72815799-art.github.io/ieum-status/';
+const STALE_PC_MIN = 20;   // PC 신호(heartbeat)가 이보다 묵으면 'PC 신호 끊김'
+const QUIET_MIN = 10;      // 진행 글 움직임이 이보다 없으면 '조용함'(오래 걸리는 일이거나 멈췄을 수 있음)
+let data = { running: [], cards: [] }, fetchedAt = null, lastErr = '';
+const openSet = new Set(); // 펼쳐 둔 카드 번호(새로 그려도 닫히지 않게)
+
+const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const clean = (s) => `${s ?? ''}`.replace(/\*\*/g, '').trim();
+const minsSince = (iso) => (Date.now() - Date.parse(iso)) / 60000;
+function agoText(iso) {
+  const t = Date.parse(iso); if (!Number.isFinite(t)) return '알 수 없음';
+  const s = Math.max(0, Math.round((Date.now() - t) / 1000));
+  if (s < 60) return `${s}초 전`;
+  const m = Math.floor(s / 60); if (m < 60) return `${m}분 전`;
+  return `${Math.floor(m / 60)}시간 ${m % 60}분 전`;
+}
+
+async function load() {
+  try {
+    const t = Date.now();
+    const [r, c] = await Promise.all([
+      fetch(`${BASE}running.json?t=${t}`, { cache: 'no-store' }).then((x) => x.json()),
+      fetch(`${BASE}cards.json?t=${t}`, { cache: 'no-store' }).then((x) => x.json()).catch(() => ({ cards: [] })),
+    ]);
+    data = { running: Array.isArray(r) ? r : [], cards: Array.isArray(c.cards) ? c.cards : [] };
+    fetchedAt = new Date(); lastErr = '';
+  } catch (e) { lastErr = '자료를 못 읽었습니다(인터넷 확인). 15초 뒤 다시 시도합니다.'; }
+  render();
+}
+
+function render() {
+  const list = document.getElementById('list');
+  const meta = document.getElementById('meta');
+  const byNo = new Map(data.cards.map((c) => [c.no, c]));
+  const items = [];
+  for (const row of data.running) {
+    const pcStale = minsSince(row.heartbeat) > STALE_PC_MIN;
+    for (const k of row.cards ?? []) items.push({ k, pcStale, card: byNo.get(k.no) });
+  }
+  items.sort((a, b) => Date.parse(b.k.live?.last ?? b.k.since) - Date.parse(a.k.live?.last ?? a.k.since));
+  list.replaceChildren();
+  if (!items.length) list.append(el('div', 'empty', '지금 PC에서 돌고 있는 개발 세션이 없습니다.'));
+  for (const { k, pcStale, card } of items) {
+    const live = k.live;
+    const box = el('section', 'room');
+    box.dataset.no = k.no;
+    const top = el('div', 'top');
+    let badge;
+    if (pcStale) badge = el('span', 'badge b-off', '● PC 신호 끊김');
+    else if (live && minsSince(live.last) > QUIET_MIN) badge = el('span', 'badge b-quiet', '● 돌고 있음 · 조용함');
+    else badge = el('span', 'badge b-run', '● 돌고 있음');
+    const proj = clean(live?.project && live.project !== '-' ? live.project : (card?.room && card.room !== '-' ? card.room : ''));
+    top.append(badge, el('span', 'proj', `카드 ${k.no}${proj ? ` · ${proj}` : ''}`));
+    if (card) top.append(el('span', 'title', clean(card.what).slice(0, 80)));
+    box.append(top);
+    if (live) {
+      box.append(el('div', 'now', `지금: ${live.activity}${live.private ? ' (상담 자료 보호 — 내용은 올리지 않음)' : ''}`));
+      box.append(el('div', 'ago', `마지막 움직임 ${agoText(live.last)} · ${live.step}번째 단계 · 시작 ${agoText(k.since)}`));
+      if (live.lines?.length) {
+        const d = el('details');
+        d.append(el('summary', '', `최근 진행 글 ${live.lines.length}줄 보기`));
+        const ol = el('ol');
+        for (const l of live.lines) ol.append(el('li', '', l));
+        d.append(ol);
+        d.open = openSet.has(String(k.no));
+        d.addEventListener('toggle', () => { if (d.open) openSet.add(String(k.no)); else openSet.delete(String(k.no)); });
+        box.append(d);
+      }
+    } else {
+      box.append(el('div', 'now', '진행 글 없음(예전 실행기로 시작한 세션)'));
+      box.append(el('div', 'ago', `시작 ${agoText(k.since)}`));
+    }
+    list.append(box);
+  }
+  meta.textContent = lastErr || (fetchedAt ? `15초마다 새로 읽음 · 마지막으로 읽은 때 ${fetchedAt.toLocaleTimeString('ko-KR')}` : '불러오는 중…');
+  meta.className = lastErr ? 'err' : '';
+}
+
+load();
+setInterval(load, 15000);
+setInterval(render, 5000);   // '몇 초 전'만 다시 셈
+</script>
+</body>
+</html>

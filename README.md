@@ -50,3 +50,19 @@ main에 push될 때마다 `.github/workflows/pages.yml`이 세 파일(status.jso
 - https://a72815799-art.github.io/ieum-status/status.json
 - https://a72815799-art.github.io/ieum-status/cards.json
 - https://a72815799-art.github.io/ieum-status/running.json
+
+### running.json의 `live` — 지금 무엇을 하는지 (2026-12-07, 작업대장 카드 31)
+
+카드 하나에 `live`가 붙을 수 있다: `{ project, private, activity, kind, last, step, lines }`.
+PC 세션 실행기(`claude-settings/scripts/live-run.mjs`)가 claude 실시간 출력에서 기계로 뽑아 15초마다(바뀌었을 때만) 올린다. 사람·AI가 손으로 쓰지 않는다.
+
+| 칸 | 뜻 |
+|---|---|
+| `activity` | 지금 하는 일 한 줄(예: `명령: 시험 실행`) |
+| `last` | 마지막 움직임(UTC) — 화면이 "몇 분 전"으로 바꿔 보여 줌 |
+| `step` | 지금까지 쓴 도구 수(몇 번째 단계) |
+| `lines` | 최근 진행 글 20줄(`HH:MM 글`) |
+| `private` | `true`면 상담·내담자 자료가 오갈 수 있는 프로젝트 — `activity`는 종류 이름만(예: `파일 고치는 중`), `lines`는 늘 빈 목록 |
+
+올리기 전에 키·토큰·메일·전화·주민번호·사용자 폴더 이름을 가린다(`claude-settings/scripts/live-format.mjs`).
+화면: https://a72815799-art.github.io/ieum-status/live.html (15초마다 새로 읽음, 카드를 누르면 최근 20줄)
