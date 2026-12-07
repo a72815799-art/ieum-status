@@ -99,22 +99,25 @@ function render() {
   const meta = document.getElementById('meta');
   const byNo = new Map(data.cards.map((c) => [c.no, c]));
   const items = [];
+  const taken = takenOver();
   for (const row of data.running) {
-    const pcStale = minsSince(row.heartbeat) > STALE_PC_MIN;
-    for (const k of row.cards ?? []) items.push({ k, pcStale, card: byNo.get(k.no) });
+    for (const k of row.cards ?? []) {
+      if (taken.has(`${row.pc}#${k.no}`)) continue;   // 다른 PC가 이어받은 옛 줄은 그리지 않음(Codex 10회차 3번)
+      items.push({ k, j: judge(row, k), card: byNo.get(k.no) });
+    }
   }
-  items.sort((a, b) => Date.parse(b.k.live?.last ?? b.k.since) - Date.parse(a.k.live?.last ?? a.k.since));
+  items.sort((a, b) => (Date.parse(b.j.last) || 0) - (Date.parse(a.j.last) || 0));
   list.replaceChildren();
   if (!items.length) list.append(el('div', 'empty', '지금 PC에서 돌고 있는 개발 세션이 없습니다.'));
-  for (const { k, pcStale, card } of items) {
+  for (const { k, j, card } of items) {
     const live = k.live;
     const box = el('section', 'room');
     box.dataset.no = k.no;
     const top = el('div', 'top');
     let badge;
-    const lastMove = live?.last ?? k.since;
-    if (pcStale) badge = el('span', 'badge b-off', '● PC 신호 끊김');
-    else if (minsSince(lastMove) > EVIDENCE_MIN) badge = el('span', 'badge b-off', `● 멈춘 듯 — 움직임 ${agoText(lastMove)}`);   // 기준 9-2(machineOf와 같은 판정)
+    // 기준 9: 카드 목록(machineOf)과 같은 judge 하나로 판정 — 시각이 없거나 깨졌으면 돌고 있음 아님(Codex 10회차 2번)
+    if (!j.pcOk) badge = el('span', 'badge b-off', '● PC 신호 끊김');
+    else if (!j.running) badge = el('span', 'badge b-off', `● 멈춘 듯 — 움직임 ${j.last ? agoText(j.last) : '시각 없음'}`);
     else if (live && minsSince(live.last) > QUIET_MIN) badge = el('span', 'badge b-quiet', '● 돌고 있음 · 조용함');
     else badge = el('span', 'badge b-run', '● 돌고 있음');
     // 카드 상태 배지(기준 8): 상태 칸 하나에서만 — 실행 신호와 섞지 않는다. 기준 9: 증거 없는 '작업 중'은 '대기'로
@@ -156,24 +159,44 @@ function stBadge(card) {
 //   마지막 움직임 = 그 카드 자신의 기록 시각 — live.last(새 실행기), 없으면 since(잠금이 생긴 때).
 //   PC 신호 시각은 '연결'에만 쓴다(Codex 9회차 1번: 묵은 잠금이 PC 신호로 살아 보이면 안 됨).
 //   running = PC 신호가 20분 안 + 그 카드의 마지막 움직임이 20분 안. 둘 중 하나라도 묵으면 '돌고 있음' 아님.
+//   시각이 없거나 깨졌으면 증거가 아니다(Number.isFinite). 위쪽 세션 칸과 카드 목록이 이 judge 하나를 쓴다.
+function judge(row, k) {
+  const hb = Date.parse(row.heartbeat);
+  const lastIso = k.live?.last ?? k.since;
+  const last = Date.parse(lastIso);
+  const pcOk = Number.isFinite(hb) && minsSince(row.heartbeat) <= EVIDENCE_MIN;
+  const moveOk = Number.isFinite(last) && minsSince(lastIso) <= EVIDENCE_MIN;
+  return { running: pcOk && moveOk, pcOk, last: Number.isFinite(last) ? lastIso : null };
+}
+// 같은 카드를 다른 PC가 더 새로 보고하면(이어받음) 옛 PC 줄은 빼고 본다 → { 'pc#no' }
+function takenOver() {
+  const out = new Set();
+  const newest = new Map();   // no → 가장 새 PC 신호를 가진 줄
+  for (const row of data.running) for (const k of row.cards ?? []) {
+    const cur = newest.get(k.no);
+    if (!cur || (Date.parse(row.heartbeat) || 0) > (Date.parse(cur.heartbeat) || 0)) newest.set(k.no, row);
+  }
+  for (const row of data.running) for (const k of row.cards ?? []) if (newest.get(k.no) !== row) out.add(`${row.pc}#${k.no}`);
+  return out;
+}
 function machineOf(no) {
   let best = { running: false, last: null };
   for (const row of data.running) {
     for (const k of row.cards ?? []) {
       if (k.no !== no) continue;
-      const last = k.live?.last ?? k.since;
-      const running = minsSince(row.heartbeat) <= EVIDENCE_MIN && minsSince(last) <= EVIDENCE_MIN;
-      if (best.running && !running) continue;   // 돌고 있는 기록이 하나라도 있으면 그것을 씀
-      if ((running && !best.running) || !best.last || Date.parse(last) > Date.parse(best.last)) best = { running, last };
+      const j = judge(row, k);
+      if (best.running && !j.running) continue;   // 돌고 있는 기록이 하나라도 있으면 그것을 씀
+      if ((j.running && !best.running) || !best.last || (Date.parse(j.last) || 0) > Date.parse(best.last)) best = { running: j.running, last: j.last };
     }
   }
   return best;
 }
-// 서류(상태 칸 첫 도막 — cards.json kind)가 '진행 중'인가
-const isPaperRunning = (c) => c.kind === 'running' || c.kind === 'running_cloud';
-// 배지: 상태 칸에서 나온 글자 그대로. 단, 서류만 '진행 중'이고 기계 기록이 없으면 '대기'(기준 9-2)
+// 서류(상태 칸 첫 도막)가 '진행 중'인가 — cards.json paperRunning(기준 9 이후), 옛 cards.json이면 kind
+const isPaperRunning = (c) => c.paperRunning === true || c.kind === 'running' || c.kind === 'running_cloud';
+// 배지: 상태 칸에서 나온 글자 그대로(cards.json은 서류상 진행 중을 '대기'로 내보냄).
+// 서류도 진행 중이고 기계 기록도 있을 때만 '작업 중'(기준 9-1), 서류만이면 '대기'(9-2)
 function paperBadge(c, m) {
-  if (isPaperRunning(c) && !m.running) return el('span', 'st s-wait', '대기');
+  if (isPaperRunning(c)) return m.running ? el('span', 'st s-work', '작업 중') : el('span', 'st s-wait', '대기');
   return stBadge(c);
 }
 // 기준 9-5: 맨 위 '자동 보고 N분 전 / 끊김' — 모든 PC 신호 가운데 가장 새것
@@ -184,7 +207,11 @@ function bridgeLine() {
   if (!beats.length) { b.textContent = '자동 보고: 기록 없음(끊김)'; b.className = 'late'; return; }
   const iso = new Date(Math.max(...beats)).toISOString();
   // Codex 9회차 4번: 카드를 들고 있는 PC가 끊겼으면 다른 PC가 방금 보고해도 끊김으로 보인다
-  const lateRows = data.running.filter((r) => (r.cards ?? []).length && !(minsSince(r.heartbeat) <= BRIDGE_LATE_MIN));
+  // Codex 10회차 3번: 다른 PC가 그 카드를 이어받았으면 옛 PC 때문에 끊김이라 하지 않는다
+  const taken = takenOver();
+  const lateRows = data.running
+    .map((r) => ({ ...r, cards: (r.cards ?? []).filter((k) => !taken.has(`${r.pc}#${k.no}`)) }))
+    .filter((r) => r.cards.length && !(minsSince(r.heartbeat) <= BRIDGE_LATE_MIN));
   const late = minsSince(iso) > BRIDGE_LATE_MIN || lateRows.length > 0;
   if (!late) { b.textContent = `자동 보고 ${agoText(iso)}`; b.className = ''; return; }
   const worst = lateRows.length ? lateRows.map((r) => r.heartbeat).sort()[0] : iso;
