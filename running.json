@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:02:52Z",
+    "heartbeat": "2026-12-07T15:03:06Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-07T15:02:52Z",
-          "step": 156,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:03:05Z",
+          "step": 159,
           "lines": [
-            "23:59 읽기: dev-watch-lib.ps1",
-            "23:59 찾기: @'|'@|\\{ROOT\\}'|Replace\\('\\{ROOT\\}'",
-            "23:59 고치기: dev-watch-lib.ps1",
             "23:59 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
             "23:59 찾기: RunnerTemplate",
             "23:59 고치기: dev-watch-lib.ps1",
@@ -46,7 +43,10 @@
             "00:02 이제 live.html에 PC 사본 경로·끝난 날·상담 보호 표시와 시험용 로컬 자료 읽기(`?src=local`)를 넣습니다.",
             "00:02 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"const BASE\\|function linkRow\" -A3 live.html | head -12",
             "00:02 고치기: live.html",
-            "00:02 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #6 this session) First edit of C:\\projects\\…"
+            "00:02 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #6 this session) First edit of C:\\projects\\…",
+            "00:02 고치기: live.html",
+            "00:03 고치기: live.html",
+            "00:03 찾기: linkRow\\("
           ]
         }
       }
