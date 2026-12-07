@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:19:32Z",
+    "heartbeat": "2026-12-07T14:19:42Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:19:31Z",
-          "step": 20,
+          "last": "2026-12-07T14:19:37Z",
+          "step": 21,
           "lines": []
         }
       },
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "쓰기: md-lite.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T14:19:31Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:19:41Z",
           "step": 24,
           "lines": [
             "23:15 명령: git log --oneline --since=\"2026-12-07 12:00\" | grep -i -E \"31|live|실시간|진행\" | head -30; ls docs 2>/dev/null | head; ls scripts | head -50",
