@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:26:35Z",
+    "heartbeat": "2026-12-07T14:26:39Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "찾는 중",
-          "kind": "find",
-          "last": "2026-12-07T14:26:33Z",
-          "step": 46,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-07T14:26:38Z",
+          "step": 47,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: git add scripts/REVIEW-live.md && git commit -qm \"카드 31: 기준 6·7·8 계획·점검표·실측 Co-Authored-By: Cla…",
           "kind": "run",
-          "last": "2026-12-07T14:26:32Z",
+          "last": "2026-12-07T14:26:39Z",
           "step": 59,
           "lines": [
             "23:23 읽기: live1280.png",
