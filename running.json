@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:08:16Z",
+    "heartbeat": "2026-12-07T15:08:20Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:08:15Z",
-          "step": 177,
+          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"results.json\\|자료실\\|pcPath\\|pri…",
+          "kind": "run",
+          "last": "2026-12-07T15:08:19Z",
+          "step": 178,
           "lines": [
-            "00:05 명령: T=$(mktemp -d)/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html /c/projects/ieum-status-results/results.json $T/; cp -r /c/projects/ieum-sta…",
-            "00:05 상담 연습실 줄이 자료실에서 찾히지 않습니다. 화면 전체에서 찾아봅니다.",
             "00:05 명령: agent-browser eval \"[...document.querySelectorAll('.row')].filter(r=>/counsel/i.test(r.innerText)).map(r=>r.closest('section')?.id+': '+r.innerText.r…",
             "00:05 명령: agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browser open \"http://localhost:8766/live.html?src=local\" >/dev/null 2>&1; sleep 3; agent-b…",
             "00:05 명령: git add live.html && git commit -q -m \"카드 31: 자료실 줄에 끝난 날·PC 사본 경로, 상담 프로젝트는 보호 안내만(7-2·7-4), 로컬 확인용 ?src=local Co-Authored-By: Claude Opus 5.5 <[메일 …",
@@ -46,7 +44,9 @@
             "00:07 커밋·push하고 Codex 6회차를 부릅니다.",
             "00:07 명령: git add scripts/REVIEW-live.md 전달메모/질문함/이음랩.md && git commit -q -m \"카드 31: Codex 5회차 기록(덧붙임 2를 놓친 것 바로잡음), 6회차 이유, 질문함 Q-이음랩-1207-31-2 스스로 정함 Co-Auth…",
             "00:08 Codex 자리가 1개 비어 있어 바로 씁니다.",
-            "00:08 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock; touch $L; echo $L > /tmp/c31lock; O=$(cygpath -w \"$TEMP\")/c31-review6-out.md; G=$(cygpath -w \"$TEM…"
+            "00:08 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock; touch $L; echo $L > /tmp/c31lock; O=$(cygpath -w \"$TEMP\")/c31-review6-out.md; G=$(cygpath -w \"$TEM…",
+            "00:08 Codex가 도는 동안 공개 저장소 README와 매뉴얼에 5회차 변경(상담 프로젝트 보호, 끝난 날·PC 사본)을 반영합니다.",
+            "00:08 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; grep -n \"results.json\\|자료실\\|pcPath\\|private\" README.md docs/매뉴얼.md | head -30"
           ]
         }
       }
