@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:24:13Z",
+    "heartbeat": "2026-12-07T18:24:18Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T18:24:13Z",
+          "last": "2026-12-07T18:24:15Z",
           "step": 11,
           "lines": []
         }
@@ -22,10 +22,10 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T18:24:13Z",
-          "step": 8,
+          "activity": "명령: ls -la docs/verify/card31 verify/out | head -40; ls docs/verify/card31/*.md 2>/dev/null && head…",
+          "kind": "run",
+          "last": "2026-12-07T18:24:18Z",
+          "step": 10,
           "lines": [
             "03:23 세션 시작 (모델 claude-opus-5-5)",
             "03:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
@@ -41,7 +41,10 @@
             "03:23 명령: wc -c docs/progress/최종보고.md && cat docs/progress/최종보고.md",
             "03:23 남은 일은 '검증팀 검증 → 보고서 검증 결과 채우기 → 카드 마무리'입니다. 먼저 카드 31 상태를 '진행 중'으로 바꿔 올립니다.",
             "03:23 명령: cd /c/projects/claude-settings && git status -sb | head -20 && git pull -q --rebase 2>&1|tail -2; node -e ' const fs=require(\"fs\");const p=\"전달메모/작업대장…",
-            "03:24 명령: node scripts/status-report.mjs dev work 검증 ieum-status >/dev/null 2>&1; git worktree list; git branch -a | grep -i -E \"verify|31|live\" ; tail -40 scr…"
+            "03:24 명령: node scripts/status-report.mjs dev work 검증 ieum-status >/dev/null 2>&1; git worktree list; git branch -a | grep -i -E \"verify|31|live\" ; tail -40 scr…",
+            "03:24 검증 작업트리(`card31-verify-1208`)가 이미 있습니다. 검증팀이 어디까지 했는지 봅니다.",
+            "03:24 명령: cd /c/projects/card31-verify-1208 && git status -sb|head; git log --oneline -6 --format='%h %ci %s'; ls docs/verify verify 2>/dev/null | head -30; ls…",
+            "03:24 명령: ls -la docs/verify/card31 verify/out | head -40; ls docs/verify/card31/*.md 2>/dev/null && head -50 docs/verify/card31/*.md"
           ]
         }
       }
