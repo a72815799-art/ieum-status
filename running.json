@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:22:46Z",
+    "heartbeat": "2026-12-07T15:22:57Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:22:18Z",
+          "last": "2026-12-07T15:22:48Z",
           "step": 122,
           "lines": []
         }
@@ -22,20 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:22:46Z",
-          "step": 234,
+          "activity": "[하위] 명령: Read criteria sections of REVIEW-live.md",
+          "kind": "run",
+          "last": "2026-12-07T15:22:56Z",
+          "step": 240,
           "lines": [
-            "00:17 읽기: results-publish.mjs",
-            "00:17 고치기: results-publish.mjs",
-            "00:17 고치기: results-publish.mjs",
-            "00:17 고치기: results-publish.mjs",
-            "00:17 고치기: results-publish.mjs",
-            "00:17 고치기: results-publish.test.mjs",
-            "00:17 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish — 원격 주소가 다른 복제본은 실패로 끝내고 손대지 않음(Codex 7회차 1번)', (t) => { const root = fixture(t); …",
-            "00:18 node 시험 184개가 모두 통과했습니다. 실제로 올려 보고, 기록하고 커밋합니다.",
-            "00:18 명령: node scripts/results-publish.mjs --print && cat >> scripts/REVIEW-live.md <<'EOF' ### 7회차 (12/08 00:16, Codex 읽기 전용 · Claude가 고침) 이전 반영하지 않은 지적: 완료 카…",
             "00:18 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock; touch $L; echo $L > /tmp/c31lock8; O=$(cygpath -w \"$TEMP\")/c31-review8-out.md; G=$(cygpath -w \"$TE…",
             "00:18 Codex 8회차를 기다리는 동안 검증팀 작업트리를 만듭니다.",
             "00:18 명령: git worktree add -q -b verify/card31 /c/projects/card31-verify-1208 origin/master 2>&1 | tail -2; git -C /c/projects/card31-verify-1208 log --oneline…",
@@ -46,7 +37,16 @@
             "00:21 명령: node scripts/results-publish.mjs --print && cat >> scripts/REVIEW-live.md <<'EOF' ### 8회차 (12/08 00:25, Codex 읽기 전용 · Claude가 고침) 지적 3개 → 실제 문제로 판단해 …",
             "00:22 검토를 마쳤습니다(작업 폴더 깨끗한지 확인 후). 이제 기억 없는 검증팀 하위 세션을 띄웁니다.",
             "00:22 명령: git status --short scripts/ | head; ls docs/verify 2>/dev/null | head -3",
-            "00:22 하위 세션: 카드 31 검증팀"
+            "00:22 하위 세션: 카드 31 검증팀",
+            "00:22 [하위] 먼저 기준 문서를 읽겠습니다.",
+            "00:22 [하위] 명령: Check verify worktree state",
+            "00:22 [하위] 읽기: ieum-status-2-지금무엇을하는지.md",
+            "00:22 검증팀이 도는 동안 최종 보고 초안을 씁니다. 점검표 S15~S22의 원문을 확인합니다.",
+            "00:22 명령: sed -n 24,35p scripts/REVIEW-live.md; sed -n 69,71p scripts/REVIEW-live.md; sed -n 92,106p scripts/REVIEW-live.md",
+            "00:22 [하위] 명령: List REVIEW-live.md sections",
+            "00:22 검증 결과가 오기 전까지 보고서 본문(만든 것·검토·알림)을 먼저 써 둡니다. 검증 결과 칸은 결과를 받은 뒤 채웁니다.",
+            "00:22 읽기: 최종보고.md",
+            "00:22 [하위] 명령: Read criteria sections of REVIEW-live.md"
           ]
         }
       }
