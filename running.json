@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:30:37Z",
+    "heartbeat": "2026-12-07T14:30:44Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:30:34Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-07T14:30:40Z",
           "step": 58,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -E \"^not ok|✖|expected|actual|열쇠\"…",
-          "kind": "run",
-          "last": "2026-12-07T14:30:36Z",
+          "activity": "Both are real (my S19 wording says the message should show). Fixing both minimally.",
+          "kind": "say",
+          "last": "2026-12-07T14:30:43Z",
           "step": 71,
           "lines": [
-            "23:25 명령: K=$(tr -d '\\r\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browse…",
             "23:26 명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(0,60)\" 2>&1|tail -1",
             "23:26 명령: cd /c/projects/claude-settings && python - <<'EOF' p='scripts/REVIEW-live.md' s=open(p,encoding='utf-8').read() s=s.replace(\"## 구현(개발실 12/07)\",\"\"\"## …",
             "23:26 명령: git add scripts/REVIEW-live.md && git commit -qm \"카드 31: 기준 6·7·8 계획·점검표·실측 Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && git pull -q --rebase && git…",
@@ -46,7 +45,8 @@
             "23:28 Codex가 아직 쓰는 중입니다. 끝나면 알림이 옵니다.",
             "23:28 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/tests31b-out.md ]; do sleep 15; done; cat .codex-runs/tests31b-out.md",
             "23:29 명령: rm -f .codex-slots/claude-settings-dev-*.lock; git status --short; node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# |ℹ (tests|pass|fail)\"",
-            "23:30 명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -E \"^not ok|✖|expected|actual|열쇠\" | head -20"
+            "23:30 명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -E \"^not ok|✖|expected|actual|열쇠\" | head -20",
+            "23:30 Both are real (my S19 wording says the message should show). Fixing both minimally."
           ]
         }
       }
