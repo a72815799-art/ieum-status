@@ -54,7 +54,9 @@
   <h2>자료실 (완료·보관)</h2><section id="archive" style="display:grid;gap:8px"></section>
 </main>
 <script>
-const BASE = location.hostname.endsWith('github.io') ? './' : 'https://a72815799-art.github.io/ieum-status/';
+// ?src=local 이면 같은 폴더의 시험용 json을 읽는다(검증팀이 경계값 자료를 넣어 볼 때 — 카드 31 Codex 5회차 6번)
+const BASE = location.hostname.endsWith('github.io') || new URLSearchParams(location.search).get('src') === 'local'
+  ? './' : 'https://a72815799-art.github.io/ieum-status/';
 const STALE_PC_MIN = 20;   // PC 신호(heartbeat)가 이보다 묵으면 'PC 신호 끊김'
 const QUIET_MIN = 10;      // 진행 글 움직임이 이보다 없으면 '조용함'(오래 걸리는 일이거나 멈췄을 수 있음)
 let data = { running: [], cards: [], results: {} }, fetchedAt = null, lastErr = '';
@@ -140,9 +142,20 @@ function stBadge(card) {
   const sec = ['work', 'wait', 'archive'].includes(card.section) ? card.section : 'wait';
   return el('span', `st s-${sec}`, clean(card.badge) || '상태 없음');
 }
+// 자료실 한 줄 아래: 끝난 날 · PC 사본 경로(기준 7-2), 상담 프로젝트는 이것만(기준 7-4)
+function infoLine(proj) {
+  const r = data.results[proj];
+  if (!r) return null;
+  const parts = [];
+  if (r.private) parts.push('상담 자료 보호 — 화면에 올리지 않음, PC에서 여세요');
+  const d = Date.parse(r.doneAt ?? r.srcTime);
+  if (Number.isFinite(d)) parts.push(`끝난 날 ${new Date(d).toLocaleDateString('ko-KR')}`);
+  if (r.pcPath) parts.push(`PC 사본: ${clean(r.pcPath)}`);
+  return parts.length ? el('div', 'ago', parts.join(' · ')) : null;
+}
 function linkRow(proj) {
   const r = data.results[proj];
-  if (!r || !Array.isArray(r.links) || !r.links.length) return null;
+  if (!r || r.private || !Array.isArray(r.links) || !r.links.length) return null;
   const order = { run: 0, manual: 1, report: 2, other: 3 };
   const box = el('div', 'links');
   for (const l of [...r.links].sort((a, b) => (order[a.kind] ?? 9) - (order[b.kind] ?? 9))) {
@@ -168,7 +181,10 @@ function renderBoard(byNo) {
     const proj = roomOf(c);
     row.append(el('span', 't', `카드 ${c.no}${proj ? ` · ${proj}` : ''} — ${clean(c.what).slice(0, 90)}`));
     if (runningNos.has(c.no)) row.append(el('span', 'run-mark', '● PC에서 돌고 있음'));
-    if (proj) { const lr = linkRow(proj); if (lr) { row.append(lr); if (sec === 'archive') shownProj.add(proj); } }
+    if (proj && data.results[proj]) {
+      const lr = linkRow(proj); if (lr) row.append(lr);
+      if (sec === 'archive') { const info = infoLine(proj); if (info) { info.style.flexBasis = '100%'; row.append(info); } shownProj.add(proj); }
+    }
     targets[sec].append(row);
   }
   // 카드는 없지만 결과물이 있는 프로젝트도 자료실에(틈에 끼어 안 보이는 것 없게)
@@ -178,6 +194,7 @@ function renderBoard(byNo) {
     const row = el('div', 'row');
     row.append(el('span', 'st s-archive', '결과물'), el('span', 't', proj));
     const lr = linkRow(proj); if (lr) row.append(lr);
+    const info = infoLine(proj); if (info) { info.style.flexBasis = '100%'; row.append(info); }
     targets.archive.append(row);
   }
   for (const [k, t] of Object.entries(targets)) if (!t.childElementCount) t.append(el('div', 'empty', k === 'archive' ? '아직 없습니다.' : '없습니다.'));
