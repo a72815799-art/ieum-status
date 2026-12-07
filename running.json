@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:30:24Z",
+    "heartbeat": "2026-12-07T16:30:33Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-07T16:30:23Z",
+          "activity": "Now a browser check with made-up data: one card whose paper says \"진행 중\" but whose machine record st…",
+          "kind": "say",
+          "last": "2026-12-07T16:30:30Z",
           "step": 45,
           "lines": [
-            "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -A20 \"^not ok\\|✖\" | head -50",
             "01:29 Exact-shape tests need the new `head` field added to their expectations.",
             "01:29 명령: grep -n \"kind: '\" scripts/test/cards-export.test.mjs",
             "01:29 명령: sed -i \"s/kind: 'done', badge: '완료', section: 'archive',/head: '완료', kind: 'done', badge: '완료', section: 'archive',/\" scripts/test/cards-export.test.…",
@@ -46,7 +45,8 @@
             "01:30 고치기: live.html",
             "01:30 고치기: live.html",
             "01:30 고치기: live.html",
-            "01:30 고치기: live.html"
+            "01:30 고치기: live.html",
+            "01:30 Now a browser check with made-up data: one card whose paper says \"진행 중\" but whose machine record stopped 45 minutes ago, and one whose paper says \"대기\" wh…"
           ]
         }
       }
