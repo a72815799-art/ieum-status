@@ -1,11 +1,14 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T14:54:41Z",
+  "generatedAt": "2026-12-07T15:03:38Z",
   "projects": {
     "ai-meeting": {
-      "srcHash": "94fc25002d05a173",
+      "srcHash": "93b4d40d4084382f",
       "srcTime": "2026-12-04T15:26:46Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-04T15:26:46Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\ai-meeting\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
@@ -25,9 +28,12 @@
       ]
     },
     "blog-writer": {
-      "srcHash": "8bfa3a1b2ffc56ab",
+      "srcHash": "7e9260ea50553130",
       "srcTime": "2026-12-04T16:02:12Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-04T16:02:12Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\blog-writer\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
@@ -47,9 +53,12 @@
       ]
     },
     "bowen-expert": {
-      "srcHash": "bec9243cde35d5d0",
-      "srcTime": "2026-12-07T07:27:45Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "srcHash": "026261c8e51d5f98",
+      "srcTime": "2026-12-07T14:57:41Z",
+      "doneAt": "2026-12-07T14:57:41Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\bowen-expert\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
@@ -69,31 +78,21 @@
       ]
     },
     "counsel-practice": {
-      "srcHash": "208bd6d9e5f86dd8",
+      "srcHash": "d005456654a1bfb2",
       "srcTime": "2026-12-05T00:04:03Z",
-      "updated": "2026-12-07T14:54:41Z",
-      "links": [
-        {
-          "kind": "run",
-          "label": "실행 방법",
-          "href": "r/counsel-practice/run.html"
-        },
-        {
-          "kind": "manual",
-          "label": "매뉴얼",
-          "href": "r/counsel-practice/manual.html"
-        },
-        {
-          "kind": "report",
-          "label": "최종보고",
-          "href": "r/counsel-practice/report.html"
-        }
-      ]
+      "doneAt": "2026-12-05T00:04:03Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\counsel-practice\\",
+      "private": true,
+      "links": []
     },
     "family-map": {
-      "srcHash": "76631ae2023ec1ce",
+      "srcHash": "1cdd4340b4d55d43",
       "srcTime": "2026-12-04T22:23:21Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-04T22:23:21Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\family-map\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
@@ -118,9 +117,12 @@
       ]
     },
     "family-quiz": {
-      "srcHash": "73b1a97bc503cade",
+      "srcHash": "3479ec22ecce4086",
       "srcTime": "2026-12-06T03:07:51Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-06T03:07:51Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\family-quiz\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
@@ -140,9 +142,12 @@
       ]
     },
     "gugudan-11-15": {
-      "srcHash": "d7ab3713f21a3abf",
+      "srcHash": "a394603dda26c180",
       "srcTime": "2026-12-04T08:13:25Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-04T08:13:25Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\gugudan-11-15\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
@@ -162,9 +167,12 @@
       ]
     },
     "ieum-status": {
-      "srcHash": "f3eb188162a972c9",
+      "srcHash": "62fa2b2ed1cf8daa",
       "srcTime": "2026-12-07T06:28:55Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-07T06:28:55Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\ieum-status\\",
+      "private": false,
       "links": [
         {
           "kind": "manual",
@@ -179,9 +187,12 @@
       ]
     },
     "psych-report": {
-      "srcHash": "9afc7ff842fb6b41",
+      "srcHash": "3306784d61e6f546",
       "srcTime": "2026-12-07T08:11:51Z",
-      "updated": "2026-12-07T14:54:41Z",
+      "doneAt": "2026-12-07T08:11:51Z",
+      "updated": "2026-12-07T15:03:38Z",
+      "pcPath": "문서\\이음랩\\psych-report\\",
+      "private": false,
       "links": [
         {
           "kind": "run",
