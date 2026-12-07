@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:49:05Z",
+    "heartbeat": "2026-12-07T16:49:15Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> 전달메모/총괄.md <<'EOF' - 12/08 02:10 개발실(PC) 카드 31 기준 9 — **총괄 할 일(현황판 artifact, 개발실은 못 고침)*…",
           "kind": "run",
-          "last": "2026-12-07T16:49:02Z",
+          "last": "2026-12-07T16:49:13Z",
           "step": 122,
           "lines": [
             "01:46 읽기: cards-export.test.mjs",
