@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "done",
-    "stage": "완료",
-    "project": "counsel-practice",
-    "at": "2026-12-07T15:59:17Z"
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "claude-settings",
+    "at": "2026-12-07T16:00:31Z"
   },
   {
     "id": "fd",
