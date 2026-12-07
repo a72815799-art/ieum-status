@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:02:25Z",
+    "heartbeat": "2026-12-07T17:02:31Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "하위 세션 실행 중",
-          "kind": "agent",
-          "last": "2026-12-07T17:02:24Z",
-          "step": 223,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T17:02:31Z",
+          "step": 224,
           "lines": []
         }
       },
@@ -22,15 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 읽기: V2_main_1280.png",
-          "kind": "read",
-          "last": "2026-12-07T17:02:23Z",
-          "step": 179,
+          "activity": "[하위] 명령: sleep 12; echo done",
+          "kind": "run",
+          "last": "2026-12-07T17:02:31Z",
+          "step": 182,
           "lines": [
-            "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
-            "02:00 [하위] 읽기: live.html",
-            "02:00 [하위] 명령: sed -n 1,169p scripts/cards-export.mjs",
-            "02:00 [하위] 명령: mkdir -p /c/tmp/v31/pub && cd /c/tmp/v31/pub && for f in running.json cards.json results.json live.html; do curl -s -o $f \"https://a72815799-art…",
             "02:00 [하위] 명령: cd /c/tmp/v31/pub && diff <(tr -d '\\r' < live.html) <(tr -d '\\r' < /c/projects/ieum-status-dev/live.html) | head -20; cd /c/projects/ieum-status…",
             "02:00 [하위] 명령: sed -n 1,182p scripts/live-format.mjs",
             "02:01 [하위] 명령: cd /c/projects/claude-settings && git log --oneline -3 && grep -n \"^##\" 전달메모/작업대장.md | head; grep -n -A3 \"^## 카드\" 전달메모/작업대장.md | head -8; ls .co…",
@@ -46,7 +42,11 @@
             "02:02 [하위] 도구: browser_navigate",
             "02:02 [하위] 도구: browser_evaluate",
             "02:02 [하위] 도구: browser_take_screenshot",
-            "02:02 [하위] 읽기: V2_main_1280.png"
+            "02:02 [하위] 읽기: V2_main_1280.png",
+            "02:02 [하위] 도구: browser_resize",
+            "02:02 [하위] 도구: browser_evaluate",
+            "02:02 [하위] Wait 11s to confirm the expanded state survives the 10-second reload, then capture.",
+            "02:02 [하위] 명령: sleep 12; echo done"
           ]
         }
       }
