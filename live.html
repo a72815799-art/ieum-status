@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>이음랩 — 지금 무엇을 하는지</title>
-<!-- 작업대장 카드 31 (2026-12-07 개발실). running.json(실제 실행 신호 + 진행 글)과 cards.json(카드 제목·프로젝트)을
+<title>이음랩 — 지금 무엇을 하는지 · 자료실</title>
+<!-- 작업대장 카드 31 (2026-12-07 개발실). 기준 6·7·8(12/07 23:15): 카드 배지·구역은 cards.json의 badge·section(상태 칸 하나에서만 나옴),
+     완료(section archive)는 자동으로 자료실에, 자료실 링크는 results.json(실행 → 매뉴얼 → 최종보고 → 그 밖, 잠긴 페이지). running.json(실제 실행 신호 + 진행 글)과 cards.json(카드 제목·프로젝트)을
      10초마다 다시 읽는다. 사람·AI가 손으로 쓰는 단계 없음. 현황판(총괄 화면)도 같은 주소를 읽어 같은 모양을 그릴 수 있다. -->
 <style>
   :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --sub:#5b6476; --line:#e3e6ec; --run:#0a7d3c; --warn:#b35c00; --off:#8a94a6; }
@@ -29,6 +30,15 @@
   summary { cursor:pointer; color:#2457c5; font-size:14px; }
   ol { margin:6px 0 0; padding-left:0; list-style:none; font-family:ui-monospace,Consolas,"D2Coding",monospace; font-size:12.5px; line-height:1.55; }
   ol li { border-top:1px dashed var(--line); padding:2px 0; word-break:break-word; }
+  h2 { font-size:16px; margin:18px 0 0; color:var(--sub); }
+  .st { font-size:12.5px; font-weight:700; padding:2px 8px; border-radius:6px; white-space:nowrap; background:#eef1f6; color:#334; }
+  .s-work { background:#e6eefc; color:#1f4fb0; } .s-archive { background:#eceff3; color:#555f70; } .s-wait { background:#fff6e0; color:#8a5a00; }
+  .row { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline; }
+  .row .t { flex:1 1 260px; min-width:0; word-break:break-word; }
+  .links { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; flex-basis:100%; }
+  .links a { font-size:14px; padding:4px 10px; border:1px solid #c9d6f2; border-radius:999px; text-decoration:none; color:#2457c5; background:#f5f8ff; }
+  .links a.k-run { background:#2457c5; color:#fff; border-color:#2457c5; }
+  .run-mark { font-size:12.5px; color:var(--run); font-weight:700; }
   .empty { color:var(--sub); background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:18px; }
 </style>
 </head>
@@ -37,12 +47,17 @@
   <h1>지금 무엇을 하는지</h1>
   <div id="meta">불러오는 중…</div>
 </header>
-<main id="list"></main>
+<main>
+  <section id="list" style="display:grid;gap:12px"></section>
+  <h2>작업 중</h2><section id="work" style="display:grid;gap:8px"></section>
+  <h2>기다림</h2><section id="wait" style="display:grid;gap:8px"></section>
+  <h2>자료실 (완료·보관)</h2><section id="archive" style="display:grid;gap:8px"></section>
+</main>
 <script>
 const BASE = location.hostname.endsWith('github.io') ? './' : 'https://a72815799-art.github.io/ieum-status/';
 const STALE_PC_MIN = 20;   // PC 신호(heartbeat)가 이보다 묵으면 'PC 신호 끊김'
 const QUIET_MIN = 10;      // 진행 글 움직임이 이보다 없으면 '조용함'(오래 걸리는 일이거나 멈췄을 수 있음)
-let data = { running: [], cards: [] }, fetchedAt = null, lastErr = '';
+let data = { running: [], cards: [], results: {} }, fetchedAt = null, lastErr = '';
 const openSet = new Set(); // 펼쳐 둔 카드 번호(새로 그려도 닫히지 않게)
 
 const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
@@ -59,11 +74,12 @@ function agoText(iso) {
 async function load() {
   try {
     const t = Date.now();
-    const [r, c] = await Promise.all([
+    const [r, c, res] = await Promise.all([
       fetch(`${BASE}running.json?t=${t}`, { cache: 'no-store' }).then((x) => x.json()),
       fetch(`${BASE}cards.json?t=${t}`, { cache: 'no-store' }).then((x) => x.json()).catch(() => ({ cards: [] })),
+      fetch(`${BASE}results.json?t=${t}`, { cache: 'no-store' }).then((x) => x.json()).catch(() => ({ projects: {} })),
     ]);
-    data = { running: Array.isArray(r) ? r : [], cards: Array.isArray(c.cards) ? c.cards : [] };
+    data = { running: Array.isArray(r) ? r : [], cards: Array.isArray(c.cards) ? c.cards : [], results: (res && res.projects) || {} };
     fetchedAt = new Date(); lastErr = '';
   } catch (e) { lastErr = '자료를 못 읽었습니다(인터넷 확인). 10초 뒤 다시 시도합니다.'; }
   render();
@@ -90,6 +106,8 @@ function render() {
     if (pcStale) badge = el('span', 'badge b-off', '● PC 신호 끊김');
     else if (live && minsSince(live.last) > QUIET_MIN) badge = el('span', 'badge b-quiet', '● 돌고 있음 · 조용함');
     else badge = el('span', 'badge b-run', '● 돌고 있음');
+    // 카드 상태 배지(기준 8): 상태 칸 하나에서만 — 실행 신호와 섞지 않는다
+    if (card) top.append(stBadge(card));
     const proj = clean(live?.project && live.project !== '-' ? live.project : (card?.room && card.room !== '-' ? card.room : ''));
     top.append(badge, el('span', 'proj', `카드 ${k.no}${proj ? ` · ${proj}` : ''}`));
     if (card) top.append(el('span', 'title', clean(card.what).slice(0, 80)));
@@ -113,8 +131,56 @@ function render() {
     }
     list.append(box);
   }
+  renderBoard(byNo);
   meta.textContent = lastErr || (fetchedAt ? `10초마다 새로 읽음 · 마지막으로 읽은 때 ${fetchedAt.toLocaleTimeString('ko-KR')}` : '불러오는 중…');
   meta.className = lastErr ? 'err' : '';
+}
+
+function stBadge(card) {
+  const sec = ['work', 'wait', 'archive'].includes(card.section) ? card.section : 'wait';
+  return el('span', `st s-${sec}`, clean(card.badge) || '상태 없음');
+}
+function linkRow(proj) {
+  const r = data.results[proj];
+  if (!r || !Array.isArray(r.links) || !r.links.length) return null;
+  const order = { run: 0, manual: 1, report: 2, other: 3 };
+  const box = el('div', 'links');
+  for (const l of [...r.links].sort((a, b) => (order[a.kind] ?? 9) - (order[b.kind] ?? 9))) {
+    if (!/^r\/[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+\.html$/.test(l.href ?? '')) continue;   // 자료실 안 주소만
+    const a = el('a', `k-${l.kind}`, l.label);
+    a.href = BASE + l.href; a.target = '_blank'; a.rel = 'noopener';
+    box.append(a);
+  }
+  return box.childElementCount ? box : null;
+}
+const roomOf = (c) => { const r = clean(c.room); return /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(r) ? r : ''; };
+function renderBoard(byNo) {
+  const runningNos = new Set(data.running.flatMap((row) => (row.cards ?? []).map((k) => k.no)));
+  const targets = { work: document.getElementById('work'), wait: document.getElementById('wait'), archive: document.getElementById('archive') };
+  for (const t of Object.values(targets)) t.replaceChildren();
+  const shownProj = new Set();
+  const cards = [...data.cards].sort((a, b) => b.no - a.no);
+  for (const c of cards) {
+    const sec = ['work', 'wait', 'archive'].includes(c.section) ? c.section : 'wait';   // 모르는 값도 반드시 한 곳에
+    const row = el('div', 'row');
+    row.dataset.no = c.no;
+    row.append(stBadge(c));
+    const proj = roomOf(c);
+    row.append(el('span', 't', `카드 ${c.no}${proj ? ` · ${proj}` : ''} — ${clean(c.what).slice(0, 90)}`));
+    if (runningNos.has(c.no)) row.append(el('span', 'run-mark', '● PC에서 돌고 있음'));
+    if (proj) { const lr = linkRow(proj); if (lr) { row.append(lr); if (sec === 'archive') shownProj.add(proj); } }
+    targets[sec].append(row);
+  }
+  // 카드는 없지만 결과물이 있는 프로젝트도 자료실에(틈에 끼어 안 보이는 것 없게)
+  const busy = new Set(data.cards.filter((c) => c.section !== 'archive').map(roomOf).filter(Boolean));
+  for (const proj of Object.keys(data.results).sort()) {
+    if (shownProj.has(proj) || busy.has(proj)) continue;
+    const row = el('div', 'row');
+    row.append(el('span', 'st s-archive', '결과물'), el('span', 't', proj));
+    const lr = linkRow(proj); if (lr) row.append(lr);
+    targets.archive.append(row);
+  }
+  for (const [k, t] of Object.entries(targets)) if (!t.childElementCount) t.append(el('div', 'empty', k === 'archive' ? '아직 없습니다.' : '없습니다.'));
 }
 
 load();

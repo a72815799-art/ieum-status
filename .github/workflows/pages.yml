@@ -37,7 +37,8 @@ jobs:
       - name: 내보낼 파일만 모으기
         run: |
           mkdir _site
-          for f in status.json cards.json running.json live.html; do [ -f "$f" ] && cp "$f" _site/; done
+          for f in status.json cards.json running.json results.json live.html; do [ -f "$f" ] && cp "$f" _site/; done
+          [ -d r ] && cp -r r _site/r
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
