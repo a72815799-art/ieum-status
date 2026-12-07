@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:27:26Z",
+    "heartbeat": "2026-12-07T14:27:32Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cat docs/매뉴얼.md; ls docs/progress",
-          "kind": "run",
-          "last": "2026-12-07T14:27:17Z",
-          "step": 62,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:27:32Z",
+          "step": 63,
           "lines": [
-            "23:23 명령: cd /c/projects/claude-settings && ls 전달메모/질문함/ | head -30; tail -30 전달메모/질문함/claude-settings.md 2>/dev/null | head -30",
             "23:23 명령: tail -25 전달메모/질문함/이음랩.md",
             "23:23 명령: grep -n \"^### \" 전달메모/질문함/이음랩.md | tail -3",
             "23:24 명령: cat >> 전달메모/질문함/이음랩.md <<'EOF' ### Q-이음랩-1207-31-1 · 상태: 스스로 정함 — 자료실 결과물을 어디에, 어떻게 둘까(카드 31 기준 7) - 질문: 완료된 프로젝트의 실행·매뉴얼·최종보고를 성화가 로그인 없이 링크 한 번으로 열…",
@@ -46,7 +45,8 @@
             "23:26 명령: cat > .codex-runs/tests31b-prompt.txt <<'EOF' 너는 시험 작성자다. 저장소 claude-settings의 작업대장 카드 31 '덧붙인 합격 기준 6·7·8'에 대한 자동 시험을 쓴다. 먼저 읽을 것: scripts/REVIEW-li…",
             "23:26 Codex가 시험을 쓰는 동안(그동안 claude-settings 파일은 건드리지 않음) ieum-status 설명서를 고칩니다.",
             "23:27 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && cat >> README.md <<'EOF' ### cards.json의 `badge`·`section` — 배지와 구역(2026-12-07, 카드 31 기준 6·…",
-            "23:27 명령: cat docs/매뉴얼.md; ls docs/progress"
+            "23:27 명령: cat docs/매뉴얼.md; ls docs/progress",
+            "23:27 명령: cat >> docs/매뉴얼.md <<'EOF' --- # 자료실과 배지 — 보는 법 (2026-12-07, 작업대장 카드 31 덧붙임) ## 한 줄 요약 카드가 **'완료'가 되면 저절로 '자료실'로 내려가고**, 자료실 항목에서 **실행 → 매뉴얼 → 최종보고**…"
           ]
         }
       }
