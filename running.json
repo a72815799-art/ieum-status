@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:23:02Z",
+    "heartbeat": "2026-12-07T15:23:13Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Run node test suite",
           "kind": "run",
-          "last": "2026-12-07T15:23:00Z",
+          "last": "2026-12-07T15:23:03Z",
           "step": 241,
           "lines": [
             "00:18 명령: git worktree add -q -b verify/card31 /c/projects/card31-verify-1208 origin/master 2>&1 | tail -2; git -C /c/projects/card31-verify-1208 log --oneline…",
