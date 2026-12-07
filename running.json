@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:31:34Z",
+    "heartbeat": "2026-12-07T16:31:40Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T16:31:29Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:31:39Z",
           "step": 196,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"카드 31 기준 9: '작업 중'은 PC 자…",
+          "activity": "명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && g…",
           "kind": "run",
-          "last": "2026-12-07T16:31:26Z",
-          "step": 56,
+          "last": "2026-12-07T16:31:39Z",
+          "step": 57,
           "lines": [
-            "01:29 고치기: live.html",
             "01:29 읽기: live.html",
             "01:30 고치기: live.html",
             "01:30 고치기: live.html",
@@ -46,7 +45,8 @@
             "01:30 도구: browser_take_screenshot",
             "01:31 읽기: S24_390.png",
             "01:31 화면이 의도대로 나옵니다(390폭, 가로 넘침 없음). 커밋하고 올립니다.",
-            "01:31 명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"카드 31 기준 9: '작업 중'은 PC 자동 기록으로만 — 서류만 진행 중이면 대기+⚠, 기계만 돌면 서류와 다름, 맨 위 자동 보고 N분…"
+            "01:31 명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"카드 31 기준 9: '작업 중'은 PC 자동 기록으로만 — 서류만 진행 중이면 대기+⚠, 기계만 돌면 서류와 다름, 맨 위 자동 보고 N분…",
+            "01:31 명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && git status -sb | head -1"
           ]
         }
       }
