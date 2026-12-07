@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:29:41Z",
+    "heartbeat": "2026-12-07T16:29:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: live\\.html",
-          "kind": "find",
-          "last": "2026-12-07T16:29:40Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:29:45Z",
           "step": 36,
           "lines": [
             "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -B3 -A25 \"not ok\" | head -60",
