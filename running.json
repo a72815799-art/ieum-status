@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:19:07Z",
+    "heartbeat": "2026-12-07T15:19:16Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T15:18:52Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:19:10Z",
           "step": 120,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review8-out.md\" ] && break; sleep 10; done; cat \"$TEMP…",
           "kind": "run",
-          "last": "2026-12-07T15:19:04Z",
+          "last": "2026-12-07T15:19:08Z",
           "step": 229,
           "lines": [
             "00:16 명령: grep -rn \"카드 31\" docs/ | cut -c1-150 | head; ls docs docs/progress; sed -n 44,64p docs/progress/최종보고.md; cd /c/projects/claude-settings && sed -n 36,…",
