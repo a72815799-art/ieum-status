@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:34:54Z",
+    "heartbeat": "2026-12-07T16:35:20Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:34:45Z",
+          "last": "2026-12-07T16:35:15Z",
           "step": 198,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: grep -n \"const head = \" scripts/cards-export.mjs; node --test scripts/test/ 2>&1 | grep -E \"^ℹ …",
           "kind": "run",
-          "last": "2026-12-07T16:34:46Z",
+          "last": "2026-12-07T16:35:16Z",
           "step": 82,
           "lines": [
             "01:33 끝: 세션이 일을 마침",
