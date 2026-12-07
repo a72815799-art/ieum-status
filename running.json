@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:31:54Z",
+    "heartbeat": "2026-12-07T18:32:04Z",
     "cards": [
       {
         "no": 31,
@@ -9,9 +9,9 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: 기준 9 판정 문장 재현",
-          "kind": "run",
-          "last": "2026-12-07T18:31:51Z",
+          "activity": "[하위] 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T18:32:03Z",
           "step": 56,
           "lines": [
             "03:29 [하위] 명령: 지금 시각과 공개 running.json 확인",
