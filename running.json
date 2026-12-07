@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:29:04Z",
+    "heartbeat": "2026-12-07T16:29:10Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:28:51Z",
-          "step": 186,
+          "last": "2026-12-07T16:29:10Z",
+          "step": 187,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok\" | head",
+          "activity": "명령: grep -n \"kind: '\" scripts/test/cards-export.test.mjs",
           "kind": "run",
-          "last": "2026-12-07T16:29:03Z",
-          "step": 28,
+          "last": "2026-12-07T16:29:09Z",
+          "step": 30,
           "lines": [
-            "01:24 명령: cd /c/projects/ieum-status-dev && git diff --stat; wc -c live.html; grep -n \"HEAD\\|SKEY\\|서류\\|끊김\\|자동 보고\\|stateBadge\\|section\" live.html | head -50; gr…",
-            "01:24 명령: cd /c/projects/claude-settings && sed -n 40,75p scripts/cards-export.mjs; cd /c/projects/ieum-status-dev && sed -n 55,200p live.html",
-            "01:25 명령: cd /c/projects/claude-settings && git show --stat d809a47 | head; git show d809a47 | grep -n \"HEAD\\|SKEY\" | head -20; cat /c/projects/ieum-status-dev…",
             "01:25 명령: cd /c/projects/ieum-status-dev && git log --oneline -3 -- live.html; git remote -v | head -1; git fetch -q && git status -sb | head -2; git diff | he…",
             "01:25 명령: git add -A docs && git commit -qm \"카드 31: 최종보고 초안(검증 결과 빈칸)\" && git pull -q --rebase && git log --oneline -2 && git status -sb | head -1",
             "01:25 명령: cd /c/projects/claude-settings && grep -n \"heartbeat\\|cards: \\[\\]\\|filter\" scripts/running-report.mjs | head -30; grep -n \"kind\\|badge\\|section\" scri…",
@@ -46,7 +43,10 @@
             "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok|✖\" | head",
             "01:28 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "01:28 고치기: cards-export.test.mjs",
-            "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok\" | head"
+            "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok\" | head",
+            "01:29 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -A20 \"^not ok\\|✖\" | head -50",
+            "01:29 Exact-shape tests need the new `head` field added to their expectations.",
+            "01:29 명령: grep -n \"kind: '\" scripts/test/cards-export.test.mjs"
           ]
         }
       }
