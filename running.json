@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:31:54Z",
+    "heartbeat": "2026-12-07T19:32:01Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:31:48Z",
-          "step": 23,
+          "last": "2026-12-07T19:32:01Z",
+          "step": 24,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Diff public vs repo live.html",
-          "kind": "run",
-          "last": "2026-12-07T19:31:54Z",
+          "activity": "[하위] 내용은 같습니다(줄바꿈 차이뿐). 실제 공개 live.html을 열어 기준 9를 실데이터로 봅니다.",
+          "kind": "say",
+          "last": "2026-12-07T19:31:59Z",
           "step": 47,
           "lines": [
-            "04:27 [하위] 명령: Serve local site copy",
             "04:27 [하위] 명령: Capture all scenarios at 1280 and 390",
             "04:29 [하위] DOM 내용을 글로 뽑아 판정하는 도구를 만듭니다.",
             "04:29 [하위] 명령: Dump DOM text for main scenario",
@@ -46,7 +45,8 @@
             "04:31 [하위] 명령: Fetch public data and summarize",
             "04:31 [하위] ↳ 오류: Exit code 1 total 112 drwxr-xr-x 1 shkim 197121 0 Dec 8 04:31 . drwxr-xr-x 1 shkim 197121 0 Dec 8 0…",
             "04:31 [하위] 공개 live.html이 저장소 본과 다릅니다. 차이를 봅니다.",
-            "04:31 [하위] 명령: Diff public vs repo live.html"
+            "04:31 [하위] 명령: Diff public vs repo live.html",
+            "04:31 [하위] 내용은 같습니다(줄바꿈 차이뿐). 실제 공개 live.html을 열어 기준 9를 실데이터로 봅니다."
           ]
         }
       }
