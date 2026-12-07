@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:12Z",
+    "heartbeat": "2026-12-07T15:29:18Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Read lock page script",
+          "activity": "[하위] 명령: Check manual statements on key, archive, timing",
           "kind": "run",
-          "last": "2026-12-07T15:29:11Z",
-          "step": 269,
+          "last": "2026-12-07T15:29:16Z",
+          "step": 270,
           "lines": [
-            "00:26 [하위] S2: 명령 시작 → 공개 running.json 반영 18초. 구조를 확인합니다.",
-            "00:26 [하위] 명령: Inspect running.json structure",
             "00:26 [하위] 명령: Inspect results.json",
             "00:26 [하위] 명령: Check private logic and question cards",
             "00:26 [하위] 명령: List projects and check run.html status",
@@ -46,7 +44,9 @@
             "00:28 [하위] 명령: Find raw markdown lines in bowen manual",
             "00:28 [하위] 명령: Check how live.html and locked pages handle key",
             "00:29 [하위] 명령: Inspect key handling code",
-            "00:29 [하위] 명령: Read lock page script"
+            "00:29 [하위] 명령: Read lock page script",
+            "00:29 [하위] 잠긴 페이지는 열쇠를 기억하지 않고 예전 기억도 지웁니다. 매뉴얼이 이와 맞는지 확인합니다.",
+            "00:29 [하위] 명령: Check manual statements on key, archive, timing"
           ]
         }
       }
