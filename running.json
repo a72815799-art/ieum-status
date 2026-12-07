@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:19:56Z",
+    "heartbeat": "2026-12-07T15:20:06Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:19:30Z",
+          "last": "2026-12-07T15:19:56Z",
           "step": 121,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: results-publish.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T15:19:56Z",
-          "step": 230,
+          "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' for (const missing of ['doneAt', 'pcPath']…",
+          "kind": "run",
+          "last": "2026-12-07T15:20:06Z",
+          "step": 231,
           "lines": [
-            "00:16 최종 보고는 검증 결과까지 넣어야 해서 뒤에 씁니다. Codex 7회차를 기다립니다.",
             "00:16 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review7-out.md\" ] && break; sleep 10; done; ls -la \"$TEMP\"/c31-review7-*; cat \"$TEMP/c31-review7-out.md\"",
             "00:17 Codex 7회차 지적 3개를 고칩니다(모두 작은 수정, 실제 문제).",
             "00:17 읽기: results-publish.mjs",
@@ -46,7 +45,8 @@
             "00:18 Codex 8회차를 기다리는 동안 검증팀 작업트리를 만듭니다.",
             "00:18 명령: git worktree add -q -b verify/card31 /c/projects/card31-verify-1208 origin/master 2>&1 | tail -2; git -C /c/projects/card31-verify-1208 log --oneline…",
             "00:19 명령: for i in $(seq 1 57); do [ -s \"$TEMP/c31-review8-out.md\" ] && break; sleep 10; done; cat \"$TEMP/c31-review8-out.md\"",
-            "00:19 고치기: results-publish.mjs"
+            "00:19 고치기: results-publish.mjs",
+            "00:20 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' for (const missing of ['doneAt', 'pcPath']) { test(`publish 기준 7-4 — 이미 비공개인 옛 상담 항목에 ${missing}…"
           ]
         }
       }
