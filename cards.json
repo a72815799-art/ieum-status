@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T06:10:16Z",
+  "generatedAt": "2026-12-07T06:10:55Z",
   "source": {
-    "commit": "c2dff02027f28036a0878f4d63cdd322000ab783",
-    "committedAt": "2026-12-07T06:09:59Z"
+    "commit": "51be5bfc2df6c8e6f54f43d6a5636436d583cef4",
+    "committedAt": "2026-12-07T06:10:43Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -376,12 +376,12 @@
     {
       "no": 99,
       "lane": "운영",
-      "what": "검증 시험 a",
-      "who": "b 세로줄",
-      "state": "검증팀",
-      "next": "대기 | 시험",
-      "due": "-",
-      "updated": "-",
+      "what": "",
+      "who": "",
+      "state": "",
+      "next": "",
+      "due": "",
+      "updated": "",
       "room": "",
       "kind": "other"
     }
