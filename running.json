@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:51:31Z",
+    "heartbeat": "2026-12-07T16:51:35Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "읽기: live.html",
-          "kind": "read",
-          "last": "2026-12-07T16:51:27Z",
-          "step": 131,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:51:34Z",
+          "step": 133,
           "lines": [
-            "01:47 명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-html.test.mjs && grep -c \"paper(\" scripts/test/live-html.…",
-            "01:47 고치기: live-html.test.mjs",
             "01:47 고치기: live-html.test.mjs",
             "01:47 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head",
             "01:48 203/203 통과. `section: 'work'`나 '작업 중' 배지에 기대는 다른 코드가 있는지 확인합니다.",
@@ -46,6 +44,8 @@
             "01:51 명령: sed -n 1,20p scripts/cards-export.mjs | grep -n \"node\\|사용\"",
             "01:51 명령: sed -i 's/`node scripts\\/cards-export.mjs`로 cards.json을/`node scripts\\/cards-export.mjs <시험 작업대장> <사본 폴더>\\/cards.json`으로 cards.json을/' scripts/REVIEW…",
             "01:51 Now #1 and #2 in live.html: one chosen record per card, and future timestamps don't count.",
+            "01:51 읽기: live.html",
+            "01:51 고치기: live.html",
             "01:51 읽기: live.html"
           ]
         }
