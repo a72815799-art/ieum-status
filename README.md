@@ -46,7 +46,7 @@ PC 감시(dev-watch)가 카드 세션을 띄울 때 만드는 잠금 파일을 �
 
 ## 빠른 주소(GitHub Pages, 12/07)
 
-main에 push될 때마다 이 세 파일(status.json·cards.json·running.json)만 Pages로 내보낸다(보통 30~60초). 현황판은 이 주소를 읽는다. 브라우저 캐시를 피하려면 주소 뒤에 을 붙인다.
+main에 push될 때마다 `.github/workflows/pages.yml`이 세 파일(status.json·cards.json·running.json)만 Pages로 내보낸다(보통 30~60초). 현황판은 이 주소를 읽는다. 브라우저 캐시를 피하려면 주소 뒤에 `?t=<지금 시각>`을 붙인다.
 - https://a72815799-art.github.io/ieum-status/status.json
 - https://a72815799-art.github.io/ieum-status/cards.json
 - https://a72815799-art.github.io/ieum-status/running.json
