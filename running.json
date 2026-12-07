@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:30:07Z",
+    "heartbeat": "2026-12-07T18:30:16Z",
     "cards": [
       {
         "no": 31,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: 1280폭으로 로컬 live.html 열고 상태 읽기",
           "kind": "run",
-          "last": "2026-12-07T18:30:06Z",
+          "last": "2026-12-07T18:30:13Z",
           "step": 51,
           "lines": [
             "03:28 [하위] 명령: 시험이 읽는 live.html 위치 확인",
