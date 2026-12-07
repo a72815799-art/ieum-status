@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:38:53Z",
+    "heartbeat": "2026-12-07T14:39:02Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:38:30Z",
+          "last": "2026-12-07T14:38:55Z",
           "step": 73,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.in…",
-          "kind": "run",
-          "last": "2026-12-07T14:38:51Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:38:56Z",
           "step": 92,
           "lines": [
             "23:33 명령: node -e 'const fs=require(\"fs\");const p=\"scripts/results-publish.mjs\";fs.writeFileSync(p,fs.readFileSync(p,\"utf8\").replace(\"\\u0000\",\"\\\\0\"))' && tr -d…",
