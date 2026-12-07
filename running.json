@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:31:37Z",
+    "heartbeat": "2026-12-07T15:31:47Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:31:16Z",
+          "last": "2026-12-07T15:31:43Z",
           "step": 130,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Test quiet/PC-offline badge boundaries",
-          "kind": "run",
-          "last": "2026-12-07T15:31:26Z",
+          "activity": "[하위] S8·S9 통과. S10·S11·S23을 로컬 사본으로 봅니다.",
+          "kind": "say",
+          "last": "2026-12-07T15:31:43Z",
           "step": 284,
           "lines": [
-            "00:29 [하위] 잠긴 페이지는 열쇠를 기억하지 않고 예전 기억도 지웁니다. 매뉴얼이 이와 맞는지 확인합니다.",
             "00:29 [하위] 명령: Check manual statements on key, archive, timing",
             "00:29 [하위] 명령: Read manual archive section and check PDF",
             "00:29 [하위] 명령: Extract text from manual PDF",
@@ -46,7 +45,8 @@
             "00:31 [하위] 명령: Prepare local copy folder",
             "00:31 [하위] 명령: Start local HTTP server",
             "00:31 [하위] Now S8·S9 경계 시험을 만듭니다.",
-            "00:31 [하위] 명령: Test quiet/PC-offline badge boundaries"
+            "00:31 [하위] 명령: Test quiet/PC-offline badge boundaries",
+            "00:31 [하위] S8·S9 통과. S10·S11·S23을 로컬 사본으로 봅니다."
           ]
         }
       }
