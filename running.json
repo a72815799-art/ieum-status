@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:28:55Z",
+    "heartbeat": "2026-12-07T16:29:00Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^not ok|✖\" | head",
-          "kind": "run",
-          "last": "2026-12-07T16:28:54Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:28:59Z",
           "step": 26,
           "lines": [
             "01:24 명령: cd /c/projects/card31-verify-1208 && git status --short | head -20; ls docs/verify 2>/dev/null; ls; find . -newer scripts/REVIEW-live.md -type f -not…",
