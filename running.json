@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:05:46Z",
+    "heartbeat": "2026-12-07T15:05:50Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:05:44Z",
-          "step": 167,
+          "activity": "명령: agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browser open \"http://localhost:8766/…",
+          "kind": "run",
+          "last": "2026-12-07T15:05:47Z",
+          "step": 168,
           "lines": [
-            "00:02 고치기: live.html",
             "00:02 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #6 this session) First edit of C:\\projects\\…",
             "00:02 고치기: live.html",
             "00:03 고치기: live.html",
@@ -46,7 +45,8 @@
             "00:05 훅이 `rm -rf` 때문에 다시 막았습니다. 지우지 않고 새 임시 폴더를 써서 확인합니다.",
             "00:05 명령: T=$(mktemp -d)/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html /c/projects/ieum-status-results/results.json $T/; cp -r /c/projects/ieum-sta…",
             "00:05 상담 연습실 줄이 자료실에서 찾히지 않습니다. 화면 전체에서 찾아봅니다.",
-            "00:05 명령: agent-browser eval \"[...document.querySelectorAll('.row')].filter(r=>/counsel/i.test(r.innerText)).map(r=>r.closest('section')?.id+': '+r.innerText.r…"
+            "00:05 명령: agent-browser eval \"[...document.querySelectorAll('.row')].filter(r=>/counsel/i.test(r.innerText)).map(r=>r.closest('section')?.id+': '+r.innerText.r…",
+            "00:05 명령: agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browser open \"http://localhost:8766/live.html?src=local\" >/dev/null 2>&1; sleep 3; agent-b…"
           ]
         }
       }
