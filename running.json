@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:07:56Z",
+    "heartbeat": "2026-12-07T15:08:06Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git add scripts/REVIEW-live.md 전달메모/질문함/이음랩.md && git commit -q -m \"카드 31: Codex 5회차 기록(덧붙임 2를 …",
-          "kind": "run",
-          "last": "2026-12-07T15:07:54Z",
+          "activity": "Codex 자리가 1개 비어 있어 바로 씁니다.",
+          "kind": "say",
+          "last": "2026-12-07T15:08:04Z",
           "step": 176,
           "lines": [
-            "00:05 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "00:05 훅이 `rm -rf` 때문에 다시 막았습니다. 지우지 않고 새 임시 폴더를 써서 확인합니다.",
             "00:05 명령: T=$(mktemp -d)/st; mkdir -p $T; cp /c/projects/ieum-status-dev/live.html /c/projects/ieum-status-results/results.json $T/; cp -r /c/projects/ieum-sta…",
             "00:05 상담 연습실 줄이 자료실에서 찾히지 않습니다. 화면 전체에서 찾아봅니다.",
@@ -46,7 +45,8 @@
             "00:07 질문함에 Q-이음랩-1207-31-2 '스스로 정함' 카드를 덧붙입니다.",
             "00:07 명령: cat > /tmp/q312.md <<'EOF' ### Q-이음랩-1207-31-2 · 상태: 스스로 정함 — 기준 7-1~7-5(덧붙임 2)를 PC 개발실이 어디까지 할까(카드 31) - 질문: 덧붙임 2는 자료실을 총괄 artifact(현황판 자료실 페이지)에 자…",
             "00:07 커밋·push하고 Codex 6회차를 부릅니다.",
-            "00:07 명령: git add scripts/REVIEW-live.md 전달메모/질문함/이음랩.md && git commit -q -m \"카드 31: Codex 5회차 기록(덧붙임 2를 놓친 것 바로잡음), 6회차 이유, 질문함 Q-이음랩-1207-31-2 스스로 정함 Co-Auth…"
+            "00:07 명령: git add scripts/REVIEW-live.md 전달메모/질문함/이음랩.md && git commit -q -m \"카드 31: Codex 5회차 기록(덧붙임 2를 놓친 것 바로잡음), 6회차 이유, 질문함 Q-이음랩-1207-31-2 스스로 정함 Co-Auth…",
+            "00:08 Codex 자리가 1개 비어 있어 바로 씁니다."
           ]
         }
       }
