@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:21:46Z",
+    "heartbeat": "2026-12-07T14:21:52Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:21:37Z",
+          "last": "2026-12-07T14:21:47Z",
           "step": 26,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && sed -n 1,54p scripts/cards-export.mjs; sed -n 95,134p scripts…",
+          "activity": "명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\"…",
           "kind": "run",
-          "last": "2026-12-07T14:21:41Z",
-          "step": 32,
+          "last": "2026-12-07T14:21:50Z",
+          "step": 33,
           "lines": [
-            "23:17 명령: $d = [Environment]::GetFolderPath('MyDocuments'); Get-ChildItem \"$d\\이음랩\" -Recurse -Depth 2 | Select-Object FullName, Length | Format-Table -AutoSize …",
             "23:18 명령: cd /c/projects/claude-settings && cat scripts/running-report.mjs; grep -n \"running-report\\|cards-export\\|function \\|live-run\" scripts/dev-watch.ps1 |…",
             "23:18 명령: sed -n '1,40p' \"/c/Users/~/Documents/이음랩/gugudan-11-15/매뉴얼.md\"; grep -c \"^|\" \"/c/Users/~/Documents/이음랩/psych-report/매뉴얼.md\"; grep -n \"^\\s*[-*] \\|^\\s*…",
             "23:18 ↳ 오류: Exit code 2 /usr/bin/bash: eval: line 4: unexpected EOF while looking for matching ``'",
@@ -46,7 +45,8 @@
             "23:21 명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html\" >/d…",
             "23:21 명령: cd /tmp && agent-browser open \"about:blank\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html#k=AAAAAAAAAAAAAAAAA…",
             "23:21 자료실 페이지가 잘 열립니다. 이제 `cards-export.mjs`에 배지·구역 칸을 더합니다(기준 6·8).",
-            "23:21 명령: cd /c/projects/claude-settings && sed -n 1,54p scripts/cards-export.mjs; sed -n 95,134p scripts/cards-export.mjs"
+            "23:21 명령: cd /c/projects/claude-settings && sed -n 1,54p scripts/cards-export.mjs; sed -n 95,134p scripts/cards-export.mjs",
+            "23:21 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" card.kind = stateKind(card.state); out.cards.push(car…"
           ]
         }
       }
