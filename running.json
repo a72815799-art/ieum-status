@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:39:14Z",
+    "heartbeat": "2026-12-07T16:39:20Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:38:48Z",
+          "last": "2026-12-07T16:39:18Z",
           "step": 204,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && for i in 1 2 3; do git pull -q --rebase && git push -q && bre…",
+          "activity": "명령: grep -rn \"매뉴얼.pdf\\|pdf\" /c/projects/claude-settings/scripts/REVIEW-live.md /c/projects/claude-s…",
           "kind": "run",
-          "last": "2026-12-07T16:39:14Z",
-          "step": 92,
+          "last": "2026-12-07T16:39:19Z",
+          "step": 93,
           "lines": [
-            "01:34 고치기: cards-export.mjs",
-            "01:34 고치기: cards-export.test.mjs",
             "01:34 명령: cd /c/projects/claude-settings && node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|✖\" | head; node -e \" import('./script…",
             "01:34 cards-export.mjs의 `stateHead`는 같은 파일의 `stateKind`·`stateBadge`·`parseLedger`(card.head)가 씁니다. 지시: \"개발 진행해. (… 작업대장 카드 31번 …)\"",
             "01:34 고치기: cards-export.mjs",
@@ -46,7 +44,9 @@
             "01:38 시험 199/199 통과. 기록하고 커밋한 뒤 Codex 10회차를 부릅니다(판정 방식이 바뀐 수정이라 다시 확인받음).",
             "01:38 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 9회차 (12/08 01:45, Codex 읽기 전용 · Claude가 고침) — 기준 9 첫 검토 지적 5개 → 실제 문제로 판단해 고친 것 **5개**: - 1 (버그, 9-1·9-2) 진…",
             "01:39 명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && git status -sb | head -1 L=.codex-slots/ieum-status-dev…",
-            "01:39 명령: cd /c/projects/ieum-status-dev && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done; git status -sb | head -1"
+            "01:39 명령: cd /c/projects/ieum-status-dev && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done; git status -sb | head -1",
+            "01:39 Codex 10회차가 도는 동안 매뉴얼 PDF를 다시 만듭니다.",
+            "01:39 명령: grep -rn \"매뉴얼.pdf\\|pdf\" /c/projects/claude-settings/scripts/REVIEW-live.md /c/projects/claude-settings/scripts/REVIEW-status.md 2>/dev/null | head -5…"
           ]
         }
       }
