@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:50:35Z",
+    "heartbeat": "2026-12-07T16:50:45Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings && node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail…",
           "kind": "run",
-          "last": "2026-12-07T16:50:30Z",
+          "last": "2026-12-07T16:50:39Z",
           "step": 124,
           "lines": [
             "01:46 명령: cd /c/projects/ieum-status-dev && grep -n \"pcStale\\|lastMove\\|function machineOf\\|isPaperRunning\\|function paperBadge\\|lateRows\\|const last = \\|const…",
