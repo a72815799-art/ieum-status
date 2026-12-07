@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:24:02Z",
+    "heartbeat": "2026-12-07T14:24:12Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"^### \" 전달메모/질문함/이음랩.md | tail -3",
-          "kind": "run",
-          "last": "2026-12-07T14:23:54Z",
-          "step": 50,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:24:11Z",
+          "step": 51,
           "lines": [
-            "23:22 이제 감시(dev-watch)가 15분마다 자료실 올리기를 부르게 붙입니다.",
             "23:22 명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1",
             "23:22 고치기: dev-watch.ps1",
             "23:22 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
@@ -46,7 +45,8 @@
             "23:23 가로 넘침 없음(390/390). 이제 커밋합니다. 열쇠를 비공개 저장소에 두는 결정은 질문함에 '스스로 정함'으로 남기겠습니다.",
             "23:23 명령: cd /c/projects/claude-settings && ls 전달메모/질문함/ | head -30; tail -30 전달메모/질문함/claude-settings.md 2>/dev/null | head -30",
             "23:23 명령: tail -25 전달메모/질문함/이음랩.md",
-            "23:23 명령: grep -n \"^### \" 전달메모/질문함/이음랩.md | tail -3"
+            "23:23 명령: grep -n \"^### \" 전달메모/질문함/이음랩.md | tail -3",
+            "23:24 명령: cat >> 전달메모/질문함/이음랩.md <<'EOF' ### Q-이음랩-1207-31-1 · 상태: 스스로 정함 — 자료실 결과물을 어디에, 어떻게 둘까(카드 31 기준 7) - 질문: 완료된 프로젝트의 실행·매뉴얼·최종보고를 성화가 로그인 없이 링크 한 번으로 열…"
           ]
         }
       }
