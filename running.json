@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:23:14Z",
+    "heartbeat": "2026-12-07T14:23:22Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:23:13Z",
-          "step": 35,
+          "last": "2026-12-07T14:23:21Z",
+          "step": 36,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:23:13Z",
-          "step": 43,
+          "activity": "명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE =…",
+          "kind": "run",
+          "last": "2026-12-07T14:23:21Z",
+          "step": 44,
           "lines": [
-            "23:21 명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html\" >/d…",
-            "23:21 명령: cd /tmp && agent-browser open \"about:blank\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html#k=AAAAAAAAAAAAAAAAA…",
             "23:21 자료실 페이지가 잘 열립니다. 이제 `cards-export.mjs`에 배지·구역 칸을 더합니다(기준 6·8).",
             "23:21 명령: cd /c/projects/claude-settings && sed -n 1,54p scripts/cards-export.mjs; sed -n 95,134p scripts/cards-export.mjs",
             "23:21 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" card.kind = stateKind(card.state); out.cards.push(car…",
@@ -46,7 +44,9 @@
             "23:22 이제 ieum-status 쪽(Pages 내보내기·live.html)을 따로 받은 복제본에서 고칩니다(감시가 쓰는 복제본은 수시로 초기화되므로).",
             "23:22 명령: cd /c/projects && git clone -q https://github.com/a72815799-art/ieum-status.git ieum-status-dev && cd ieum-status-dev && sed -i 's/for f in status.js…",
             "23:22 Pages가 자료실 파일도 내보내게 했습니다. 이제 live.html에 '작업 중·기다림·자료실' 구역과 상태 칸 배지를 넣습니다.",
-            "23:23 명령: python - <<'EOF' p='live.html' s=open(p,encoding='utf-8').read() # 1) 제목 s=s.replace('<title>이음랩 — 지금 무엇을 하는지</title>','<title>이음랩 — 지금 무엇을 하는지 · 자료실…"
+            "23:23 명령: python - <<'EOF' p='live.html' s=open(p,encoding='utf-8').read() # 1) 제목 s=s.replace('<title>이음랩 — 지금 무엇을 하는지</title>','<title>이음랩 — 지금 무엇을 하는지 · 자료실…",
+            "23:23 로컬에서 화면을 확인합니다(시험용 사본은 자료 주소만 로컬로 바꿈).",
+            "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…"
           ]
         }
       }
