@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:39:24Z",
+    "heartbeat": "2026-12-07T16:39:34Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head",
-          "kind": "run",
-          "last": "2026-12-07T16:39:23Z",
-          "step": 94,
+          "activity": "도구: browser_run_code_unsafe",
+          "kind": "tool",
+          "last": "2026-12-07T16:39:32Z",
+          "step": 97,
           "lines": [
-            "01:34 cards-export.mjs의 `stateHead`는 같은 파일의 `stateKind`·`stateBadge`·`parseLedger`(card.head)가 씁니다. 지시: \"개발 진행해. (… 작업대장 카드 31번 …)\"",
-            "01:34 고치기: cards-export.mjs",
-            "01:34 명령: grep -n \"const head = \" scripts/cards-export.mjs; node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head",
             "01:35 시험 190/190 통과. 5번(시험 공백): live.html을 가짜 화면(DOM)에서 돌리는 자동 시험을 만듭니다.",
             "01:36 쓰기: live-html.test.mjs",
             "01:36 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…",
@@ -46,7 +43,10 @@
             "01:39 명령: cd /c/projects/ieum-status-dev && for i in 1 2 3; do git pull -q --rebase && git push -q && break; done; git status -sb | head -1",
             "01:39 Codex 10회차가 도는 동안 매뉴얼 PDF를 다시 만듭니다.",
             "01:39 명령: grep -rn \"매뉴얼.pdf\\|pdf\" /c/projects/claude-settings/scripts/REVIEW-live.md /c/projects/claude-settings/scripts/REVIEW-status.md 2>/dev/null | head -5…",
-            "01:39 명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head"
+            "01:39 명령: cd /c/projects/claude-settings && grep -n \"^export\" scripts/md-lite.mjs | head",
+            "01:39 명령: node -e \" import('./scripts/md-lite.mjs').then(m=>{const fs=require('fs');fs.writeFileSync('.codex-runs/manual31.html',m.mdPage(fs.readFileSync('C:/p…",
+            "01:39 도구: ToolSearch",
+            "01:39 도구: browser_run_code_unsafe"
           ]
         }
       }
