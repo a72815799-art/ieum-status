@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:38:38Z",
+    "heartbeat": "2026-12-07T16:38:43Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "시험 199/199 통과. 기록하고 커밋한 뒤 Codex 10회차를 부릅니다(판정 방식이 바뀐 수정이라 다시 확인받음).",
-          "kind": "say",
-          "last": "2026-12-07T16:38:34Z",
-          "step": 89,
+          "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 9회차 (12/08 01:45, Codex 읽기 전용 · Claude가 고침) — 기준 9 첫 …",
+          "kind": "run",
+          "last": "2026-12-07T16:38:42Z",
+          "step": 90,
           "lines": [
-            "01:34 이제 3번: 시각 속 쌍점(15:35)에서 자르지 않게 고칩니다.",
             "01:34 고치기: cards-export.mjs",
             "01:34 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
             "01:34 고치기: cards-export.mjs",
@@ -46,7 +45,8 @@
             "01:36 시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다.",
             "01:36 고치기: live-html.test.mjs",
             "01:36 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)\"",
-            "01:38 시험 199/199 통과. 기록하고 커밋한 뒤 Codex 10회차를 부릅니다(판정 방식이 바뀐 수정이라 다시 확인받음)."
+            "01:38 시험 199/199 통과. 기록하고 커밋한 뒤 Codex 10회차를 부릅니다(판정 방식이 바뀐 수정이라 다시 확인받음).",
+            "01:38 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 9회차 (12/08 01:45, Codex 읽기 전용 · Claude가 고침) — 기준 9 첫 검토 지적 5개 → 실제 문제로 판단해 고친 것 **5개**: - 1 (버그, 9-1·9-2) 진…"
           ]
         }
       }
