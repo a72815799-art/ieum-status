@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:48:54Z",
+    "heartbeat": "2026-12-07T16:49:01Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T16:48:52Z",
-          "step": 214,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T16:48:59Z",
+          "step": 215,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 10회차 (12/08 02:05, Codex 읽기 전용 · Claude가 고침) 9회차 반영 확…",
           "kind": "run",
-          "last": "2026-12-07T16:48:54Z",
+          "last": "2026-12-07T16:48:55Z",
           "step": 121,
           "lines": [
             "01:46 Now the cards-export tests' expected values.",
