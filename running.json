@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:31:12Z",
+    "heartbeat": "2026-12-07T14:31:23Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:30:59Z",
-          "step": 60,
+          "last": "2026-12-07T14:31:22Z",
+          "step": 61,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(…",
           "kind": "run",
-          "last": "2026-12-07T14:30:49Z",
+          "last": "2026-12-07T14:31:16Z",
           "step": 72,
           "lines": [
             "23:26 명령: cd /c/projects/claude-settings && python - <<'EOF' p='scripts/REVIEW-live.md' s=open(p,encoding='utf-8').read() s=s.replace(\"## 구현(개발실 12/07)\",\"\"\"## …",
