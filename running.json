@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:46:33Z",
+    "heartbeat": "2026-12-07T14:47:23Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:46:19Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:47:22Z",
           "step": 80,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() def rep(a,…",
-          "kind": "run",
-          "last": "2026-12-07T14:46:23Z",
-          "step": 114,
+          "activity": "읽기: results-publish.mjs",
+          "kind": "read",
+          "last": "2026-12-07T14:47:22Z",
+          "step": 115,
           "lines": [
-            "23:41 고치기: md-lite.mjs",
-            "23:41 고치기: md-lite.mjs",
             "23:41 링크 글 속 코드 시험과 '올리기 실패 뒤 다시 실행' 시험을 더합니다.",
             "23:41 명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publish.test.mjs; tail -15 scripts/test/md-lite.test.mjs",
             "23:41 명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속 자리표 글자는 지움', () => { const html = mdToHtml('[`run.htm…",
@@ -46,7 +44,9 @@
             "23:44 4회차 검토를 기다립니다.",
             "23:44 명령: until [ -s .codex-runs/c31-review4-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-review4-log.txt) )) -gt 420 ]; then ech…",
             "23:46 명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label = no ?\\|createHash('sha256').update\\|if (!window.crypt…",
-            "23:46 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() def rep(a,b): global s assert a in s, a[:60] s=s.replace(a,b) # …"
+            "23:46 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() def rep(a,b): global s assert a in s, a[:60] s=s.replace(a,b) # …",
+            "23:47 Python 치환이 중간에 멈춰 소스는 그대로입니다. Edit 도구로 하나씩 고칩니다.",
+            "23:47 읽기: results-publish.mjs"
           ]
         }
       }
