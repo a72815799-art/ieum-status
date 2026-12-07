@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:41:43Z",
+    "heartbeat": "2026-12-07T14:42:03Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:41:22Z",
+          "last": "2026-12-07T14:41:52Z",
           "step": 76,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속…",
-          "kind": "run",
-          "last": "2026-12-07T14:41:28Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:42:02Z",
           "step": 105,
           "lines": [
             "23:38 읽기: results-publish.mjs",
