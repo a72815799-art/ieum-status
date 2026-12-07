@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:25:20Z",
+    "heartbeat": "2026-12-07T16:25:24Z",
     "cards": [
       {
         "no": 26,
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && git log --oneline -3 -- live.html; git remote -v | head -1; g…",
-          "kind": "run",
-          "last": "2026-12-07T16:25:17Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T16:25:24Z",
           "step": 15,
           "lines": [
             "01:23 세션 시작 (모델 claude-opus-5-5)",
