@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:44:13Z",
+    "heartbeat": "2026-12-07T14:44:16Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다.",
-          "kind": "say",
-          "last": "2026-12-07T14:44:10Z",
-          "step": 110,
+          "activity": "명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 …",
+          "kind": "run",
+          "last": "2026-12-07T14:44:15Z",
+          "step": 111,
           "lines": [
-            "23:40 찾기: lockedPage",
             "23:40 고치기: results-publish.test.mjs",
             "23:40 Now md-lite 8번 with Edit.",
             "23:40 읽기: md-lite.mjs",
@@ -46,7 +45,8 @@
             "23:43 Now fix the ieum-status manual/README wording (no more \"기기가 기억\").",
             "23:43 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/매뉴얼.md'; s=open(p,encoding='utf-8').read() s=s.replace…",
             "23:44 명령: git fetch -q && git status -sb | head -1; git branch -r --contains e4d9545 2>/dev/null || (git pull -q --rebase && git push -q; git status -sb|head -…",
-            "23:44 올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다."
+            "23:44 올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다.",
+            "23:44 명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 문제 6개를 고쳤고, 그중 열쇠 저장 방식(기기에 저장 안 함)·자료실 전용 복제본·실패 시 되돌…"
           ]
         }
       }
