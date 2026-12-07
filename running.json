@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:23:26Z",
+    "heartbeat": "2026-12-07T14:23:32Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE =…",
+          "activity": "명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/claude-settings && node scripts/cards-export.mjs 전달메모/…",
           "kind": "run",
-          "last": "2026-12-07T14:23:23Z",
-          "step": 44,
+          "last": "2026-12-07T14:23:31Z",
+          "step": 45,
           "lines": [
-            "23:21 자료실 페이지가 잘 열립니다. 이제 `cards-export.mjs`에 배지·구역 칸을 더합니다(기준 6·8).",
             "23:21 명령: cd /c/projects/claude-settings && sed -n 1,54p scripts/cards-export.mjs; sed -n 95,134p scripts/cards-export.mjs",
             "23:21 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" card.kind = stateKind(card.state); out.cards.push(car…",
             "23:21 명령: grep -n \"badge\\|\\\\\\\\\\*\" scripts/cards-export.mjs | head; node --test scripts/test/cards-export.test.mjs 2>&1 | grep -E \"^not ok|# (pass|fail)\"; grep …",
@@ -46,7 +45,8 @@
             "23:22 Pages가 자료실 파일도 내보내게 했습니다. 이제 live.html에 '작업 중·기다림·자료실' 구역과 상태 칸 배지를 넣습니다.",
             "23:23 명령: python - <<'EOF' p='live.html' s=open(p,encoding='utf-8').read() # 1) 제목 s=s.replace('<title>이음랩 — 지금 무엇을 하는지</title>','<title>이음랩 — 지금 무엇을 하는지 · 자료실…",
             "23:23 로컬에서 화면을 확인합니다(시험용 사본은 자료 주소만 로컬로 바꿈).",
-            "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…"
+            "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…",
+            "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/claude-settings && node scripts/cards-export.mjs 전달메모/작업대장.md $T/cards.json && curl -s https://a72815799-art…"
           ]
         }
       }
