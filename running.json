@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:33:44Z",
+    "heartbeat": "2026-12-07T19:33:51Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Capture runner window and after close",
           "kind": "run",
-          "last": "2026-12-07T19:33:42Z",
+          "last": "2026-12-07T19:33:46Z",
           "step": 57,
           "lines": [
             "04:31 [하위] 읽기: S_main_390.png",
