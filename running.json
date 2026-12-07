@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:32:02Z",
+    "heartbeat": "2026-12-07T14:32:06Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:31:52Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:32:05Z",
           "step": 61,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\tes…",
+          "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 시험 작성 2 (12/07 23:30, Codex workspace-write · Claude가…",
           "kind": "run",
-          "last": "2026-12-07T14:31:59Z",
-          "step": 73,
+          "last": "2026-12-07T14:32:05Z",
+          "step": 74,
           "lines": [
-            "23:26 명령: cat > .codex-runs/tests31b-prompt.txt <<'EOF' 너는 시험 작성자다. 저장소 claude-settings의 작업대장 카드 31 '덧붙인 합격 기준 6·7·8'에 대한 자동 시험을 쓴다. 먼저 읽을 것: scripts/REVIEW-li…",
             "23:26 Codex가 시험을 쓰는 동안(그동안 claude-settings 파일은 건드리지 않음) ieum-status 설명서를 고칩니다.",
             "23:27 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && cat >> README.md <<'EOF' ### cards.json의 `badge`·`section` — 배지와 구역(2026-12-07, 카드 31 기준 6·…",
             "23:27 명령: cat docs/매뉴얼.md; ls docs/progress",
@@ -46,7 +45,8 @@
             "23:30 Both are real (my S19 wording says the message should show). Fixing both minimally.",
             "23:30 명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"\"\" const k = readFileSync(file, 'utf8').trim(); const…",
             "23:31 전부 통과(171/171). PowerShell 감시 시험도 돌립니다.",
-            "23:31 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 4"
+            "23:31 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 4",
+            "23:32 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 시험 작성 2 (12/07 23:30, Codex workspace-write · Claude가 확인) - Codex가 시험 30개 추가: `scripts/test/md-lite.test.mj…"
           ]
         }
       }
