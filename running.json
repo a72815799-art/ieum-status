@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:36:24Z",
+    "heartbeat": "2026-12-07T16:36:44Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T16:36:14Z",
-          "step": 84,
+          "activity": "명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|…",
+          "kind": "run",
+          "last": "2026-12-07T16:36:43Z",
+          "step": 86,
           "lines": [
-            "01:33 명령: cd /c/projects/claude-settings && ls node_modules 2>/dev/null | head; ls /c/projects/card31-verify-1208/verify 2>/dev/null | head; cat package.json 2…",
-            "01:33 명령: cd /c/projects/ieum-status-dev && sed -n '/renderBoard(byNo) {/,$p' live.html | tail -25",
             "01:33 Now fix 1·2·4 in live.html.",
             "01:33 고치기: live.html",
             "01:33 고치기: live.html",
@@ -46,7 +44,9 @@
             "01:35 시험 190/190 통과. 5번(시험 공백): live.html을 가짜 화면(DOM)에서 돌리는 자동 시험을 만듭니다.",
             "01:36 쓰기: live-html.test.mjs",
             "01:36 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…",
-            "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail)|Error|expected|actual\" | head -40"
+            "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail)|Error|expected|actual\" | head -40",
+            "01:36 쓰기: live-html.test.mjs",
+            "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|\\+ |\\- \" | head -40"
           ]
         }
       }
