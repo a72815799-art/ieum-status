@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:39:44Z",
+    "heartbeat": "2026-12-07T15:39:48Z",
     "cards": [
       {
         "no": 1,
@@ -9,10 +9,10 @@
         "live": {
           "project": "counsel-practice",
           "private": true,
-          "activity": "하위 세션 실행 중",
-          "kind": "agent",
-          "last": "2026-12-07T15:39:43Z",
-          "step": 9,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-07T15:39:46Z",
+          "step": 12,
           "lines": []
         }
       },
