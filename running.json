@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:30:01Z",
+    "heartbeat": "2026-12-07T19:30:11Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:29:36Z",
+          "last": "2026-12-07T19:30:06Z",
           "step": 22,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Test broken and empty json files",
           "kind": "run",
-          "last": "2026-12-07T19:29:58Z",
+          "last": "2026-12-07T19:30:01Z",
           "step": 40,
           "lines": [
             "04:25 명령: grep -n -E \"현황판 중계|현황판 DB|cards/<\" 공통규칙.md | head -8",
