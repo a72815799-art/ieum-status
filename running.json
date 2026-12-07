@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:38:32Z",
+    "heartbeat": "2026-12-07T14:38:36Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:38:30Z",
-          "step": 89,
+          "activity": "명령: grep -n \"dryRun\\|STORE\\|localStorage\\|innerHTML\\|const lock\\|existsSync(path.join(dir\\|const di…",
+          "kind": "run",
+          "last": "2026-12-07T14:38:35Z",
+          "step": 90,
           "lines": [
-            "23:32 명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"const iso = (d) =>\",\"// 잠긴 페이지·문서 화면의 판. 바꾸면 원본이 그대로여…",
             "23:33 명령: tr -d -c '\\000' < scripts/results-publish.mjs | wc -c; grep -n -a \"\\\\\\\\0\\`\\|PAGE_VERSION\" scripts/results-publish.mjs | head",
             "23:33 A real NUL byte slipped into line 86; replacing it with the `\\0` escape.",
             "23:33 명령: node -e 'const fs=require(\"fs\");const p=\"scripts/results-publish.mjs\";fs.writeFileSync(p,fs.readFileSync(p,\"utf8\").replace(\"\\u0000\",\"\\\\0\"))' && tr -d…",
@@ -46,7 +45,8 @@
             "23:36 기다리는 동안 최종보고를 준비합니다.",
             "23:36 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase; wc -l docs/progress/최종보고.md; grep -n \"^#\" docs/progress/최종보고.md",
             "23:36 Codex 답을 기다립니다.",
-            "23:36 명령: cd /c/projects/claude-settings && start=$(stat -c %Y .codex-runs/review3-prompt.txt); until [ -f .codex-runs/review3-out.md ] && [ $(stat -c %Y .code…"
+            "23:36 명령: cd /c/projects/claude-settings && start=$(stat -c %Y .codex-runs/review3-prompt.txt); until [ -f .codex-runs/review3-out.md ] && [ $(stat -c %Y .code…",
+            "23:38 명령: grep -n \"dryRun\\|STORE\\|localStorage\\|innerHTML\\|const lock\\|existsSync(path.join(dir\\|const dir = \" scripts/results-publish.mjs; grep -n \"dryRun\\|di…"
           ]
         }
       }
