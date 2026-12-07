@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:08:56Z",
+    "heartbeat": "2026-12-07T15:09:06Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:08:46Z",
+          "last": "2026-12-07T15:08:56Z",
           "step": 105,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: D=$(mktemp -d) && node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claud…",
-          "kind": "run",
-          "last": "2026-12-07T15:08:56Z",
-          "step": 186,
+          "activity": "읽기: 매뉴얼.pdf",
+          "kind": "read",
+          "last": "2026-12-07T15:09:03Z",
+          "step": 187,
           "lines": [
-            "00:07 명령: cat > /tmp/q312.md <<'EOF' ### Q-이음랩-1207-31-2 · 상태: 스스로 정함 — 기준 7-1~7-5(덧붙임 2)를 PC 개발실이 어디까지 할까(카드 31) - 질문: 덧붙임 2는 자료실을 총괄 artifact(현황판 자료실 페이지)에 자…",
-            "00:07 커밋·push하고 Codex 6회차를 부릅니다.",
             "00:07 명령: git add scripts/REVIEW-live.md 전달메모/질문함/이음랩.md && git commit -q -m \"카드 31: Codex 5회차 기록(덧붙임 2를 놓친 것 바로잡음), 6회차 이유, 질문함 Q-이음랩-1207-31-2 스스로 정함 Co-Auth…",
             "00:08 Codex 자리가 1개 비어 있어 바로 씁니다.",
             "00:08 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock; touch $L; echo $L > /tmp/c31lock; O=$(cygpath -w \"$TEMP\")/c31-review6-out.md; G=$(cygpath -w \"$TEM…",
@@ -46,7 +44,9 @@
             "00:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
             "00:08 고치기: 매뉴얼.md",
             "00:08 매뉴얼 PDF를 다시 만듭니다.",
-            "00:08 명령: D=$(mktemp -d) && node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs';import fs from 'fs'; f…"
+            "00:08 명령: D=$(mktemp -d) && node --input-type=module -e \" import {mdPage} from 'file:///C:/projects/claude-settings/scripts/md-lite.mjs';import fs from 'fs'; f…",
+            "00:09 읽기: 매뉴얼.pdf",
+            "00:09 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…"
           ]
         }
       }
