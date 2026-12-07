@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:42:33Z",
+    "heartbeat": "2026-12-07T14:42:53Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:42:31Z",
-          "step": 76,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T14:42:46Z",
+          "step": 77,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: sed -i 's/^export const PAGE_VERSION = 2;/export const PAGE_VERSION = 3;/' scripts/results-publ…",
           "kind": "run",
-          "last": "2026-12-07T14:42:17Z",
+          "last": "2026-12-07T14:42:44Z",
           "step": 107,
           "lines": [
             "23:39 명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s); s = s.replace(/\\\\*\\\\*([^*]+?)\\\\*\\\\*/g, '<strong>$1</…",
