@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:32:16Z",
+    "heartbeat": "2026-12-07T14:32:23Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: python - <<'EOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(…",
           "kind": "run",
-          "last": "2026-12-07T14:32:16Z",
+          "last": "2026-12-07T14:32:20Z",
           "step": 75,
           "lines": [
             "23:27 명령: cat docs/매뉴얼.md; ls docs/progress",
