@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:01:56Z",
+    "heartbeat": "2026-12-07T15:02:00Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i \"3s/import { webcrypto } from 'node:crypto';/import { createHash, webcrypto } from 'node…",
+          "activity": "명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\tes…",
           "kind": "run",
-          "last": "2026-12-07T15:01:55Z",
-          "step": 153,
+          "last": "2026-12-07T15:01:58Z",
+          "step": 154,
           "lines": [
-            "23:56 Codex 5회차를 기다립니다.",
             "23:56 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/c31-review5-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-revie…",
             "23:58 Codex가 \"원 지시문 57~60줄\"을 근거로 듭니다. 지시문이 그 사이 바뀌었는지 확인합니다.",
             "23:58 명령: git log --oneline -5 -- \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; wc -l \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; sed -n 40,80p \"전달메모/지시문/ieum-status-2-지금무엇을…",
@@ -46,7 +45,8 @@
             "00:00 명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publish.mjs && grep -n \"PAGE_VERSION = \" scripts/results-p…",
             "00:00 새 동작 시험을 더합니다(상담 프로젝트는 페이지 없음·PC 경로, 안 올라간 커밋이 있으면 빠른 길을 타지 않음).",
             "00:01 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('publish 기준 7-4 — 상담 프로젝트는 잠긴 페이지도 없이 이름·끝난 날·PC 경로만, 다른 프로젝트는 PC 경로 칸', (t) => { const roo…",
-            "00:01 명령: sed -i \"3s/import { webcrypto } from 'node:crypto';/import { createHash, webcrypto } from 'node:crypto';/\" scripts/test/results-publish.test.mjs && n…"
+            "00:01 명령: sed -i \"3s/import { webcrypto } from 'node:crypto';/import { createHash, webcrypto } from 'node:crypto';/\" scripts/test/results-publish.test.mjs && n…",
+            "00:01 명령: cd C:\\projects\\claude-settings; powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 2"
           ]
         }
       }
