@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:24:31Z",
+    "heartbeat": "2026-12-07T19:24:41Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-07T19:24:11Z",
-          "step": 9,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T19:24:39Z",
+          "step": 11,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "명령: git log --all --oneline -- 'docs/verify/*31*' 'docs/verify/card31*' | head; git ls-tree -r --na…",
+          "activity": "명령: git checkout -q verify/card31 && git merge -q --ff-only origin/master && git log --oneline -1 &…",
           "kind": "run",
-          "last": "2026-12-07T19:24:30Z",
-          "step": 16,
+          "last": "2026-12-07T19:24:40Z",
+          "step": 17,
           "lines": [
-            "04:23 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3 && grep -n \"31\" 전달메모/작업대장.md | head -20",
             "04:23 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…",
             "04:23 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3 && grep -n \"31\" 전달메모/작업대장.md | head -20",
             "04:23 명령: grep -n \"^| 31 |\" 전달메모/작업대장.md; sed -n 1,30p 전달메모/작업대장.md | cut -c1-300",
@@ -46,7 +45,8 @@
             "04:24 검증 단계에서 끊긴 상태라, 카드 31의 계획·점검표 위치를 확인하고 검증팀을 다시 띄우려 합니다.",
             "04:24 명령: git ls-tree --name-only origin/master scripts/ | grep -i -E \"live|PLAN|REVIEW|verify|archive|자료\" ; git ls-tree -r --name-only origin/master | grep -i…",
             "04:24 명령: git checkout -q --detach origin/master 2>&1 | head -3; git status -sb | head -2; grep -n -E \"^#|검증|점검표|S1[0-9]|S2[0-9]\" scripts/REVIEW-live.md | head…",
-            "04:24 명령: git log --all --oneline -- 'docs/verify/*31*' 'docs/verify/card31*' | head; git ls-tree -r --name-only origin/verify/card31 2>/dev/null | grep docs/v…"
+            "04:24 명령: git log --all --oneline -- 'docs/verify/*31*' 'docs/verify/card31*' | head; git ls-tree -r --name-only origin/verify/card31 2>/dev/null | grep docs/v…",
+            "04:24 명령: git checkout -q verify/card31 && git merge -q --ff-only origin/master && git log --oneline -1 && node C:/projects/claude-settings/scripts/status-repo…"
           ]
         }
       }
