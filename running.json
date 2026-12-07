@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:25:44Z",
+    "heartbeat": "2026-12-07T18:25:56Z",
     "cards": [
       {
         "no": 31,
@@ -9,14 +9,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "현황판은 따로 쓸 필요가 없습니다. 작업대장을 push하면 cards-export가 약 30초 안에 cards.json에 자동으로 반영하고, 단계 보고(`status-report…",
-          "kind": "say",
-          "last": "2026-12-07T18:25:43Z",
-          "step": 23,
+          "activity": "[하위] 명령: Node 시험 전부 실행",
+          "kind": "run",
+          "last": "2026-12-07T18:25:52Z",
+          "step": 25,
           "lines": [
-            "03:24 ↳ 오류: Exit code 2 docs/verify/card31: total 4144 drwxr-xr-x 1 shkim 197121 0 Dec 8 02:08 . drwxr-xr-x 1 s…",
-            "03:24 앞 검증팀은 02:08까지 캡처만 남기고 보고서 없이 끊겼습니다. 검증 대상 커밋을 확정합니다.",
-            "03:24 명령: git fetch -q origin && git log --oneline 94402e0..origin/master --format='%h %ci %s' | grep -v \"실행 신호\" | head -20; git diff --stat 94402e0 origin/mas…",
             "03:24 코드는 94402e0 이후 바뀌지 않았습니다. 검증팀에 줄 계획·점검표 파일 위치를 찾습니다.",
             "03:24 명령: ls scripts | grep -i -E \"plan|live|verify|results|cards|running\" ; grep -n \"^#\" scripts/PLAN-live.md 2>/dev/null | head -40",
             "03:24 명령: grep -rln \"S28\\|S27\" --include=*.md . 2>/dev/null | grep -v node_modules | head; git show origin/master --stat | head -3; wc -c 전달메모/지시문/ieum-status-…",
@@ -33,7 +30,10 @@
             "03:25 문서 폴더 사본은 12/07판(카드 3)이라 검증 결과를 보고서에 채운 뒤 새로 복사하겠습니다. 지금은 검증팀 결과를 기다립니다.",
             "03:25 [하위] 명령: REVIEW-live.md 앞부분 읽기",
             "03:25 [하위] 읽기: bm9iclzvc.txt",
-            "03:25 현황판은 따로 쓸 필요가 없습니다. 작업대장을 push하면 cards-export가 약 30초 안에 cards.json에 자동으로 반영하고, 단계 보고(`status-report dev work 검증`)도 이미 올렸습니다."
+            "03:25 현황판은 따로 쓸 필요가 없습니다. 작업대장을 push하면 cards-export가 약 30초 안에 cards.json에 자동으로 반영하고, 단계 보고(`status-report dev work 검증`)도 이미 올렸습니다.",
+            "03:25 [하위] 명령: REVIEW-live.md 뒷부분 읽기",
+            "03:25 [하위] Node 시험부터 돌립니다.",
+            "03:25 [하위] 명령: Node 시험 전부 실행"
           ]
         }
       }
