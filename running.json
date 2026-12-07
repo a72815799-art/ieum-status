@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T18:27:25Z",
+    "heartbeat": "2026-12-07T18:27:33Z",
     "cards": [
       {
         "no": 31,
@@ -9,13 +9,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Node 시험 전부 실행",
+          "activity": "[하위] 명령: PowerShell 시험 실행",
           "kind": "run",
-          "last": "2026-12-07T18:27:25Z",
-          "step": 25,
+          "last": "2026-12-07T18:27:33Z",
+          "step": 27,
           "lines": [
-            "03:24 코드는 94402e0 이후 바뀌지 않았습니다. 검증팀에 줄 계획·점검표 파일 위치를 찾습니다.",
-            "03:24 명령: ls scripts | grep -i -E \"plan|live|verify|results|cards|running\" ; grep -n \"^#\" scripts/PLAN-live.md 2>/dev/null | head -40",
             "03:24 명령: grep -rln \"S28\\|S27\" --include=*.md . 2>/dev/null | grep -v node_modules | head; git show origin/master --stat | head -3; wc -c 전달메모/지시문/ieum-status-…",
             "03:24 명령: grep -n \"S1\\b\\|S24\\|점검표\\|검증 계획\\|S28\" 전달메모/지시문/ieum-status-2-지금무엇을하는지.md | head; grep -rn \"S28\" --include=*.md /c/projects/ieum-status-dev /c/projects…",
             "03:24 찾기: S24",
@@ -33,7 +31,9 @@
             "03:25 현황판은 따로 쓸 필요가 없습니다. 작업대장을 push하면 cards-export가 약 30초 안에 cards.json에 자동으로 반영하고, 단계 보고(`status-report dev work 검증`)도 이미 올렸습니다.",
             "03:25 [하위] 명령: REVIEW-live.md 뒷부분 읽기",
             "03:25 [하위] Node 시험부터 돌립니다.",
-            "03:25 [하위] 명령: Node 시험 전부 실행"
+            "03:25 [하위] 명령: Node 시험 전부 실행",
+            "03:27 [하위] 명령: PowerShell 시험 실행 방법 확인",
+            "03:27 [하위] 명령: PowerShell 시험 실행"
           ]
         }
       }
