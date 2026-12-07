@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:36:50Z",
+    "heartbeat": "2026-12-07T16:36:54Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다.",
-          "kind": "say",
-          "last": "2026-12-07T16:36:48Z",
-          "step": 87,
+          "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)\"",
+          "kind": "run",
+          "last": "2026-12-07T16:36:52Z",
+          "step": 89,
           "lines": [
-            "01:33 고치기: live.html",
-            "01:33 고치기: live.html",
             "01:33 고치기: live.html",
             "01:34 이제 3번: 시각 속 쌍점(15:35)에서 자르지 않게 고칩니다.",
             "01:34 고치기: cards-export.mjs",
@@ -46,7 +44,9 @@
             "01:36 쓰기: live-html.test.mjs",
             "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|\\+ |\\- \" | head -40",
             "01:36 명령: node --test --test-name-pattern=\"S24 합격\" scripts/test/live-html.test.mjs 2>&1 | grep -A12 \"AssertionError\" | head -20",
-            "01:36 시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다."
+            "01:36 시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다.",
+            "01:36 고치기: live-html.test.mjs",
+            "01:36 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)\""
           ]
         }
       }
