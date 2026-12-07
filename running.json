@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:27:01Z",
+    "heartbeat": "2026-12-07T15:27:07Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Open locked run page with key in fresh session",
-          "kind": "run",
-          "last": "2026-12-07T15:27:01Z",
+          "activity": "[하위] S17: 프로그램이 바로 열리고 주소에 열쇠 없음, localStorage 비어 있음. 이어서 열쇠 없이·틀린 열쇠·깨진 값을 봅니다.",
+          "kind": "say",
+          "last": "2026-12-07T15:27:06Z",
           "step": 262,
           "lines": [
-            "00:24 [하위] 명령: Download public data files",
             "00:25 [하위] 명령: Inspect cards.json badge/section",
             "00:25 [하위] 명령: Read stateBadge function",
             "00:25 [하위] 명령: Read BADGE table and list cards",
@@ -46,7 +45,8 @@
             "00:26 [하위] 잠긴 페이지(S17~S19)를 새 브라우저 세션에서 엽니다. 열쇠는 출력에서 가립니다.",
             "00:26 [하위] 명령: Check agent-browser session options",
             "00:26 [하위] 명령: Find session flag",
-            "00:26 [하위] 명령: Open locked run page with key in fresh session"
+            "00:26 [하위] 명령: Open locked run page with key in fresh session",
+            "00:27 [하위] S17: 프로그램이 바로 열리고 주소에 열쇠 없음, localStorage 비어 있음. 이어서 열쇠 없이·틀린 열쇠·깨진 값을 봅니다."
           ]
         }
       }
