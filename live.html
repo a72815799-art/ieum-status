@@ -72,6 +72,9 @@ const openSet = new Set(); // 펼쳐 둔 카드 번호(새로 그려도 닫히�
 const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const clean = (s) => `${s ?? ''}`.replace(/\*\*/g, '').trim();
 const minsSince = (iso) => (Date.now() - Date.parse(iso)) / 60000;
+// 기준 9: 기계 기록 시각이 '증거'가 되려면 숫자여야 하고, 미래(PC 시계가 앞섬)면 안 된다 — 2분까지만 시계 오차로 봐 준다(Codex 11회차 2번)
+const CLOCK_SKEW_MIN = 2;
+const withinMin = (iso, lim) => { const m = minsSince(iso); return Number.isFinite(m) && m >= -CLOCK_SKEW_MIN && m <= lim; };
 function agoText(iso) {
   const t = Date.parse(iso); if (!Number.isFinite(t)) return '알 수 없음';
   const s = Math.max(0, Math.round((Date.now() - t) / 1000));
@@ -160,36 +163,37 @@ function stBadge(card) {
 //   PC 신호 시각은 '연결'에만 쓴다(Codex 9회차 1번: 묵은 잠금이 PC 신호로 살아 보이면 안 됨).
 //   running = PC 신호가 20분 안 + 그 카드의 마지막 움직임이 20분 안. 둘 중 하나라도 묵으면 '돌고 있음' 아님.
 //   시각이 없거나 깨졌으면 증거가 아니다(Number.isFinite). 위쪽 세션 칸과 카드 목록이 이 judge 하나를 쓴다.
+//   미래 시각(2분 넘게 앞섬)도 증거가 아니다(withinMin, Codex 11회차 2번).
 function judge(row, k) {
-  const hb = Date.parse(row.heartbeat);
   const lastIso = k.live?.last ?? k.since;
-  const last = Date.parse(lastIso);
-  const pcOk = Number.isFinite(hb) && minsSince(row.heartbeat) <= EVIDENCE_MIN;
-  const moveOk = Number.isFinite(last) && minsSince(lastIso) <= EVIDENCE_MIN;
-  return { running: pcOk && moveOk, pcOk, last: Number.isFinite(last) ? lastIso : null };
+  const pcOk = withinMin(row.heartbeat, EVIDENCE_MIN);
+  const moveOk = withinMin(lastIso, EVIDENCE_MIN);
+  const t = Date.parse(lastIso);
+  return { running: pcOk && moveOk, pcOk, last: Number.isFinite(t) ? lastIso : null };
 }
-// 같은 카드를 다른 PC가 더 새로 보고하면(이어받음) 옛 PC 줄은 빼고 본다 → { 'pc#no' }
-function takenOver() {
-  const out = new Set();
-  const newest = new Map();   // no → 가장 새 PC 신호를 가진 줄
+// 카드마다 기록 **하나**를 고른다 — 위쪽 칸·카드 목록·자동 보고 띠가 모두 이것을 쓴다(Codex 11회차 1번).
+//   고르는 차례: 돌고 있는 기록 → 그 카드의 마지막 움직임이 더 새 것 → PC 신호가 더 새 것.
+function chosen() {
+  const pick = new Map();   // no → { row, k, j }
+  const ts = (iso) => { const t = Date.parse(iso); return Number.isFinite(t) ? t : -Infinity; };
+  const better = (a, b) => (a.j.running !== b.j.running ? a.j.running
+    : ts(a.j.last) !== ts(b.j.last) ? ts(a.j.last) > ts(b.j.last) : ts(a.row.heartbeat) > ts(b.row.heartbeat));
   for (const row of data.running) for (const k of row.cards ?? []) {
-    const cur = newest.get(k.no);
-    if (!cur || (Date.parse(row.heartbeat) || 0) > (Date.parse(cur.heartbeat) || 0)) newest.set(k.no, row);
+    const c = { row, k, j: judge(row, k) };
+    const cur = pick.get(k.no);
+    if (!cur || better(c, cur)) pick.set(k.no, c);
   }
-  for (const row of data.running) for (const k of row.cards ?? []) if (newest.get(k.no) !== row) out.add(`${row.pc}#${k.no}`);
+  return pick;
+}
+// 고르지 않은 줄(다른 PC가 이어받았거나 더 오래된 기록) → { 'pc#no' }
+function takenOver() {
+  const pick = chosen(), out = new Set();
+  for (const row of data.running) for (const k of row.cards ?? []) if (pick.get(k.no)?.row !== row) out.add(`${row.pc}#${k.no}`);
   return out;
 }
 function machineOf(no) {
-  let best = { running: false, last: null };
-  for (const row of data.running) {
-    for (const k of row.cards ?? []) {
-      if (k.no !== no) continue;
-      const j = judge(row, k);
-      if (best.running && !j.running) continue;   // 돌고 있는 기록이 하나라도 있으면 그것을 씀
-      if ((j.running && !best.running) || !best.last || (Date.parse(j.last) || 0) > Date.parse(best.last)) best = { running: j.running, last: j.last };
-    }
-  }
-  return best;
+  const c = chosen().get(no);
+  return c ? { running: c.j.running, last: c.j.last } : { running: false, last: null };
 }
 // 서류(상태 칸 첫 도막)가 '진행 중'인가 — cards.json paperRunning(기준 9 이후), 옛 cards.json이면 kind
 const isPaperRunning = (c) => c.paperRunning === true || c.kind === 'running' || c.kind === 'running_cloud';
@@ -203,7 +207,8 @@ function paperBadge(c, m) {
 function bridgeLine() {
   const b = document.getElementById('bridge');
   if (lastErr) { b.textContent = '자동 보고: 자료를 못 읽음'; b.className = 'late'; return; }
-  const beats = data.running.map((r) => Date.parse(r.heartbeat)).filter(Number.isFinite);
+  // 미래 시각(PC 시계가 2분 넘게 앞섬)은 '방금 보고'로 세지 않는다(Codex 11회차 2번)
+  const beats = data.running.filter((r) => withinMin(r.heartbeat, Infinity)).map((r) => Date.parse(r.heartbeat));
   if (!beats.length) { b.textContent = '자동 보고: 기록 없음(끊김)'; b.className = 'late'; return; }
   const iso = new Date(Math.max(...beats)).toISOString();
   // Codex 9회차 4번: 카드를 들고 있는 PC가 끊겼으면 다른 PC가 방금 보고해도 끊김으로 보인다
@@ -211,7 +216,7 @@ function bridgeLine() {
   const taken = takenOver();
   const lateRows = data.running
     .map((r) => ({ ...r, cards: (r.cards ?? []).filter((k) => !taken.has(`${r.pc}#${k.no}`)) }))
-    .filter((r) => r.cards.length && !(minsSince(r.heartbeat) <= BRIDGE_LATE_MIN));
+    .filter((r) => r.cards.length && !withinMin(r.heartbeat, BRIDGE_LATE_MIN));
   const late = minsSince(iso) > BRIDGE_LATE_MIN || lateRows.length > 0;
   if (!late) { b.textContent = `자동 보고 ${agoText(iso)}`; b.className = ''; return; }
   const worst = lateRows.length ? lateRows.map((r) => r.heartbeat).sort()[0] : iso;
