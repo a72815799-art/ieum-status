@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
-    "project": "counsel-practice",
-    "at": "2026-12-07T05:53:58Z"
+    "state": "work",
+    "stage": "검증",
+    "project": "ieum-status",
+    "at": "2026-12-07T05:55:48Z"
   },
   {
     "id": "fd",
