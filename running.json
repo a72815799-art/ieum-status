@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:49:01Z",
+    "heartbeat": "2026-12-07T16:49:05Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 10회차 (12/08 02:05, Codex 읽기 전용 · Claude가 고침) 9회차 반영 확…",
+          "activity": "명령: cat >> 전달메모/총괄.md <<'EOF' - 12/08 02:10 개발실(PC) 카드 31 기준 9 — **총괄 할 일(현황판 artifact, 개발실은 못 고침)*…",
           "kind": "run",
-          "last": "2026-12-07T16:48:55Z",
-          "step": 121,
+          "last": "2026-12-07T16:49:02Z",
+          "step": 122,
           "lines": [
-            "01:46 Now the cards-export tests' expected values.",
             "01:46 읽기: cards-export.test.mjs",
             "01:46 고치기: cards-export.test.mjs",
             "01:46 명령: sed -i \"s/head: '완료', kind: 'done', badge: '완료', section: 'archive',/head: '완료', kind: 'done', badge: '완료', section: 'archive', paperRunning: false,/…",
@@ -46,7 +45,8 @@
             "01:47 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head",
             "01:48 203/203 통과. `section: 'work'`나 '작업 중' 배지에 기대는 다른 코드가 있는지 확인합니다.",
             "01:48 찾기: section ?===? ?'work'|\\.section|badge.*작업 중|'작업 중'",
-            "01:48 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 10회차 (12/08 02:05, Codex 읽기 전용 · Claude가 고침) 9회차 반영 확인: 5개 모두 맞게 고쳐짐(Codex 확인). 이전 철회 유지, Pages 1분은 의견 불일치(…"
+            "01:48 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 10회차 (12/08 02:05, Codex 읽기 전용 · Claude가 고침) 9회차 반영 확인: 5개 모두 맞게 고쳐짐(Codex 확인). 이전 철회 유지, Pages 1분은 의견 불일치(…",
+            "01:49 명령: cat >> 전달메모/총괄.md <<'EOF' - 12/08 02:10 개발실(PC) 카드 31 기준 9 — **총괄 할 일(현황판 artifact, 개발실은 못 고침)**: cards.json이 이제 서류상 '진행 중'을 `badge \"대기\", section \"wa…"
           ]
         }
       }
