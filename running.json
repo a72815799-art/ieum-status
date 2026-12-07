@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:42:03Z",
+    "heartbeat": "2026-12-07T14:42:07Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:42:02Z",
-          "step": 105,
+          "activity": "명령: time node scripts/results-publish.mjs --print; ls /c/projects/ieum-status-results | head; time …",
+          "kind": "run",
+          "last": "2026-12-07T14:42:05Z",
+          "step": 106,
           "lines": [
-            "23:38 읽기: results-publish.mjs",
-            "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
             "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…",
             "23:39 이제 md-lite 8번(링크 글 안 코드)을 고칩니다.",
             "23:39 명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s); s = s.replace(/\\\\*\\\\*([^*]+?)\\\\*\\\\*/g, '<strong>$1</…",
@@ -46,7 +44,9 @@
             "23:41 고치기: md-lite.mjs",
             "23:41 링크 글 속 코드 시험과 '올리기 실패 뒤 다시 실행' 시험을 더합니다.",
             "23:41 명령: sed -n 1,40p scripts/test/results-publish.test.mjs; sed -n 195,260p scripts/test/results-publish.test.mjs; tail -15 scripts/test/md-lite.test.mjs",
-            "23:41 명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속 자리표 글자는 지움', () => { const html = mdToHtml('[`run.htm…"
+            "23:41 명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속 자리표 글자는 지움', () => { const html = mdToHtml('[`run.htm…",
+            "23:42 173/173 통과. 새 전용 복제본으로 한 번 돌려 둡니다.",
+            "23:42 명령: time node scripts/results-publish.mjs --print; ls /c/projects/ieum-status-results | head; time node scripts/results-publish.mjs --print"
           ]
         }
       }
