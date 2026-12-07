@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:03:39Z",
+    "heartbeat": "2026-12-07T17:03:46Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 도구: browser_navigate",
+          "activity": "[하위] 도구: browser_evaluate",
           "kind": "tool",
-          "last": "2026-12-07T17:03:38Z",
-          "step": 208,
+          "last": "2026-12-07T17:03:43Z",
+          "step": 209,
           "lines": [
-            "02:03 [하위] 도구: browser_take_screenshot",
             "02:03 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site quiet11",
             "02:03 [하위] 도구: browser_navigate",
             "02:03 [하위] 도구: browser_evaluate",
@@ -46,7 +45,8 @@
             "02:03 [하위] 도구: browser_evaluate",
             "02:03 [하위] 도구: browser_take_screenshot",
             "02:03 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site future",
-            "02:03 [하위] 도구: browser_navigate"
+            "02:03 [하위] 도구: browser_navigate",
+            "02:03 [하위] 도구: browser_evaluate"
           ]
         }
       }
