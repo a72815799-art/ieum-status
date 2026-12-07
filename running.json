@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:10:17Z",
+    "heartbeat": "2026-12-07T17:10:47Z",
     "cards": [
       {
         "no": 26,
@@ -11,43 +11,9 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:10:14Z",
-          "step": 230,
+          "last": "2026-12-07T17:10:37Z",
+          "step": 231,
           "lines": []
-        }
-      },
-      {
-        "no": 31,
-        "since": "2026-12-07T16:23:11Z",
-        "live": {
-          "project": "-",
-          "private": false,
-          "activity": "끝: 세션이 일을 마침",
-          "kind": "done",
-          "last": "2026-12-07T17:10:14Z",
-          "step": 269,
-          "lines": [
-            "02:07 [하위] 쓰기: wait-card.mjs",
-            "02:07 [하위] 명령: node verify/wait-card.mjs 99 paperRunning true 2026-12-07T17:07:06Z 300",
-            "02:07 [하위] 도구: browser_resize",
-            "02:07 [하위] 도구: browser_navigate",
-            "02:07 [하위] 도구: browser_evaluate",
-            "02:07 [하위] The real public site passes the criterion-9 judgement too. Capturing, then flipping card 99 to 완료 to time S15.",
-            "02:07 [하위] 도구: browser_take_screenshot",
-            "02:07 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i 's/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) | 검증팀(PC) | 진행 중 |/| 99 | 검증 | 검증팀 시험 카드…",
-            "02:08 [하위] 도구: browser_evaluate",
-            "02:08 [하위] 도구: browser_take_screenshot",
-            "02:08 [하위] 명령: cd /c/projects/claude-settings && git pull -q --rebase && sed -i '/^| 99 | 검증 | 검증팀 시험 카드(지어낸 것, 곧 지움) |/d' 전달메모/작업대장.md && git diff --stat | ta…",
-            "02:09 [하위] 명령: cat /c/tmp/v31/poll1.txt",
-            "02:09 [하위] 명령: grep -n -i \"live-run\\|NoExit\\|Exit(0)\\|WindowStyle\\|Start-Process\\|OutputEncoding\\|chcp\\|utf\" scripts/dev-watch-lib.ps1 | head -40; grep -n \"spa…",
-            "02:09 [하위] 명령: sed -n 170,260p scripts/dev-watch-lib.ps1; sed -n 100,204p scripts/live-run.mjs",
-            "02:09 [하위] 명령: grep -n \"function claudeCommand\" -A10 scripts/live-run.mjs; grep -n \"RunnerTemplate\\|New-RunnerText\\|Start-Process\" scripts/dev-watch.ps1 script…",
-            "02:09 [하위] 쓰기: fake-claude.mjs",
-            "02:09 [하위] 쓰기: window-test.ps1",
-            "02:09 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\verify\\window-test.ps1 -Out C:\\tmp\\v31\\win -CloseSec 15 -Shot…",
-            "02:10 끝: 세션이 일을 마침",
-            "02:10 [하위] ↳ 오류: The user doesn't want to proceed with this tool use. The tool use was rejected (eg. if it was a fil…"
-          ]
         }
       }
     ]
