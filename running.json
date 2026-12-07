@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:39:27Z",
+    "heartbeat": "2026-12-07T14:39:54Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:39:21Z",
+          "last": "2026-12-07T14:39:47Z",
           "step": 75,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s)…",
+          "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^✖|Error|expected|actual\" | head -8",
           "kind": "run",
-          "last": "2026-12-07T14:39:17Z",
-          "step": 94,
+          "last": "2026-12-07T14:39:50Z",
+          "step": 95,
           "lines": [
-            "23:34 명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -0777 -pe 's/\\x00/\\\\0/g' scripts/results-publish.mjs > …",
-            "23:34 명령: python -c \" p='scripts/results-publish.mjs' b=open(p,'rb').read() b=b.replace(b'\\x00', bytes([92,48])) open(p,'wb').write(b) print(b.count(b'\\x00'))\"…",
             "23:35 해시가 같아 '바뀐 것 없음'이 맞습니다(앞 실행에서 새 페이지 모양으로 이미 다시 올림). 커밋하고 Codex 코드 검토 3회차를 부릅니다.",
             "23:35 명령: git add scripts/results-publish.mjs && git commit -qm \"카드 31: 자료실 페이지 판 번호를 원본 해시에 넣음(페이지 모양이 바뀌면 다시 올림) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" &…",
             "23:35 명령: touch .codex-slots/claude-settings-dev-$(date +%H%M).lock && cp /c/projects/ieum-status-dev/live.html .codex-runs/live.html && cp /c/projects/ieum-st…",
@@ -46,7 +44,9 @@
             "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
             "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…",
             "23:39 이제 md-lite 8번(링크 글 안 코드)을 고칩니다.",
-            "23:39 명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s); s = s.replace(/\\\\*\\\\*([^*]+?)\\\\*\\\\*/g, '<strong>$1</…"
+            "23:39 명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s); s = s.replace(/\\\\*\\\\*([^*]+?)\\\\*\\\\*/g, '<strong>$1</…",
+            "23:39 Python 치환이 안 맞아 Edit 도구로 고칩니다. 먼저 실패한 시험을 봅니다.",
+            "23:39 명령: node --test scripts/test/ 2>&1 | grep -E \"^✖|Error|expected|actual\" | head -8"
           ]
         }
       }
