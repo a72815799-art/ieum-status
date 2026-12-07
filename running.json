@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:03:16Z",
+    "heartbeat": "2026-12-07T15:03:20Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:03:16Z",
-          "step": 162,
+          "activity": "명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7…",
+          "kind": "run",
+          "last": "2026-12-07T15:03:19Z",
+          "step": 163,
           "lines": [
-            "23:59 읽기: results-publish.mjs",
-            "23:59 고치기: results-publish.mjs",
             "00:00 고치기: results-publish.mjs",
             "00:00 고치기: results-publish.mjs",
             "00:00 명령: sed -i 's/^export const PAGE_VERSION = 3;/export const PAGE_VERSION = 4;/' scripts/results-publish.mjs && grep -n \"PAGE_VERSION = \" scripts/results-p…",
@@ -46,7 +44,9 @@
             "00:03 고치기: live.html",
             "00:03 고치기: live.html",
             "00:03 ↳ 오류: <tool_use_error>Found 2 matches of the string to replace, but replace_all is false. To replace all …",
-            "00:03 고치기: live.html"
+            "00:03 고치기: live.html",
+            "00:03 Commit and publish real data (counsel-practice 페이지가 지워져야 함).",
+            "00:03 명령: cd /c/projects/claude-settings && git add -A scripts/ && git commit -qm \"카드 31: 지시문 덧붙임 2(7-1~7-5)와 Codex 5회차 — 상담 프로젝트는 이름·끝난 날·PC 경로만(페이지 안 만듦), re…"
           ]
         }
       }
