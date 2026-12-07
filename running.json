@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:24:03Z",
+    "heartbeat": "2026-12-07T16:24:14Z",
     "cards": [
       {
         "no": 26,
@@ -22,10 +22,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T16:24:03Z",
-          "step": 6,
+          "activity": "명령: git log --oneline -8 -- scripts/ ; git log -3 --stat --format='%h %ad %s' --date=format:'%m/%d …",
+          "kind": "run",
+          "last": "2026-12-07T16:24:11Z",
+          "step": 8,
           "lines": [
             "01:23 세션 시작 (모델 claude-opus-5-5)",
             "01:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
@@ -35,7 +35,10 @@
             "01:23 명령: git status -sb | head -3; node scripts/status-report.mjs dev work 구현 ieum-status >/dev/null 2>&1; cat 전달메모/지시문/ieum-status-2-지금무엇을하는지.md",
             "01:23 명령: cd /c/projects && ls -d ieum-status* 2>/dev/null; cd ieum-status 2>/dev/null && git status -sb | head -5 && git pull -q; git log --oneline -15; ls; l…",
             "01:23 ↳ 오류: Exit code 2 ieum-status ieum-status-dev ieum-status-results ieum-status.lock ## main...origin/main …",
-            "01:24 명령: cd /c/projects/ieum-status-dev && git status -sb | head; git log --oneline -25; ls; cat docs/handoff.md 2>/dev/null | head -80"
+            "01:24 명령: cd /c/projects/ieum-status-dev && git status -sb | head; git log --oneline -25; ls; cat docs/handoff.md 2>/dev/null | head -80",
+            "01:24 명령: cd /c/projects/claude-settings && git log --oneline --all -i --grep=\"31\" | head -30; git branch -a | head -30; ls scripts | head -80",
+            "01:24 카드 31은 이미 Codex 8회차까지 끝났고, 그 뒤에 합격 기준 9가 추가됐습니다. 지금 남은 일이 무엇인지 기록을 확인하는 중입니다.",
+            "01:24 명령: git log --oneline -8 -- scripts/ ; git log -3 --stat --format='%h %ad %s' --date=format:'%m/%d %H:%M' dc58412 | head -30; ls docs 2>/dev/null; grep -…"
           ]
         }
       }
