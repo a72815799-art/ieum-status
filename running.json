@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:45:56Z",
+    "heartbeat": "2026-12-07T14:46:03Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:45:55Z",
-          "step": 112,
+          "activity": "명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label …",
+          "kind": "run",
+          "last": "2026-12-07T14:46:01Z",
+          "step": 113,
           "lines": [
-            "23:40 읽기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
             "23:41 고치기: md-lite.mjs",
@@ -46,7 +45,8 @@
             "23:44 올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다.",
             "23:44 명령: cd /c/projects/claude-settings && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차를 하는 이유 3회차에 실제 문제 6개를 고쳤고, 그중 열쇠 저장 방식(기기에 저장 안 함)·자료실 전용 복제본·실패 시 되돌…",
             "23:44 4회차 검토를 기다립니다.",
-            "23:44 명령: until [ -s .codex-runs/c31-review4-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-review4-log.txt) )) -gt 420 ]; then ech…"
+            "23:44 명령: until [ -s .codex-runs/c31-review4-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-review4-log.txt) )) -gt 420 ]; then ech…",
+            "23:46 명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label = no ?\\|createHash('sha256').update\\|if (!window.crypt…"
           ]
         }
       }
