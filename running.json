@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:22:42Z",
+    "heartbeat": "2026-12-07T14:22:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:22:41Z",
+          "activity": "Pages가 자료실 파일도 내보내게 했습니다. 이제 live.html에 '작업 중·기다림·자료실' 구역과 상태 칸 배지를 넣습니다.",
+          "kind": "say",
+          "last": "2026-12-07T14:22:42Z",
           "step": 42,
           "lines": [
-            "23:21 읽기: manual.png",
             "23:21 Pretty. 열쇠 없음·틀린 열쇠도 확인합니다.",
             "23:21 명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html\" >/d…",
             "23:21 명령: cd /tmp && agent-browser open \"about:blank\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html#k=AAAAAAAAAAAAAAAAA…",
@@ -46,7 +45,8 @@
             "23:22 찾기: dev-watch\\.ps1",
             "23:22 고치기: dev-watch.ps1",
             "23:22 이제 ieum-status 쪽(Pages 내보내기·live.html)을 따로 받은 복제본에서 고칩니다(감시가 쓰는 복제본은 수시로 초기화되므로).",
-            "23:22 명령: cd /c/projects && git clone -q https://github.com/a72815799-art/ieum-status.git ieum-status-dev && cd ieum-status-dev && sed -i 's/for f in status.js…"
+            "23:22 명령: cd /c/projects && git clone -q https://github.com/a72815799-art/ieum-status.git ieum-status-dev && cd ieum-status-dev && sed -i 's/for f in status.js…",
+            "23:22 Pages가 자료실 파일도 내보내게 했습니다. 이제 live.html에 '작업 중·기다림·자료실' 구역과 상태 칸 배지를 넣습니다."
           ]
         }
       }
