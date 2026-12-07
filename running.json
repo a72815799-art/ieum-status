@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:29:36Z",
+    "heartbeat": "2026-12-07T16:29:41Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-07T16:29:35Z",
-          "step": 35,
+          "activity": "찾기: live\\.html",
+          "kind": "find",
+          "last": "2026-12-07T16:29:40Z",
+          "step": 36,
           "lines": [
-            "01:27 명령: grep -n \"stateHead\\|replace(/\" scripts/cards-export.mjs | head; node --test scripts/test/ 2>&1 | tail -12",
             "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -B3 -A25 \"not ok\" | head -60",
             "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | head -40",
             "01:28 My memory note warned about this (backslashes in heredoc python). Fixing with Edit.",
@@ -46,7 +45,8 @@
             "01:29 고치기: live.html",
             "01:29 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\ieum-status-dev\\live.htm…",
             "01:29 고치기: live.html",
-            "01:29 고치기: live.html"
+            "01:29 고치기: live.html",
+            "01:29 찾기: live\\.html"
           ]
         }
       }
