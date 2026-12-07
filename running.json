@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:25:52Z",
+    "heartbeat": "2026-12-07T14:26:02Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:25:51Z",
-          "step": 41,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-07T14:26:01Z",
+          "step": 43,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: K=$(tr -d '\\r\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-brows…",
+          "activity": "명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(…",
           "kind": "run",
-          "last": "2026-12-07T14:25:49Z",
-          "step": 56,
+          "last": "2026-12-07T14:26:02Z",
+          "step": 57,
           "lines": [
-            "23:23 로컬에서 화면을 확인합니다(시험용 사본은 자료 주소만 로컬로 바꿈).",
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/ieum-status-dev && sed \"s#const BASE = .*#const BASE = './';#\" live.html > $T/live.html && node -e 'import(\"…",
             "23:23 명령: T=/tmp/tmp.SRmmu8nanV/st; cd /c/projects/claude-settings && node scripts/cards-export.mjs 전달메모/작업대장.md $T/cards.json && curl -s https://a72815799-art…",
             "23:23 읽기: live1280.png",
@@ -46,7 +45,8 @@
             "23:24 올라갔습니다. 이제 실제로 자료실 올리기를 한 번 돌려 공개 주소에서 열리는지 확인합니다.",
             "23:24 명령: cd /c/projects/claude-settings && time node scripts/results-publish.mjs --print; sleep 60; curl -s \"https://a72815799-art.github.io/ieum-status/resul…",
             "23:25 공개 주소에 이미 올라가 있고(감시가 먼저 돌림), cards.json에도 새 칸이 보입니다. 공개 주소에서 열쇠로 여는 것까지 확인합니다.",
-            "23:25 명령: K=$(tr -d '\\r\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browse…"
+            "23:25 명령: K=$(tr -d '\\r\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser set viewport 1280 900 >/dev/null 2>&1; agent-browse…",
+            "23:26 명령: cd /tmp && sleep 2; agent-browser eval \"document.title + ' | ' + document.body.innerText.slice(0,60)\" 2>&1|tail -1"
           ]
         }
       }
