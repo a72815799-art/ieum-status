@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:15:29Z",
+    "heartbeat": "2026-12-07T14:15:34Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:15:21Z",
-          "step": 7,
+          "last": "2026-12-07T14:15:33Z",
+          "step": 8,
           "lines": []
         }
       },
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git show --stat eeee8f0 | head; cat scripts/REVIEW-live.md | head -150",
-          "kind": "run",
-          "last": "2026-12-07T14:15:29Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:15:33Z",
           "step": 10,
           "lines": [
             "23:14 세션 시작 (모델 claude-opus-5-5)",
