@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:45:13Z",
+    "heartbeat": "2026-12-07T14:45:33Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:45:08Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:45:32Z",
           "step": 78,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: until [ -s .codex-runs/c31-review4-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .…",
           "kind": "run",
-          "last": "2026-12-07T14:44:56Z",
+          "last": "2026-12-07T14:45:26Z",
           "step": 112,
           "lines": [
             "23:40 읽기: md-lite.mjs",
