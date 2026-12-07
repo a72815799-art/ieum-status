@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:31:45Z",
+    "heartbeat": "2026-12-07T19:31:51Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:31:40Z",
-          "step": 22,
+          "last": "2026-12-07T19:31:48Z",
+          "step": 23,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다.",
-          "kind": "say",
-          "last": "2026-12-07T19:31:43Z",
-          "step": 45,
+          "activity": "[하위] 명령: Fetch public data and summarize",
+          "kind": "run",
+          "last": "2026-12-07T19:31:48Z",
+          "step": 46,
           "lines": [
-            "04:27 [하위] 보고서 뼈대를 먼저 만들고, live.html 코드를 읽습니다.",
             "04:27 [하위] 쓰기: 검증보고_card31.md",
             "04:27 [하위] 읽기: live.html",
             "04:27 [하위] 로컬 서버를 띄우고 화면 장면을 찍습니다.",
@@ -46,7 +45,8 @@
             "04:31 [하위] 화면 몇 장을 직접 눈으로 확인합니다.",
             "04:31 [하위] 읽기: S_judge9_1280.png",
             "04:31 [하위] 읽기: S_main_390.png",
-            "04:31 [하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다."
+            "04:31 [하위] 화면은 잘 보입니다. 이제 실제 공개 자료(cards.json·running.json·results.json)와 실제 작업대장 기준의 서류/기계 판정을 확인합니다.",
+            "04:31 [하위] 명령: Fetch public data and summarize"
           ]
         }
       }
