@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:42Z",
+    "heartbeat": "2026-12-07T15:29:47Z",
     "cards": [
       {
         "no": 26,
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:29:41Z",
-          "step": 273,
+          "activity": "[하위] 읽기: 매뉴얼.pdf",
+          "kind": "read",
+          "last": "2026-12-07T15:29:47Z",
+          "step": 275,
           "lines": [
-            "00:26 [하위] 명령: Check why 아이템발굴 not in results",
-            "00:26 [하위] 잠긴 페이지(S17~S19)를 새 브라우저 세션에서 엽니다. 열쇠는 출력에서 가립니다.",
-            "00:26 [하위] 명령: Check agent-browser session options",
             "00:26 [하위] 명령: Find session flag",
             "00:26 [하위] 명령: Open locked run page with key in fresh session",
             "00:27 [하위] S17: 프로그램이 바로 열리고 주소에 열쇠 없음, localStorage 비어 있음. 이어서 열쇠 없이·틀린 열쇠·깨진 값을 봅니다.",
@@ -46,7 +43,10 @@
             "00:29 [하위] 명령: Check manual statements on key, archive, timing",
             "00:29 [하위] 명령: Read manual archive section and check PDF",
             "00:29 [하위] 명령: Extract text from manual PDF",
-            "00:29 [하위] 명령: Extract PDF text with pypdf"
+            "00:29 [하위] 명령: Extract PDF text with pypdf",
+            "00:29 [하위] 명령: Render PDF page and list fonts",
+            "00:29 [하위] 읽기: 매뉴얼.pdf",
+            "00:29 [하위] ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…"
           ]
         }
       }
