@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:22:26Z",
+    "heartbeat": "2026-12-07T15:22:46Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git status --short scripts/ | head; ls docs/verify 2>/dev/null | head -3",
-          "kind": "run",
-          "last": "2026-12-07T15:22:07Z",
-          "step": 233,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T15:22:46Z",
+          "step": 234,
           "lines": [
-            "00:17 고치기: results-publish.mjs",
             "00:17 읽기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
             "00:17 고치기: results-publish.mjs",
@@ -46,7 +45,8 @@
             "00:21 node 시험 188개가 모두 통과했습니다. 8회차를 기록하고 검토를 마칩니다.",
             "00:21 명령: node scripts/results-publish.mjs --print && cat >> scripts/REVIEW-live.md <<'EOF' ### 8회차 (12/08 00:25, Codex 읽기 전용 · Claude가 고침) 지적 3개 → 실제 문제로 판단해 …",
             "00:22 검토를 마쳤습니다(작업 폴더 깨끗한지 확인 후). 이제 기억 없는 검증팀 하위 세션을 띄웁니다.",
-            "00:22 명령: git status --short scripts/ | head; ls docs/verify 2>/dev/null | head -3"
+            "00:22 명령: git status --short scripts/ | head; ls docs/verify 2>/dev/null | head -3",
+            "00:22 하위 세션: 카드 31 검증팀"
           ]
         }
       }
