@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:32:37Z",
+    "heartbeat": "2026-12-07T15:32:47Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:32:13Z",
+          "last": "2026-12-07T15:32:43Z",
           "step": 130,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Inspect ledger table format",
+          "activity": "[하위] 명령: Add test card 99 and wait for it in public cards.json",
           "kind": "run",
-          "last": "2026-12-07T15:32:35Z",
-          "step": 287,
+          "last": "2026-12-07T15:32:43Z",
+          "step": 288,
           "lines": [
-            "00:29 [하위] 읽기: 매뉴얼.pdf",
             "00:29 [하위] ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
             "00:29 [하위] 명령: Render manual PDF in browser",
             "00:30 [하위] 읽기: pdf_p1.png",
@@ -46,7 +45,8 @@
             "00:31 [하위] S23 로컬 통과(링크 0, 보호 문구·끝난 날·PC 사본만). S12 인터넷 끊김을 봅니다.",
             "00:32 [하위] 명령: Simulate network loss and recovery",
             "00:32 [하위] S12 통과(안내 후 다시 읽어 복구). 이제 S15(완료 → 자료실 시간)를 잽니다. 작업대장 표 형식을 봅니다.",
-            "00:32 [하위] 명령: Inspect ledger table format"
+            "00:32 [하위] 명령: Inspect ledger table format",
+            "00:32 [하위] 명령: Add test card 99 and wait for it in public cards.json"
           ]
         }
       }
