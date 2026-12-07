@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:42Z",
+    "heartbeat": "2026-12-07T17:01:46Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:01:36Z",
+          "last": "2026-12-07T17:01:45Z",
           "step": 221,
           "lines": []
         }
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-stat…",
-          "kind": "run",
-          "last": "2026-12-07T17:01:40Z",
+          "activity": "[하위] 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T17:01:44Z",
           "step": 170,
           "lines": [
             "01:57 고치기: 최종보고.md",
