@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:33:21Z",
+    "heartbeat": "2026-12-07T19:33:31Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:33:18Z",
+          "last": "2026-12-07T19:33:21Z",
           "step": 29,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Run real runner template with fake claude",
+          "activity": "[하위] 명령: Read session log as UTF-8",
           "kind": "run",
-          "last": "2026-12-07T19:32:59Z",
-          "step": 54,
+          "last": "2026-12-07T19:33:31Z",
+          "step": 55,
           "lines": [
-            "04:30 [하위] 명령: Simulate offline and recovery",
-            "04:30 [하위] S12 통과(안내 후 자동 회복, 기존 내용 유지). S3(펼치기 20줄·다시 읽어도 안 닫힘)를 확인합니다.",
             "04:31 [하위] 명령: Check expand 20 lines persists",
             "04:31 [하위] 화면 몇 장을 직접 눈으로 확인합니다.",
             "04:31 [하위] 읽기: S_judge9_1280.png",
@@ -46,7 +44,9 @@
             "04:32 [하위] 명령: Search heartbeat logic",
             "04:32 [하위] 명령: Read report kick logic",
             "04:32 [하위] 명령: Read kickReport conditions",
-            "04:32 [하위] 명령: Run real runner template with fake claude"
+            "04:32 [하위] 명령: Run real runner template with fake claude",
+            "04:33 [하위] 창은 29초 뒤 닫혔고 잠금·live·실행기 파일도 지워졌습니다. 글 깨짐은 bash로 옮길 때 생긴 것이므로 로그 파일을 UTF-8로 직접 읽습니다.",
+            "04:33 [하위] 명령: Read session log as UTF-8"
           ]
         }
       }
