@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:15:10Z",
+    "heartbeat": "2026-12-07T15:15:26Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:14:56Z",
+          "last": "2026-12-07T15:15:23Z",
           "step": 116,
           "lines": []
         }
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "Now the 검증 절차 addition and the round 6 record.",
-          "kind": "say",
-          "last": "2026-12-07T15:15:03Z",
-          "step": 208,
+          "activity": "명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8…",
+          "kind": "run",
+          "last": "2026-12-07T15:15:25Z",
+          "step": 210,
           "lines": [
-            "00:10 고치기: results-publish.mjs",
-            "00:10 고치기: results-publish.mjs",
-            "00:10 고치기: results-publish.mjs",
             "00:10 고치기: results-publish.mjs",
             "00:10 시험을 추가하려고 기존 시험 모양을 봅니다.",
             "00:10 명령: grep -n \"^test\\|^describe\\|^function\\|^const\\|^async function\" scripts/test/results-publish.test.mjs | head -60; sed -n 300,380p scripts/test/results…",
@@ -46,7 +43,10 @@
             "00:14 명령: time node scripts/results-publish.mjs --print; node -e \"const j=require('C:/projects/ieum-status-results/results.json');for(const [k,v] of Object.ent…",
             "00:14 명령: grep -n \"results-publish\" scripts/dev-watch-lib.ps1 scripts/dev-watch.ps1 && grep -n \"finally\" scripts/dev-watch-lib.ps1 | head",
             "00:14 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('S20 — 감시가 띄운 세션이 끝날 때(finally) 자료실 올리기를 창 없이 부름(Codex 6회차 5번)', () => { const lib = readFi…",
-            "00:15 Now the 검증 절차 addition and the round 6 record."
+            "00:15 Now the 검증 절차 addition and the round 6 record.",
+            "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …",
+            "00:15 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "00:15 명령: node -e \" const fs=require('fs');const p='scripts/REVIEW-live.md';let s=fs.readFileSync(p,'utf8').replace(/\\r\\n/g,'\\n'); const k='- S8·S9(조용함 10분·PC …"
           ]
         }
       }
