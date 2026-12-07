@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:29:11Z",
+    "heartbeat": "2026-12-07T19:29:14Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Dump DOM text for main scenario",
           "kind": "run",
-          "last": "2026-12-07T19:29:10Z",
+          "last": "2026-12-07T19:29:14Z",
           "step": 38,
           "lines": [
             "04:25 [하위] 시험을 먼저 돌립니다. 동시에 보고서 뼈대를 만들 준비를 합니다.",
