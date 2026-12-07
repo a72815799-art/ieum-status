@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:34:07Z",
+    "heartbeat": "2026-12-07T15:34:12Z",
     "cards": [
       {
         "no": 26,
@@ -14,40 +14,6 @@
           "last": "2026-12-07T15:34:07Z",
           "step": 133,
           "lines": []
-        }
-      },
-      {
-        "no": 31,
-        "since": "2026-12-07T14:14:30Z",
-        "live": {
-          "project": "-",
-          "private": false,
-          "activity": "[하위] 명령: Mark card 99 done and time archive appearance",
-          "kind": "run",
-          "last": "2026-12-07T15:34:07Z",
-          "step": 289,
-          "lines": [
-            "00:30 [하위] 읽기: pdf_p1.png",
-            "00:30 [하위] PDF 6쪽, 한글 정상. 이제 live.html을 휴대폰 폭·좁은 폭·엉뚱한 사용으로 봅니다.",
-            "00:30 [하위] 명령: Check live.html narrow widths and archive text",
-            "00:30 [하위] 명령: Find expand controls",
-            "00:30 [하위] 명령: Test expand double-click, persistence, rapid reload",
-            "00:31 [하위] S3 통과. 로컬 사본(S8·S9·S12·S23)을 준비합니다.",
-            "00:31 [하위] 명령: Read live.html logic",
-            "00:31 [하위] 명령: Prepare local copy folder",
-            "00:31 [하위] 명령: Start local HTTP server",
-            "00:31 [하위] Now S8·S9 경계 시험을 만듭니다.",
-            "00:31 [하위] 명령: Test quiet/PC-offline badge boundaries",
-            "00:31 [하위] S8·S9 통과. S10·S11·S23을 로컬 사본으로 봅니다.",
-            "00:31 [하위] 명령: Local test of old-launcher, two cards, counsel done",
-            "00:31 [하위] S23 로컬 통과(링크 0, 보호 문구·끝난 날·PC 사본만). S12 인터넷 끊김을 봅니다.",
-            "00:32 [하위] 명령: Simulate network loss and recovery",
-            "00:32 [하위] S12 통과(안내 후 다시 읽어 복구). 이제 S15(완료 → 자료실 시간)를 잽니다. 작업대장 표 형식을 봅니다.",
-            "00:32 [하위] 명령: Inspect ledger table format",
-            "00:32 [하위] 명령: Add test card 99 and wait for it in public cards.json",
-            "00:33 [하위] 진행 중 → 공개 반영 50초. 이제 '완료'로 바꿔 자료실까지 잽니다.",
-            "00:33 [하위] 명령: Mark card 99 done and time archive appearance"
-          ]
         }
       }
     ]
