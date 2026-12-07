@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:53:10Z",
+    "heartbeat": "2026-12-07T14:53:16Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -A16 \"strictly deep-equal\" | head…",
+          "activity": "명령: sed -i \"s/ assert.deepEqual(labels, \\['실행', '최종보고(2차)', '최종보고(1차)', '그 밖 자료 1', '실행 방법'\\]);/ as…",
           "kind": "run",
-          "last": "2026-12-07T14:53:09Z",
-          "step": 126,
+          "last": "2026-12-07T14:53:13Z",
+          "step": 127,
           "lines": [
-            "23:46 명령: grep -n \"dryRun\\|dry-run\" scripts/results-publish.mjs scripts/test/*.mjs; grep -n \"const label = no ?\\|createHash('sha256').update\\|if (!window.crypt…",
-            "23:46 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() def rep(a,b): global s assert a in s, a[:60] s=s.replace(a,b) # …",
             "23:47 Python 치환이 중간에 멈춰 소스는 그대로입니다. Edit 도구로 하나씩 고칩니다.",
             "23:47 읽기: results-publish.mjs",
             "23:47 고치기: results-publish.mjs",
@@ -46,7 +44,9 @@
             "23:51 고쳤습니다. 이번 고침의 시험(열쇠 바뀌면 다시 올림, 그 밖 파일 이름 숨김, 오래된 브라우저에서도 열쇠가 주소에서 지워짐)을 더합니다.",
             "23:51 명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('pickChanged — 열쇠 지문(salt)이 바뀌면 같은 원본도 다시 올림(Codex 4회차 4번)', (t) => { const root = fixture(…",
             "23:52 명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -A8 \"^✖ planProject\" | head -12",
-            "23:52 명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -A16 \"strictly deep-equal\" | head -20"
+            "23:52 명령: node --test scripts/test/results-publish.test.mjs 2>&1 | grep -A16 \"strictly deep-equal\" | head -20",
+            "23:53 제 시험 기대값의 차례가 틀렸습니다(파일 이름 차례로 나옴 — 제품 동작은 맞음). 시험을 고칩니다.",
+            "23:53 명령: sed -i \"s/ assert.deepEqual(labels, \\['실행', '최종보고(2차)', '최종보고(1차)', '그 밖 자료 1', '실행 방법'\\]);/ assert.deepEqual(labels, ['실행', '최종보고(2차)', '그 밖 자료 1', …"
           ]
         }
       }
