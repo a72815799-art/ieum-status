@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:51Z",
+    "heartbeat": "2026-12-07T17:01:55Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:01:46Z",
-          "step": 221,
+          "last": "2026-12-07T17:01:55Z",
+          "step": 222,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T17:01:44Z",
-          "step": 170,
+          "activity": "[하위] 쓰기: scenario.mjs",
+          "kind": "edit",
+          "last": "2026-12-07T17:01:55Z",
+          "step": 171,
           "lines": [
-            "01:57 고치기: 최종보고.md",
             "01:58 [하위] Step ①: 시험부터 돌립니다.",
             "01:58 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/ 2>&1 | tail -15",
             "01:58 명령: cd /c/projects/ieum-status-dev && git add docs && git commit -qm \"카드 31: 최종보고 초안 — Codex 12회, 시험 208, 총괄 할 일(기준 9) Co-Authored-By: Claude Opus 5.5 <[…",
@@ -46,7 +45,8 @@
             "02:01 [하위] ↳ 오류: Exit code 1 94402e0 카드 31: Codex 12회차 — 미래 시각을 기록 고르기·글자에서도 거름, 시험 3개. 검토 마침 0185967 카드 31: Codex 1…",
             "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\"",
             "02:01 [하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30",
-            "02:01 [하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-status-dev/live.html /c/tmp/v31/site/ && cp /c/tmp/v31/pub…"
+            "02:01 [하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-status-dev/live.html /c/tmp/v31/site/ && cp /c/tmp/v31/pub…",
+            "02:01 [하위] 쓰기: scenario.mjs"
           ]
         }
       }
