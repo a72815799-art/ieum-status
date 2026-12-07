@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:53:45Z",
+    "heartbeat": "2026-12-07T16:53:55Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:53:26Z",
+          "last": "2026-12-07T16:53:53Z",
           "step": 217,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 11회차 (12/08 02:25, Codex 읽기 전용 · Claude가 고침) 10회차 반영 …",
           "kind": "run",
-          "last": "2026-12-07T16:53:43Z",
+          "last": "2026-12-07T16:53:53Z",
           "step": 139,
           "lines": [
             "01:49 현황판: 이번 차례에도 작업대장은 바꾸지 않았습니다(전달메모/총괄.md에 총괄 할 일 한 줄만 더함). 이 세션에는 현황판 DB 도구가 없습니다.",
