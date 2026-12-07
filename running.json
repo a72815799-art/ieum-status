@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:30:23Z",
+    "heartbeat": "2026-12-07T14:30:32Z",
     "cards": [
       {
         "no": 26,
@@ -9,9 +9,9 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-07T14:29:57Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-07T14:30:32Z",
           "step": 57,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: rm -f .codex-slots/claude-settings-dev-*.lock; git status --short; node --test scripts/test/ 2>…",
           "kind": "run",
-          "last": "2026-12-07T14:30:22Z",
+          "last": "2026-12-07T14:30:31Z",
           "step": 70,
           "lines": [
             "23:25 공개 주소에 이미 올라가 있고(감시가 먼저 돌림), cards.json에도 새 칸이 보입니다. 공개 주소에서 열쇠로 여는 것까지 확인합니다.",
