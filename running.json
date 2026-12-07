@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:34:51Z",
+    "heartbeat": "2026-12-07T19:35:01Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:34:36Z",
-          "step": 29,
+          "last": "2026-12-07T19:35:01Z",
+          "step": 30,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Inspect scheduled task registration",
+          "activity": "[하위] 명령: Check default terminal delegation settings",
           "kind": "run",
-          "last": "2026-12-07T19:34:42Z",
-          "step": 62,
+          "last": "2026-12-07T19:34:57Z",
+          "step": 63,
           "lines": [
-            "04:31 [하위] 명령: Diff public vs repo live.html",
             "04:31 [하위] 내용은 같습니다(줄바꿈 차이뿐). 실제 공개 live.html을 열어 기준 9를 실데이터로 봅니다.",
             "04:32 [하위] 명령: Open public live.html and dump state",
             "04:32 [하위] 실제 공개 화면에서 카드 26·31의 프로젝트 이름이 `1208 0318`로 나옵니다. 원인을 찾습니다.",
@@ -46,7 +45,8 @@
             "04:34 [하위] 명령: Find all window-spawning paths",
             "04:34 [하위] 명령: Read runner template and spawn code",
             "04:34 [하위] 명령: Find how dev-watch is launched",
-            "04:34 [하위] 명령: Inspect scheduled task registration"
+            "04:34 [하위] 명령: Inspect scheduled task registration",
+            "04:34 [하위] 명령: Check default terminal delegation settings"
           ]
         }
       }
