@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:06:23Z",
+    "heartbeat": "2026-12-07T15:06:26Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:06:20Z",
+          "last": "2026-12-07T15:06:23Z",
           "step": 101,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && echo…",
+          "activity": "명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -2; grep -n \"^## \\|^### \" scri…",
           "kind": "run",
-          "last": "2026-12-07T15:06:22Z",
-          "step": 170,
+          "last": "2026-12-07T15:06:25Z",
+          "step": 171,
           "lines": [
-            "00:03 고치기: live.html",
-            "00:03 고치기: live.html",
             "00:03 ↳ 오류: <tool_use_error>Found 2 matches of the string to replace, but replace_all is false. To replace all …",
             "00:03 고치기: live.html",
             "00:03 Commit and publish real data (counsel-practice 페이지가 지워져야 함).",
@@ -46,7 +44,9 @@
             "00:05 명령: git add live.html && git commit -q -m \"카드 31: 자료실 줄에 끝난 날·PC 사본 경로, 상담 프로젝트는 보호 안내만(7-2·7-4), 로컬 확인용 ?src=local Co-Authored-By: Claude Opus 5.5 <[메일 …",
             "00:06 ↳ 오류: Exit code 1 To https://github.com/a72815799-art/ieum-status.git ! [rejected] HEAD -> main (fetch fi…",
             "00:06 Push가 계속 엇갈립니다(상태 파일이 자주 올라감). 몇 번 다시 시도합니다.",
-            "00:06 명령: for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && echo ok && break; sleep 3; done; git log --oneline -1; git…"
+            "00:06 명령: for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && echo ok && break; sleep 3; done; git log --oneline -1; git…",
+            "00:06 올라갔습니다(b93779d). 이제 검토 기록에 5회차를 적습니다.",
+            "00:06 명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -2; grep -n \"^## \\|^### \" scripts/REVIEW-live.md | tail -25; wc -l scripts/REVIEW-li…"
           ]
         }
       }
