@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:22:32Z",
+    "heartbeat": "2026-12-07T14:22:35Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:22:30Z",
-          "step": 31,
+          "last": "2026-12-07T14:22:35Z",
+          "step": 32,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:22:31Z",
-          "step": 41,
+          "activity": "명령: cd /c/projects && git clone -q https://github.com/a72815799-art/ieum-status.git ieum-status-dev…",
+          "kind": "run",
+          "last": "2026-12-07T14:22:34Z",
+          "step": 42,
           "lines": [
-            "23:20 명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:8765…",
-            "23:21 명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser open \"http://localhost:8765/r/psych-report/run.html#k…",
             "23:21 읽기: manual.png",
             "23:21 Pretty. 열쇠 없음·틀린 열쇠도 확인합니다.",
             "23:21 명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html\" >/d…",
@@ -46,7 +44,9 @@
             "23:22 고치기: dev-watch.ps1",
             "23:22 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "23:22 찾기: dev-watch\\.ps1",
-            "23:22 고치기: dev-watch.ps1"
+            "23:22 고치기: dev-watch.ps1",
+            "23:22 이제 ieum-status 쪽(Pages 내보내기·live.html)을 따로 받은 복제본에서 고칩니다(감시가 쓰는 복제본은 수시로 초기화되므로).",
+            "23:22 명령: cd /c/projects && git clone -q https://github.com/a72815799-art/ieum-status.git ieum-status-dev && cd ieum-status-dev && sed -i 's/for f in status.js…"
           ]
         }
       }
