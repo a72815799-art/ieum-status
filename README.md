@@ -23,3 +23,23 @@ PC의 Claude Code 대화가 시작하거나 멈출 때 훅(`claude-settings/scri
 - 코드, 키·토큰·비밀번호
 - 실제 사람 이름·연락처 같은 개인정보, 상담 내용
 - 비공개 저장소의 내용
+
+## cards.json — 작업대장 카드 (2026-12-07, 작업대장 카드 3)
+
+claude-settings의 `전달메모/작업대장.md`가 push될 때마다 GitHub Action(`cards-export`)이 자동으로 만든다(사람·AI 손 없음, 보통 1분 안).
+공개 범위는 성화 12/06 결정 (가) 카드 전부. 키·토큰 모양 글은 `(가림)`으로 바뀐다.
+
+읽는 주소: https://raw.githubusercontent.com/a72815799-art/ieum-status/main/cards.json
+
+- `generatedAt`(UTC), `source.commit`·`source.committedAt`(작업대장 커밋), `usagePercent`(사용량 줄, 없으면 null)
+- `needsAnswer`: `[{no, text}]` — 작업대장 "성화 답 필요" 목록
+- `cards`: `[{no, lane, what, who, state, next, due, updated, room, kind}]` — 표 칸 그대로 + `kind`(상태 분류: dev_order, running, running_cloud, codex_wait, verify_wait, needs_answer, hold, done, waiting, other)
+
+## running.json — 지금 돌고 있는 카드(실제 신호)
+
+PC 감시(dev-watch)가 카드 세션을 띄울 때 만드는 잠금 파일을 세어 올린다(15분마다 + 세션 시작·끝).
+
+읽는 주소: https://raw.githubusercontent.com/a72815799-art/ieum-status/main/running.json
+
+- `[{pc, heartbeat, cards:[{no, since}]}]` — `pc`는 PC 이름의 해시 8자(이름 자체는 안 올림)
+- `heartbeat`가 20분 넘게 묵었으면 그 PC는 꺼졌거나 감시가 멈춘 것 → 그 PC의 `cards`는 "확인 안 됨"으로 본다
