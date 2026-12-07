@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:25:07Z",
+    "heartbeat": "2026-12-07T15:25:17Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:24:42Z",
+          "last": "2026-12-07T15:25:12Z",
           "step": 125,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Inspect cards.json badge/section",
+          "activity": "[하위] 명령: Read BADGE table and list cards",
           "kind": "run",
-          "last": "2026-12-07T15:25:06Z",
-          "step": 249,
+          "last": "2026-12-07T15:25:15Z",
+          "step": 251,
           "lines": [
-            "00:22 검증팀이 도는 동안 최종 보고 초안을 씁니다. 점검표 S15~S22의 원문을 확인합니다.",
-            "00:22 명령: sed -n 24,35p scripts/REVIEW-live.md; sed -n 69,71p scripts/REVIEW-live.md; sed -n 92,106p scripts/REVIEW-live.md",
             "00:22 [하위] 명령: List REVIEW-live.md sections",
             "00:22 검증 결과가 오기 전까지 보고서 본문(만든 것·검토·알림)을 먼저 써 둡니다. 검증 결과 칸은 결과를 받은 뒤 채웁니다.",
             "00:22 읽기: 최종보고.md",
@@ -46,7 +44,9 @@
             "00:24 [하위] 명령: Run PowerShell test file",
             "00:24 [하위] PowerShell 시험 25/25 통과(자체 실행 스크립트). 이제 공개 자료를 받습니다.",
             "00:24 [하위] 명령: Download public data files",
-            "00:25 [하위] 명령: Inspect cards.json badge/section"
+            "00:25 [하위] 명령: Inspect cards.json badge/section",
+            "00:25 [하위] 명령: Read stateBadge function",
+            "00:25 [하위] 명령: Read BADGE table and list cards"
           ]
         }
       }
