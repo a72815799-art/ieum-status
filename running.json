@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:22:15Z",
+    "heartbeat": "2026-12-07T14:22:22Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:22:14Z",
-          "step": 29,
+          "last": "2026-12-07T14:22:21Z",
+          "step": 30,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:22:14Z",
-          "step": 38,
+          "activity": "찾기: dev-watch\\.ps1",
+          "kind": "find",
+          "last": "2026-12-07T14:22:21Z",
+          "step": 40,
           "lines": [
-            "23:20 쓰기: results-publish.mjs",
-            "23:20 열쇠 파일을 만들고, 임시 폴더에서 실제 결과물로 한 번 만들어 봅니다.",
-            "23:20 명령: node -e 'require(\"fs\").writeFileSync(\"scripts/results-key.txt\", require(\"crypto\").randomBytes(32).toString(\"base64url\")+\"\\n\")' && T=$(mktemp -d) && g…",
             "23:20 만들어졌습니다. 이제 브라우저로 실제로 열리는지(열쇠 있을 때·없을 때) 확인합니다.",
             "23:20 명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:8765…",
             "23:21 명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser open \"http://localhost:8765/r/psych-report/run.html#k…",
@@ -46,7 +43,10 @@
             "23:22 명령: sed -i \"s/room: '시험방', kind: 'done',$/room: '시험방', kind: 'done', badge: '완료', section: 'archive',/\" scripts/test/cards-export.test.mjs && node --test…",
             "23:22 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | tail -8",
             "23:22 이제 감시(dev-watch)가 15분마다 자료실 올리기를 부르게 붙입니다.",
-            "23:22 명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1"
+            "23:22 명령: grep -n \"RunningReport\" scripts/dev-watch.ps1; sed -n 85,100p scripts/dev-watch.ps1",
+            "23:22 고치기: dev-watch.ps1",
+            "23:22 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
+            "23:22 찾기: dev-watch\\.ps1"
           ]
         }
       }
