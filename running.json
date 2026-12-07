@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:26:50Z",
+    "heartbeat": "2026-12-07T16:27:13Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() old=\"\"\"export f…",
           "kind": "run",
-          "last": "2026-12-07T16:26:35Z",
+          "last": "2026-12-07T16:27:05Z",
           "step": 20,
           "lines": [
             "01:23 명령: cd /c/projects && ls -d ieum-status* 2>/dev/null; cd ieum-status 2>/dev/null && git status -sb | head -5 && git pull -q; git log --oneline -15; ls; l…",
