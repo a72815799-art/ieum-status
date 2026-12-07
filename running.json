@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:06:06Z",
+    "heartbeat": "2026-12-07T15:06:10Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:06:04Z",
-          "step": 99,
+          "last": "2026-12-07T15:06:10Z",
+          "step": 100,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && echo…",
           "kind": "run",
-          "last": "2026-12-07T15:06:04Z",
+          "last": "2026-12-07T15:06:08Z",
           "step": 170,
           "lines": [
             "00:03 고치기: live.html",
