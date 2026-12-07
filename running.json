@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:47:31Z",
+    "heartbeat": "2026-12-07T16:47:36Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: live-html.test.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T16:47:24Z",
-          "step": 117,
+          "activity": "명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head",
+          "kind": "run",
+          "last": "2026-12-07T16:47:32Z",
+          "step": 119,
           "lines": [
-            "01:45 세션 시작 (모델 claude-opus-5-5)",
-            "01:45 명령: cat /c/projects/claude-settings/.codex-runs/c31-r10-out.md; cd /c/projects/ieum-status-dev && for i in 1 2 3 4; do git pull -q --rebase && git push -…",
             "01:46 명령: cd /c/projects/claude-settings && sed -n 66,95p scripts/cards-export.mjs",
             "01:46 고치기: cards-export.mjs",
             "01:46 명령: sed -i -e \"s/if (s.startsWith('중단')) return { badge: '중단', section: 'archive' };/if (s.startsWith('중단')) return { badge: '중단', section: 'archive', pa…",
@@ -46,7 +44,9 @@
             "01:47 Now update the live.html tests to the new `cards.json` shape and add cases for #2 and #3.",
             "01:47 명령: cd /c/projects/claude-settings && grep -n \"card(.*'running'\" scripts/test/live-html.test.mjs",
             "01:47 명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-html.test.mjs && grep -c \"paper(\" scripts/test/live-html.…",
-            "01:47 고치기: live-html.test.mjs"
+            "01:47 고치기: live-html.test.mjs",
+            "01:47 고치기: live-html.test.mjs",
+            "01:47 명령: node --test scripts/test/ 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head"
           ]
         }
       }
