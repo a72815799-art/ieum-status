@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:04:02Z",
+    "heartbeat": "2026-12-07T17:04:07Z",
     "cards": [
       {
         "no": 26,
@@ -22,15 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T17:04:02Z",
-          "step": 212,
+          "activity": "[하위] 도구: browser_evaluate",
+          "kind": "tool",
+          "last": "2026-12-07T17:04:06Z",
+          "step": 215,
           "lines": [
-            "02:03 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site pc19",
-            "02:03 [하위] 도구: browser_navigate",
-            "02:03 [하위] 도구: browser_evaluate",
-            "02:03 [하위] 도구: browser_take_screenshot",
             "02:03 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site pc21",
             "02:03 [하위] 도구: browser_navigate",
             "02:03 [하위] 도구: browser_evaluate",
@@ -46,7 +42,11 @@
             "02:03 [하위] 도구: browser_take_screenshot",
             "02:03 [하위] Now the criterion-9 pass/fail judgement itself: a ledger copy with only hand-written `진행 중` cards and no or stale machine record.",
             "02:03 [하위] 명령: cat > verify/ledger-judge9.md <<'EOF' # 작업대장 (검증팀이 지어낸 사본 — 기준 9 합격 판정용) ## 카드 | 번호 | 레인 | 무엇 | 누가 | 상태 | 다음 한 걸음 | 기한 | 갱신 | 방 | |---|---|---|-…",
-            "02:03 [하위] 도구: browser_navigate"
+            "02:03 [하위] 도구: browser_navigate",
+            "02:04 [하위] 명령: rm -rf /c/tmp/v31/site/j9 && cp -r /c/tmp/v31/j9 /c/tmp/v31/site/j9 && node verify/scenario.mjs C:/tmp/v31/site/j9 judge9",
+            "02:04 [하위] 도구: browser_navigate",
+            "02:04 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "02:04 [하위] 도구: browser_evaluate"
           ]
         }
       }
