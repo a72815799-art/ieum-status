@@ -80,10 +80,11 @@ PC 세션 실행기(`claude-settings/scripts/live-run.mjs`)가 claude 실시간 
 
 ## results.json과 r/ — 자료실(2026-12-07, 카드 31 기준 7)
 
-성화 PC `문서\이음랩\<프로젝트>\`의 결과물(실행·매뉴얼·최종보고)을 PC 감시가 15분마다 확인해 바뀐 것만 올린다(`claude-settings/scripts/results-publish.mjs`).
+성화 PC `문서\이음랩\<프로젝트>\`의 결과물(실행·매뉴얼·최종보고)을 PC 감시가 15분마다, 또 감시가 띄운 세션이 끝날 때 바로 확인해 바뀐 것만 올린다(`claude-settings/scripts/results-publish.mjs`).
 
 - `r/<프로젝트>/run.html·manual.html·report.html·other-N.html` — **잠긴 페이지**. 내용은 압축 + AES-256-GCM으로 잠겨 있어 열쇠 없이는 못 읽는다. 매뉴얼·보고는 읽기 좋은 화면으로 바꿔 잠갔다.
 - 링크 뒤에 `#k=<열쇠>`를 붙이면 로그인 없이 한 번에 열린다(`#` 뒤는 서버로 가지 않음). 열쇠는 기기에 저장하지 않고 쓰자마자 주소에서 지운다(같은 주소에서 도는 프로그램이 못 읽게). 열쇠는 이 공개 저장소에 없다(비공개 저장소에만). live.html(공개)의 링크는 열쇠가 없어 안내 화면이 나온다 — 한 번에 여는 길은 현황판 링크.
-- `results.json`: `{ schema:1, generatedAt, projects: { "<프로젝트>": { srcHash, srcTime, updated, links:[{kind:"run|manual|report|other", label, href:"r/<프로젝트>/<이름>.html"}] } } }` — links 차례는 실행 → 매뉴얼 → 최종보고 → 그 밖.
+- `results.json`: `{ schema:1, generatedAt, projects: { "<프로젝트>": { srcHash, srcTime, doneAt, updated, pcPath, private, links:[{kind:"run|manual|report|other", label, href:"r/<프로젝트>/<이름>.html"}] } } }` — links 차례는 실행 → 매뉴얼 → 최종보고 → 그 밖. `doneAt`은 결과물이 마지막으로 바뀐 시각(끝난 날), `pcPath`는 성화 PC 사본 위치(`문서\이음랩\<프로젝트>\`).
+- 상담 프로젝트(이름에 counsel·상담·내담): 페이지를 만들지 않고 `r/<프로젝트>`도 지운다. `private: true`, `links: []`, 이름·`doneAt`·`pcPath`만(기준 7-4).
 - 현황판은 카드의 `room`(프로젝트)으로 `results.json`의 같은 이름을 찾아 링크를 단다.
 - 화면 예: https://a72815799-art.github.io/ieum-status/live.html 의 '자료실(완료·보관)'
