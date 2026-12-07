@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:55:29Z",
+    "heartbeat": "2026-12-07T14:55:37Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:55:25Z",
-          "step": 83,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T14:55:35Z",
+          "step": 84,
           "lines": []
         }
       },
@@ -22,9 +22,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i \"s/const deadline = Date.now() + (opts.timeoutMs ?? 120_000);/const deadline = Date.now(…",
-          "kind": "run",
-          "last": "2026-12-07T14:55:25Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-07T14:55:36Z",
           "step": 130,
           "lines": [
             "23:47 Now the remaining simple replacements (no backslash issues) via node:",
