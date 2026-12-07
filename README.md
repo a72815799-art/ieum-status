@@ -66,3 +66,24 @@ PC 세션 실행기(`claude-settings/scripts/live-run.mjs`)가 claude 실시간 
 
 올리기 전에 키·토큰·메일·전화·주민번호·사용자 폴더 이름을 가린다(`claude-settings/scripts/live-format.mjs`).
 화면: https://a72815799-art.github.io/ieum-status/live.html (15초마다 새로 읽음, 카드를 누르면 최근 20줄)
+
+### cards.json의 `badge`·`section` — 배지와 구역(2026-12-07, 카드 31 기준 6·8)
+
+카드마다 두 칸이 더 붙는다. **둘 다 작업대장 '상태' 칸 하나에서만 나온다**(실행 신호·다음 한 걸음 글로 바꾸지 않음).
+
+| 칸 | 값 |
+|---|---|
+| `badge` | 배지 글자. 개발 지시 / 작업 중 / 작업 중(클라우드) / Codex 검토 대기 / 검증 요청 / 성화 답 필요 / 홀딩 / 대기 / 완료 / 중단 / 그 밖은 상태 칸 첫 마디(12자) |
+| `section` | `work`(작업 중 쪽) · `wait`(기다림 쪽) · `archive`(자료실 — 완료·중단). 모든 카드가 셋 중 하나에 꼭 들어간다 |
+
+현황판은 `badge`를 배지로, `section`으로 놓을 구역을 정하면 된다. 'PC에서 돌고 있음'은 running.json으로 따로 작게 붙인다.
+
+## results.json과 r/ — 자료실(2026-12-07, 카드 31 기준 7)
+
+성화 PC `문서\이음랩\<프로젝트>\`의 결과물(실행·매뉴얼·최종보고)을 PC 감시가 15분마다 확인해 바뀐 것만 올린다(`claude-settings/scripts/results-publish.mjs`).
+
+- `r/<프로젝트>/run.html·manual.html·report.html·other-N.html` — **잠긴 페이지**. 내용은 압축 + AES-256-GCM으로 잠겨 있어 열쇠 없이는 못 읽는다. 매뉴얼·보고는 읽기 좋은 화면으로 바꿔 잠갔다.
+- 링크 뒤에 `#k=<열쇠>`를 붙이면 로그인 없이 한 번에 열린다(`#` 뒤는 서버로 가지 않음). 한 번 열면 그 기기가 열쇠를 기억해, 이후엔 live.html 자료실 링크도 바로 열린다. 열쇠는 이 공개 저장소에 없다(비공개 저장소에만).
+- `results.json`: `{ schema:1, generatedAt, projects: { "<프로젝트>": { srcHash, srcTime, updated, links:[{kind:"run|manual|report|other", label, href:"r/<프로젝트>/<이름>.html"}] } } }` — links 차례는 실행 → 매뉴얼 → 최종보고 → 그 밖.
+- 현황판은 카드의 `room`(프로젝트)으로 `results.json`의 같은 이름을 찾아 링크를 단다.
+- 화면 예: https://a72815799-art.github.io/ieum-status/live.html 의 '자료실(완료·보관)'
