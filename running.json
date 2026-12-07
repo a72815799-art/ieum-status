@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:31:54Z",
+    "heartbeat": "2026-12-07T16:32:00Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock && touch $L && echo $L > .codex-runs/c31-r9.s…",
-          "kind": "run",
-          "last": "2026-12-07T16:31:54Z",
+          "activity": "Codex 검토가 도는 동안 최종 보고 초안에 기준 9 내용을 더합니다.",
+          "kind": "say",
+          "last": "2026-12-07T16:31:58Z",
           "step": 59,
           "lines": [
-            "01:30 고치기: live.html",
             "01:30 고치기: live.html",
             "01:30 고치기: live.html",
             "01:30 Now a browser check with made-up data: one card whose paper says \"진행 중\" but whose machine record stopped 45 minutes ago, and one whose paper says \"대기\" wh…",
@@ -46,7 +45,8 @@
             "01:31 명령: cd /c/projects/ieum-status-dev && git status -sb | head -1; cd /c/projects/claude-settings && git status -sb | head -1",
             "01:31 둘 다 올라갔습니다. 기준 9 수정은 동작이 바뀐 것이라 Codex 검토(9회차)를 받습니다.",
             "01:31 명령: mkdir -p .codex-slots && find .codex-slots -name '*.lock' -mmin +40 -delete; ls .codex-slots; sed -n 1,60p Codex지시문틀.md | head -60",
-            "01:31 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock && touch $L && echo $L > .codex-runs/c31-r9.slot && cat > .codex-runs/c31-r9-prompt.txt <<'EOF' 읽기 …"
+            "01:31 명령: L=.codex-slots/ieum-status-dev-$(date +%H%M).lock && touch $L && echo $L > .codex-runs/c31-r9.slot && cat > .codex-runs/c31-r9-prompt.txt <<'EOF' 읽기 …",
+            "01:31 Codex 검토가 도는 동안 최종 보고 초안에 기준 9 내용을 더합니다."
           ]
         }
       }
