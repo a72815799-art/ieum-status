@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:31:11Z",
+    "heartbeat": "2026-12-07T15:31:17Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T15:31:06Z",
-          "step": 129,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T15:31:16Z",
+          "step": 130,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Prepare local copy folder",
+          "activity": "[하위] 명령: Start local HTTP server",
           "kind": "run",
-          "last": "2026-12-07T15:31:09Z",
-          "step": 282,
+          "last": "2026-12-07T15:31:16Z",
+          "step": 283,
           "lines": [
-            "00:28 [하위] 명령: Check how live.html and locked pages handle key",
             "00:29 [하위] 명령: Inspect key handling code",
             "00:29 [하위] 명령: Read lock page script",
             "00:29 [하위] 잠긴 페이지는 열쇠를 기억하지 않고 예전 기억도 지웁니다. 매뉴얼이 이와 맞는지 확인합니다.",
@@ -46,7 +45,8 @@
             "00:30 [하위] 명령: Test expand double-click, persistence, rapid reload",
             "00:31 [하위] S3 통과. 로컬 사본(S8·S9·S12·S23)을 준비합니다.",
             "00:31 [하위] 명령: Read live.html logic",
-            "00:31 [하위] 명령: Prepare local copy folder"
+            "00:31 [하위] 명령: Prepare local copy folder",
+            "00:31 [하위] 명령: Start local HTTP server"
           ]
         }
       }
