@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:02:11Z",
+    "heartbeat": "2026-12-07T17:02:15Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T17:02:10Z",
-          "step": 176,
+          "activity": "[하위] 도구: browser_evaluate",
+          "kind": "tool",
+          "last": "2026-12-07T17:02:14Z",
+          "step": 177,
           "lines": [
-            "01:58 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)\"",
             "01:59 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^(ℹ|✔|✖|#)\" | head -30; head -3…",
             "01:59 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 8",
             "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
@@ -46,7 +45,8 @@
             "02:02 [하위] 명령: cd /c/tmp/v31/site && python -m http.server 8731 --bind 127.0.0.1",
             "02:02 [하위] 도구: ToolSearch",
             "02:02 [하위] 도구: browser_resize",
-            "02:02 [하위] 도구: browser_navigate"
+            "02:02 [하위] 도구: browser_navigate",
+            "02:02 [하위] 도구: browser_evaluate"
           ]
         }
       }
