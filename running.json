@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:39:12Z",
+    "heartbeat": "2026-12-07T14:39:17Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "이제 md-lite 8번(링크 글 안 코드)을 고칩니다.",
-          "kind": "say",
-          "last": "2026-12-07T14:39:07Z",
-          "step": 93,
+          "activity": "명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s)…",
+          "kind": "run",
+          "last": "2026-12-07T14:39:14Z",
+          "step": 94,
           "lines": [
-            "23:34 명령: perl -pi -e 's/\\x00/\\\\0/g' scripts/results-publish.mjs && tr -d -c '\\000' < scripts/results-publish.mjs | wc -c && sed -n 86p scripts/results-publish…",
             "23:34 명령: perl -0777 -ne 'print length($_), \" nul=\", tr/\\x00//, \"\\n\"' scripts/results-publish.mjs; perl -0777 -pe 's/\\x00/\\\\0/g' scripts/results-publish.mjs > …",
             "23:34 명령: python -c \" p='scripts/results-publish.mjs' b=open(p,'rb').read() b=b.replace(b'\\x00', bytes([92,48])) open(p,'wb').write(b) print(b.count(b'\\x00'))\"…",
             "23:35 해시가 같아 '바뀐 것 없음'이 맞습니다(앞 실행에서 새 페이지 모양으로 이미 다시 올림). 커밋하고 Codex 코드 검토 3회차를 부릅니다.",
@@ -46,7 +45,8 @@
             "23:38 읽기: results-publish.mjs",
             "23:38 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() start=s.index(\"(function () {\\n var STORE\") end=s.index(\"})();\\n…",
             "23:39 명령: python - <<'PYEOF' p='scripts/results-publish.mjs' s=open(p,encoding='utf-8').read() s=s.replace(\"/** 잠긴 페이지(공개 파일). 열쇠는 주소 #k= 또는 이 기기에 기억된 것 */\",\"/…",
-            "23:39 이제 md-lite 8번(링크 글 안 코드)을 고칩니다."
+            "23:39 이제 md-lite 8번(링크 글 안 코드)을 고칩니다.",
+            "23:39 명령: python - <<'PYEOF' p='scripts/md-lite.mjs' s=open(p,encoding='utf-8').read() old=\"\"\" s = esc(s); s = s.replace(/\\\\*\\\\*([^*]+?)\\\\*\\\\*/g, '<strong>$1</…"
           ]
         }
       }
