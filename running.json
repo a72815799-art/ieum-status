@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:59:19Z",
+    "heartbeat": "2026-12-07T14:59:25Z",
     "cards": [
       {
         "no": 26,
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-07T14:59:14Z",
-          "step": 140,
+          "last": "2026-12-07T14:59:25Z",
+          "step": 142,
           "lines": [
-            "23:53 명령: sed -i \"s/ assert.deepEqual(labels, \\['실행', '최종보고(2차)', '최종보고(1차)', '그 밖 자료 1', '실행 방법'\\]);/ assert.deepEqual(labels, ['실행', '최종보고(2차)', '그 밖 자료 1', …",
-            "23:54 176/176. 실제로 다시 올리고(열쇠 지문이 해시에 들어가 전부 새로 잠김) 기록합니다.",
             "23:54 명령: node scripts/results-publish.mjs --print && grep -o '\"label\": \"[^\"]*\"' /c/projects/ieum-status-results/results.json | sort | uniq -c",
             "23:54 명령: ls -d /c/projects/ieum-status-results.lock 2>&1; cd /c/projects/ieum-status-results && git status -sb | head -3; git log --oneline -2; cd /c/projects…",
             "23:54 명령: sed -i \"s/const deadline = Date.now() + (opts.timeoutMs ?? 120_000);/const deadline = Date.now() + (opts.timeoutMs ?? 300_000);/; s/전체 시간 제한 기본 120초.…",
@@ -46,7 +44,9 @@
             "23:56 Codex 5회차를 기다립니다.",
             "23:56 명령: cd /c/projects/claude-settings && until [ -s .codex-runs/c31-review5-out.md ]; do sleep 20; if [ $(( $(date +%s) - $(stat -c %Y .codex-runs/c31-revie…",
             "23:58 Codex가 \"원 지시문 57~60줄\"을 근거로 듭니다. 지시문이 그 사이 바뀌었는지 확인합니다.",
-            "23:58 명령: git log --oneline -5 -- \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; wc -l \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; sed -n 40,80p \"전달메모/지시문/ieum-status-2-지금무엇을…"
+            "23:58 명령: git log --oneline -5 -- \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; wc -l \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; sed -n 40,80p \"전달메모/지시문/ieum-status-2-지금무엇을…",
+            "23:59 명령: grep -n \"running-report\\|Exit(0)\\|Start-Sleep\\|끝:\" scripts/dev-watch-lib.ps1 | head -20",
+            "23:59 읽기: dev-watch-lib.ps1"
           ]
         }
       }
