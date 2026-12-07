@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:01:55Z",
+    "heartbeat": "2026-12-07T17:02:01Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:01:55Z",
+          "last": "2026-12-07T17:01:59Z",
           "step": 222,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 쓰기: scenario.mjs",
-          "kind": "edit",
-          "last": "2026-12-07T17:01:55Z",
-          "step": 171,
+          "activity": "[하위] 명령: cd /c/tmp/v31/site && python -m http.server 8731 --bind 127.0.0.1",
+          "kind": "run",
+          "last": "2026-12-07T17:02:01Z",
+          "step": 173,
           "lines": [
-            "01:58 [하위] Step ①: 시험부터 돌립니다.",
-            "01:58 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/ 2>&1 | tail -15",
             "01:58 명령: cd /c/projects/ieum-status-dev && git add docs && git commit -qm \"카드 31: 최종보고 초안 — Codex 12회, 시험 208, 총괄 할 일(기준 9) Co-Authored-By: Claude Opus 5.5 <[…",
             "01:58 [하위] 명령: cd /c/projects/ieum-status-dev && git log --oneline -3 && git status --short | head; git fetch -q && git log --oneline origin/HEAD -3 2>/dev/nul…",
             "01:58 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다. 카드 31은 '진행 중' 그대로입니다.",
@@ -46,7 +44,9 @@
             "02:01 [하위] 명령: cd /c/tmp/v31/pub && node -e \"const r=require('C:/tmp/v31/pub/results.json');console.log(JSON.stringify(r,null,0).slice(0,2500))\"",
             "02:01 [하위] 명령: grep -n -i \"private\\|counsel\\|PRIVATE\" scripts/results-publish.mjs | head -30",
             "02:01 [하위] 명령: mkdir -p /c/projects/card31-verify-1208/verify /c/tmp/v31/site && cp /c/projects/ieum-status-dev/live.html /c/tmp/v31/site/ && cp /c/tmp/v31/pub…",
-            "02:01 [하위] 쓰기: scenario.mjs"
+            "02:01 [하위] 쓰기: scenario.mjs",
+            "02:02 [하위] 명령: node scripts/cards-export.mjs verify/ledger-sample.md C:/tmp/v31/site/cards.json && node -e \"const c=require('C:/tmp/v31/site/cards.json');for(c…",
+            "02:02 [하위] 명령: cd /c/tmp/v31/site && python -m http.server 8731 --bind 127.0.0.1"
           ]
         }
       }
