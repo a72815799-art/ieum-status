@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:14:46Z",
+    "heartbeat": "2026-12-07T15:14:56Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:14:44Z",
-          "step": 115,
+          "last": "2026-12-07T15:14:56Z",
+          "step": 116,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/test/results-publish.test.mjs <<'EOF' test('S20 — 감시가 띄운 세션이 끝날 때(finally) 자료실 올…",
           "kind": "run",
-          "last": "2026-12-07T15:14:20Z",
+          "last": "2026-12-07T15:14:47Z",
           "step": 208,
           "lines": [
             "00:09 읽기: results-publish.mjs",
