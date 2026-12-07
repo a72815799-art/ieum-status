@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:28:40Z",
+    "heartbeat": "2026-12-07T16:28:45Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"stateHead\\|replace(/\" scripts/cards-export.mjs | head; node --test scripts/test/ 2>&1 …",
+          "activity": "명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -B3 -A25 \"not ok\" | head -60",
           "kind": "run",
-          "last": "2026-12-07T16:28:29Z",
-          "step": 21,
+          "last": "2026-12-07T16:28:44Z",
+          "step": 22,
           "lines": [
-            "01:23 ↳ 오류: Exit code 2 ieum-status ieum-status-dev ieum-status-results ieum-status.lock ## main...origin/main …",
             "01:24 명령: cd /c/projects/ieum-status-dev && git status -sb | head; git log --oneline -25; ls; cat docs/handoff.md 2>/dev/null | head -80",
             "01:24 명령: cd /c/projects/claude-settings && git log --oneline --all -i --grep=\"31\" | head -30; git branch -a | head -30; ls scripts | head -80",
             "01:24 카드 31은 이미 Codex 8회차까지 끝났고, 그 뒤에 합격 기준 9가 추가됐습니다. 지금 남은 일이 무엇인지 기록을 확인하는 중입니다.",
@@ -46,7 +45,8 @@
             "01:25 명령: sed -n 116,135p scripts/cards-export.mjs; grep -n \"stateKind\\|stateBadge\" scripts/test/cards-export.test.mjs | head",
             "01:25 명령: sed -n 15,60p scripts/test/cards-export.test.mjs",
             "01:26 명령: python - <<'EOF' p='scripts/cards-export.mjs' s=open(p,encoding='utf-8').read() old=\"\"\"export function stateKind(state) { const s = String(state ?? '…",
-            "01:27 명령: grep -n \"stateHead\\|replace(/\" scripts/cards-export.mjs | head; node --test scripts/test/ 2>&1 | tail -12"
+            "01:27 명령: grep -n \"stateHead\\|replace(/\" scripts/cards-export.mjs | head; node --test scripts/test/ 2>&1 | tail -12",
+            "01:28 명령: node --test scripts/test/cards-export.test.mjs 2>&1 | grep -B3 -A25 \"not ok\" | head -60"
           ]
         }
       }
