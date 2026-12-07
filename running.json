@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:14:55Z",
+    "heartbeat": "2026-12-07T14:15:01Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T14:14:54Z",
-          "step": 3,
+          "last": "2026-12-07T14:14:58Z",
+          "step": 4,
           "lines": []
         }
       },
@@ -22,17 +22,18 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -i '62s/| 개발실(PC) | 개발 지시(이어서) |/| 개발실(PC) | 진행 중(12\\/07 23:3x PC 개발실) |/' 전달메모/작업대장.md && …",
+          "activity": "명령: sed -i '62s/진행 중(12\\/07 23:3x PC 개발실)/진행 중(12\\/07 23:14 PC 개발실)/' 전달메모/작업대장.md && git add 전달메모/…",
           "kind": "run",
-          "last": "2026-12-07T14:14:55Z",
-          "step": 4,
+          "last": "2026-12-07T14:14:59Z",
+          "step": 5,
           "lines": [
             "23:14 세션 시작 (모델 claude-opus-5-5)",
             "23:14 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
             "23:14 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…",
             "23:14 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3; grep -n \"31\" 전달메모/작업대장.md | head -20",
             "23:14 명령: cat \"전달메모/지시문/ieum-status-2-지금무엇을하는지.md\"; ls /c/projects | grep -i -E \"status|ieum\"",
-            "23:14 명령: sed -i '62s/| 개발실(PC) | 개발 지시(이어서) |/| 개발실(PC) | 진행 중(12\\/07 23:3x PC 개발실) |/' 전달메모/작업대장.md && sed -n '62p' 전달메모/작업대장.md | cut -c1-200 && date \"+%H:%…"
+            "23:14 명령: sed -i '62s/| 개발실(PC) | 개발 지시(이어서) |/| 개발실(PC) | 진행 중(12\\/07 23:3x PC 개발실) |/' 전달메모/작업대장.md && sed -n '62p' 전달메모/작업대장.md | cut -c1-200 && date \"+%H:%…",
+            "23:14 명령: sed -i '62s/진행 중(12\\/07 23:3x PC 개발실)/진행 중(12\\/07 23:14 PC 개발실)/' 전달메모/작업대장.md && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 31 진행 중 (PC 개발실) C…"
           ]
         }
       }
