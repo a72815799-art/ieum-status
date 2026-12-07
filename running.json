@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:44:03Z",
+    "heartbeat": "2026-12-07T14:44:13Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "bowen-expert",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-07T14:44:03Z",
-          "step": 77,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-07T14:44:11Z",
+          "step": 78,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/…",
-          "kind": "run",
-          "last": "2026-12-07T14:44:03Z",
-          "step": 109,
+          "activity": "올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다.",
+          "kind": "say",
+          "last": "2026-12-07T14:44:10Z",
+          "step": 110,
           "lines": [
-            "23:40 고치기: results-publish.test.mjs",
-            "23:40 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "23:40 찾기: lockedPage",
             "23:40 고치기: results-publish.test.mjs",
             "23:40 Now md-lite 8번 with Edit.",
@@ -46,7 +44,9 @@
             "23:43 이제 기록·설명서를 맞춥니다(열쇠를 기기에 기억하지 않게 바뀜).",
             "23:43 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 3회차 (12/07 23:50, Codex 읽기 전용 · Claude가 고침) 지적 9개 → 실제 문제로 판단해 고친 것 **6개**: - 3 (버그) 열쇠 안내 화면이 `document.ti…",
             "23:43 Now fix the ieum-status manual/README wording (no more \"기기가 기억\").",
-            "23:43 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/매뉴얼.md'; s=open(p,encoding='utf-8').read() s=s.replace…"
+            "23:43 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase && python - <<'PYEOF' import io p='docs/매뉴얼.md'; s=open(p,encoding='utf-8').read() s=s.replace…",
+            "23:44 명령: git fetch -q && git status -sb | head -1; git branch -r --contains e4d9545 2>/dev/null || (git pull -q --rebase && git push -q; git status -sb|head -…",
+            "23:44 올라갔습니다. 3회차를 넘겨 4회차를 하는 이유를 기록하고 Codex 4회차를 부릅니다."
           ]
         }
       }
