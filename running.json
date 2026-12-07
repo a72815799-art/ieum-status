@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:32:26Z",
+    "heartbeat": "2026-12-07T16:32:34Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "읽기: 매뉴얼.md",
-          "kind": "read",
-          "last": "2026-12-07T16:32:21Z",
-          "step": 64,
+          "activity": "고치기: 매뉴얼.md",
+          "kind": "edit",
+          "last": "2026-12-07T16:32:31Z",
+          "step": 65,
           "lines": [
-            "01:30 도구: browser_evaluate",
-            "01:30 도구: browser_navigate",
             "01:30 도구: browser_evaluate",
             "01:30 도구: browser_resize",
             "01:30 도구: browser_navigate",
@@ -46,7 +44,9 @@
             "01:32 찾기: 최종보고",
             "01:32 고치기: 최종보고.md",
             "01:32 명령: cd /c/projects/ieum-status-dev && grep -n \"작업 중\\|돌고 있\" docs/매뉴얼.md | head -20",
-            "01:32 읽기: 매뉴얼.md"
+            "01:32 읽기: 매뉴얼.md",
+            "01:32 고치기: 매뉴얼.md",
+            "01:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #4 this session) First edit of C:\\projects\\…"
           ]
         }
       }
