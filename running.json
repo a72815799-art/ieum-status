@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:59:56Z",
+    "heartbeat": "2026-12-07T15:00:01Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T14:59:54Z",
-          "step": 147,
+          "activity": "고치기: results-publish.mjs",
+          "kind": "edit",
+          "last": "2026-12-07T14:59:59Z",
+          "step": 148,
           "lines": [
-            "23:56 명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8\"); s=s.replace(/이음랩[\\u000b]erify-sample/g, \"이음랩\"+Stri…",
             "23:56 찾기: verify-sample",
             "23:56 명령: git log --oneline -2",
             "23:56 4회차에 실제 문제 5개를 고쳤고 잠긴 페이지 스크립트·해시 방식이 바뀌어 5회차를 받습니다(이유 기록 후).",
@@ -46,7 +45,8 @@
             "23:59 찾기: RunnerTemplate",
             "23:59 고치기: dev-watch-lib.ps1",
             "23:59 Now results-publish: 상담 프로젝트 처리, PC 경로 칸, 빠른 길 고침.",
-            "23:59 읽기: results-publish.mjs"
+            "23:59 읽기: results-publish.mjs",
+            "23:59 고치기: results-publish.mjs"
           ]
         }
       }
