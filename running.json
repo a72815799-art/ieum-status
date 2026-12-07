@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:00:01Z",
+    "heartbeat": "2026-12-07T15:00:07Z",
     "cards": [
       {
         "no": 26,
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "고치기: results-publish.mjs",
           "kind": "edit",
-          "last": "2026-12-07T14:59:59Z",
-          "step": 148,
+          "last": "2026-12-07T15:00:05Z",
+          "step": 150,
           "lines": [
-            "23:56 찾기: verify-sample",
-            "23:56 명령: git log --oneline -2",
             "23:56 4회차에 실제 문제 5개를 고쳤고 잠긴 페이지 스크립트·해시 방식이 바뀌어 5회차를 받습니다(이유 기록 후).",
             "23:56 명령: printf '\\n### 5회차를 하는 이유\\n4회차에 실제 문제 5개를 고쳤고, 잠긴 페이지 스크립트(열쇠를 먼저 주소에서 지움)와 원본 해시(열쇠 지문)가 바뀌어 다시 확인받는다. 실제 문제 수 6→5로 줄고 있음.\\n' >> scripts/REVIEW-live.…",
             "23:56 검토가 도는 동안 검증팀 자리를 준비합니다.",
@@ -46,7 +44,9 @@
             "23:59 고치기: dev-watch-lib.ps1",
             "23:59 Now results-publish: 상담 프로젝트 처리, PC 경로 칸, 빠른 길 고침.",
             "23:59 읽기: results-publish.mjs",
-            "23:59 고치기: results-publish.mjs"
+            "23:59 고치기: results-publish.mjs",
+            "00:00 고치기: results-publish.mjs",
+            "00:00 고치기: results-publish.mjs"
           ]
         }
       }
