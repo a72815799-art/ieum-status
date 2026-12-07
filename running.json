@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:33:31Z",
+    "heartbeat": "2026-12-07T19:33:34Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Read session log as UTF-8",
-          "kind": "run",
-          "last": "2026-12-07T19:33:31Z",
+          "activity": "[하위] 로그는 한글 정상·진행 글 흐름·마지막 보고까지 맞습니다. 창 자체를 찍기 위해 창 핸들이 없으면 화면 전체를 찍도록 검증 도구를 고칩니다.",
+          "kind": "say",
+          "last": "2026-12-07T19:33:34Z",
           "step": 55,
           "lines": [
-            "04:31 [하위] 명령: Check expand 20 lines persists",
             "04:31 [하위] 화면 몇 장을 직접 눈으로 확인합니다.",
             "04:31 [하위] 읽기: S_judge9_1280.png",
             "04:31 [하위] 읽기: S_main_390.png",
@@ -46,7 +45,8 @@
             "04:32 [하위] 명령: Read kickReport conditions",
             "04:32 [하위] 명령: Run real runner template with fake claude",
             "04:33 [하위] 창은 29초 뒤 닫혔고 잠금·live·실행기 파일도 지워졌습니다. 글 깨짐은 bash로 옮길 때 생긴 것이므로 로그 파일을 UTF-8로 직접 읽습니다.",
-            "04:33 [하위] 명령: Read session log as UTF-8"
+            "04:33 [하위] 명령: Read session log as UTF-8",
+            "04:33 [하위] 로그는 한글 정상·진행 글 흐름·마지막 보고까지 맞습니다. 창 자체를 찍기 위해 창 핸들이 없으면 화면 전체를 찍도록 검증 도구를 고칩니다."
           ]
         }
       }
