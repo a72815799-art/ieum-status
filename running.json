@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:32:51Z",
+    "heartbeat": "2026-12-07T19:33:01Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Read kickReport conditions",
+          "activity": "[하위] 명령: Run real runner template with fake claude",
           "kind": "run",
-          "last": "2026-12-07T19:32:48Z",
-          "step": 53,
+          "last": "2026-12-07T19:32:59Z",
+          "step": 54,
           "lines": [
-            "04:30 [하위] 명령: Find offline option in agent-browser",
             "04:30 [하위] 명령: Simulate offline and recovery",
             "04:30 [하위] S12 통과(안내 후 자동 회복, 기존 내용 유지). S3(펼치기 20줄·다시 읽어도 안 닫힘)를 확인합니다.",
             "04:31 [하위] 명령: Check expand 20 lines persists",
@@ -46,7 +45,8 @@
             "04:32 [하위] 명령: Check ledger columns and room parsing",
             "04:32 [하위] 명령: Search heartbeat logic",
             "04:32 [하위] 명령: Read report kick logic",
-            "04:32 [하위] 명령: Read kickReport conditions"
+            "04:32 [하위] 명령: Read kickReport conditions",
+            "04:32 [하위] 명령: Run real runner template with fake claude"
           ]
         }
       }
