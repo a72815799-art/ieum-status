@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:47:15Z",
+    "heartbeat": "2026-12-07T16:47:20Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:46:48Z",
+          "last": "2026-12-07T16:47:18Z",
           "step": 211,
           "lines": []
         }
@@ -22,14 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-07T16:47:15Z",
-          "step": 114,
+          "activity": "명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-htm…",
+          "kind": "run",
+          "last": "2026-12-07T16:47:20Z",
+          "step": 116,
           "lines": [
-            "01:39 명령: git add docs/매뉴얼.pdf && git commit -qm \"카드 31: 매뉴얼 PDF 다시 만듦(기준 9 설명) Co-Authored-By: Claude Opus 5.5 <[메일 숨김]>\" && for i in 1 2 3; do git pull -q --…",
-            "01:40 Codex 10회차 결과를 기다립니다(끝나면 알림이 옵니다).",
-            "01:40 현황판: 이번 차례에는 작업대장을 바꾸지 않았습니다(카드 31은 앞 차례에 이미 '진행 중'으로 push됨). 이 PC 세션에는 현황판 DB 도구도 없어서, 현황판은 PC 감시와 매시 현황판 중계가 작업대장을 보고 맞춥니다.",
             "01:40 끝: 세션이 일을 마침",
             "01:45 세션 시작 (모델 claude-opus-5-5)",
             "01:45 명령: cat /c/projects/claude-settings/.codex-runs/c31-r10-out.md; cd /c/projects/ieum-status-dev && for i in 1 2 3 4; do git pull -q --rebase && git push -…",
@@ -46,7 +43,10 @@
             "01:46 고치기: live.html",
             "01:46 읽기: live.html",
             "01:47 고치기: live.html",
-            "01:47 고치기: live.html"
+            "01:47 고치기: live.html",
+            "01:47 Now update the live.html tests to the new `cards.json` shape and add cases for #2 and #3.",
+            "01:47 명령: cd /c/projects/claude-settings && grep -n \"card(.*'running'\" scripts/test/live-html.test.mjs",
+            "01:47 명령: sed -i \"s/card(\\([0-9]\\), '진행 중', 'running', '작업 중', 'work')/paper(\\1)/g\" scripts/test/live-html.test.mjs && grep -c \"paper(\" scripts/test/live-html.…"
           ]
         }
       }
