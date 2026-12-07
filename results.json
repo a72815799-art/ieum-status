@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-07T14:23:09Z",
+  "projects": {
+    "ai-meeting": {
+      "srcHash": "c22fb8a7408936e9",
+      "srcTime": "2026-12-04T15:26:46Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행 방법",
+          "href": "r/ai-meeting/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/ai-meeting/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/ai-meeting/report.html"
+        }
+      ]
+    },
+    "blog-writer": {
+      "srcHash": "3bf2828ef6b2ed2d",
+      "srcTime": "2026-12-04T16:02:12Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행 방법",
+          "href": "r/blog-writer/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/blog-writer/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/blog-writer/report.html"
+        }
+      ]
+    },
+    "bowen-expert": {
+      "srcHash": "faa5a25cebcc3db2",
+      "srcTime": "2026-12-07T07:27:45Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행",
+          "href": "r/bowen-expert/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/bowen-expert/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/bowen-expert/report.html"
+        }
+      ]
+    },
+    "counsel-practice": {
+      "srcHash": "932482e0d52d5cb1",
+      "srcTime": "2026-12-05T00:04:03Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행 방법",
+          "href": "r/counsel-practice/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/counsel-practice/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/counsel-practice/report.html"
+        }
+      ]
+    },
+    "family-map": {
+      "srcHash": "f7e8f1b1d8151e68",
+      "srcTime": "2026-12-04T22:23:21Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행",
+          "href": "r/family-map/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/family-map/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/family-map/report.html"
+        },
+        {
+          "kind": "other",
+          "label": "실행방법",
+          "href": "r/family-map/other-1.html"
+        }
+      ]
+    },
+    "family-quiz": {
+      "srcHash": "a75b0ce9dad68a5b",
+      "srcTime": "2026-12-06T03:07:51Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행",
+          "href": "r/family-quiz/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/family-quiz/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/family-quiz/report.html"
+        }
+      ]
+    },
+    "gugudan-11-15": {
+      "srcHash": "2e1e3f7aa81c9ac0",
+      "srcTime": "2026-12-04T08:13:25Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행",
+          "href": "r/gugudan-11-15/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/gugudan-11-15/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/gugudan-11-15/report.html"
+        }
+      ]
+    },
+    "ieum-status": {
+      "srcHash": "82a88a7d4692beee",
+      "srcTime": "2026-12-07T06:28:55Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/ieum-status/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/ieum-status/report.html"
+        }
+      ]
+    },
+    "psych-report": {
+      "srcHash": "fcdf9525bc07604f",
+      "srcTime": "2026-12-07T08:11:51Z",
+      "updated": "2026-12-07T14:23:09Z",
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행",
+          "href": "r/psych-report/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/psych-report/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고(3차)",
+          "href": "r/psych-report/report.html"
+        },
+        {
+          "kind": "other",
+          "label": "최종보고(1차)",
+          "href": "r/psych-report/other-1.html"
+        },
+        {
+          "kind": "other",
+          "label": "최종보고(2차)",
+          "href": "r/psych-report/other-2.html"
+        }
+      ]
+    }
+  }
+}
