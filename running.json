@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:26:17Z",
+    "heartbeat": "2026-12-07T15:26:27Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T15:25:53Z",
+          "last": "2026-12-07T15:26:19Z",
           "step": 127,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: Inspect results.json",
+          "activity": "[하위] 명령: List projects and check run.html status",
           "kind": "run",
-          "last": "2026-12-07T15:26:15Z",
-          "step": 256,
+          "last": "2026-12-07T15:26:26Z",
+          "step": 258,
           "lines": [
-            "00:23 고치기: 최종보고.md",
-            "00:23 명령: sed -n '/### 1회차/,/### 2회차/p' scripts/REVIEW-live.md | grep -n \"고친 것\" ; sed -n '/### 3회차/,/## 검증/p' scripts/REVIEW-live.md | grep \"고친 것\"",
             "00:23 고치기: 최종보고.md",
             "00:23 최종 보고 초안을 넣었습니다(커밋은 검증 결과를 채운 뒤에 합니다). 검증팀 결과를 기다립니다.",
             "00:23 이번 차례에는 제가 작업대장을 고치지 않았습니다. 작업대장 줄을 '진행 중'으로 바꾼 것은 그 전이고, 그때 cards-export 자동 작업이 공개 cards.json에 반영했습니다. 카드 31의 마지막 상태 변경은 검증 결과를 받은 뒤 한 번 하고, 그때 현황판도 함께 …",
@@ -46,7 +44,9 @@
             "00:26 [하위] ↳ 오류: Exit code 1 start 00:25:48 seen after 18s [eval]:1 const r=require(\"C:/tmp/c31v/r.json\");console.lo…",
             "00:26 [하위] S2: 명령 시작 → 공개 running.json 반영 18초. 구조를 확인합니다.",
             "00:26 [하위] 명령: Inspect running.json structure",
-            "00:26 [하위] 명령: Inspect results.json"
+            "00:26 [하위] 명령: Inspect results.json",
+            "00:26 [하위] 명령: Check private logic and question cards",
+            "00:26 [하위] 명령: List projects and check run.html status"
           ]
         }
       }
