@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:25:21Z",
+    "heartbeat": "2026-12-07T19:25:25Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T19:25:19Z",
-          "step": 14,
+          "last": "2026-12-07T19:25:23Z",
+          "step": 15,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Inspect previous verify tools",
+          "activity": "[하위] 명령: Read prior attempt outputs",
           "kind": "run",
-          "last": "2026-12-07T19:25:20Z",
-          "step": 24,
+          "last": "2026-12-07T19:25:24Z",
+          "step": 26,
           "lines": [
-            "04:24 명령: git log --oneline -4 master; git merge-base --is-ancestor 94402e0 master && echo merged; cd /c/projects/card31-verify-1208 && git status -sb | head; …",
-            "04:24 명령: find docs -type f | head -50; ls verify/out | head -40",
             "04:24 명령: find docs -type f -newer verify/scenario.mjs | grep -v old/ ; wc -l verify/out/*.md; cat verify/out/report.md | head -150",
             "04:24 명령: git fetch -q origin && git log --oneline -1 origin/master; git grep -l \"S28\" origin/master -- . | head; git grep -l \"카드 31\" origin/master -- '*.md' |…",
             "04:24 검증 단계에서 끊긴 상태라, 카드 31의 계획·점검표 위치를 확인하고 검증팀을 다시 띄우려 합니다.",
@@ -46,7 +44,9 @@
             "04:25 [하위] 명령: Read REVIEW-live.md",
             "04:25 [하위] 읽기: bew1lnf3h.txt",
             "04:25 [하위] 이전 시도의 검증 도구를 확인합니다.",
-            "04:25 [하위] 명령: Inspect previous verify tools"
+            "04:25 [하위] 명령: Inspect previous verify tools",
+            "04:25 명령: cd /c/projects/ieum-status && git log -1 --format=%cd origin/main; ls docs docs/progress 2>/dev/null; grep -c -E \"자료실|서류상\" docs/매뉴얼.md; grep -n -E \"^…",
+            "04:25 [하위] 명령: Read prior attempt outputs"
           ]
         }
       }
