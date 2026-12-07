@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:56:09Z",
+    "heartbeat": "2026-12-07T14:56:15Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: erify-sample",
-          "kind": "find",
-          "last": "2026-12-07T14:56:09Z",
-          "step": 133,
+          "activity": "명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8…",
+          "kind": "run",
+          "last": "2026-12-07T14:56:12Z",
+          "step": 134,
           "lines": [
-            "23:50 메모리 규칙대로(역슬래시 든 수정은 도구로) 스크립트를 Write 도구로 다시 씁니다.",
             "23:50 쓰기: fix4.mjs",
             "23:50 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #4 this session) First creation of C:\\User…",
             "23:50 명령: node /tmp/fix4.mjs scripts/results-publish.mjs && grep -n \"dryRun\\|s\\.textContent\\|var s = \" scripts/results-publish.mjs; node --test scripts/test/ 2…",
@@ -46,7 +45,8 @@
             "23:55 명령: sed -i \"s/if (Date.now() - statSync(lock).mtimeMs > 180_000)/if (Date.now() - statSync(lock).mtimeMs > 360_000)/\" scripts/results-publish.mjs && grep…",
             "23:56 명령: grep -n \"S20(원본\\|S8·S9(조용\" scripts/REVIEW-live.md | cut -c1-200",
             "23:56 역슬래시가 깨졌습니다. Edit 도구로 고칩니다.",
-            "23:56 찾기: erify-sample"
+            "23:56 찾기: erify-sample",
+            "23:56 명령: node -e ' const fs=require(\"fs\");const p=\"scripts/REVIEW-live.md\";let s=fs.readFileSync(p,\"utf8\"); s=s.replace(/이음랩[\\u000b]erify-sample/g, \"이음랩\"+Stri…"
           ]
         }
       }
