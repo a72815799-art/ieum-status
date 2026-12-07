@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:21:22Z",
+    "heartbeat": "2026-12-07T14:21:26Z",
     "cards": [
       {
         "no": 26,
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "Pretty. 열쇠 없음·틀린 열쇠도 확인합니다.",
-          "kind": "say",
-          "last": "2026-12-07T14:21:21Z",
-          "step": 29,
+          "activity": "명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open …",
+          "kind": "run",
+          "last": "2026-12-07T14:21:23Z",
+          "step": 30,
           "lines": [
-            "23:17 명령: gh repo view --json visibility -q .visibility; ls scripts/test; ls package.json node_modules 2>&1 | head -3; wc -l /c/projects/ieum-status/live.html …",
             "23:17 명령: cd /c/projects/ieum-status && cat live.html",
             "23:17 명령: cd /c/projects && npm ls -g --depth=0 2>/dev/null | head -30; ls /c/projects; for p in psych-report family-quiz gugudan-11-15 bowen-expert counsel-pr…",
             "23:17 ↳ 오류: Exit code 2 C:\\Users\\~\\AppData\\Roaming\\npm +-- @anthropic-ai/claude-code@2.1.333 +-- @google/ge…",
@@ -46,7 +45,8 @@
             "23:20 명령: cd /tmp/tmp.SRmmu8nanV/st && (python -m http.server 8765 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" http://localhost:8765…",
             "23:21 명령: K=$(tr -d '\\n' < /c/projects/claude-settings/scripts/results-key.txt); cd /tmp && agent-browser open \"http://localhost:8765/r/psych-report/run.html#k…",
             "23:21 읽기: manual.png",
-            "23:21 Pretty. 열쇠 없음·틀린 열쇠도 확인합니다."
+            "23:21 Pretty. 열쇠 없음·틀린 열쇠도 확인합니다.",
+            "23:21 명령: cd /tmp && agent-browser eval \"localStorage.clear(); 'ok'\" >/dev/null 2>&1; agent-browser open \"http://localhost:8765/r/psych-report/report.html\" >/d…"
           ]
         }
       }
