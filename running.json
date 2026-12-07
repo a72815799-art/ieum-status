@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:47:23Z",
+    "heartbeat": "2026-12-07T14:47:27Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "읽기: results-publish.mjs",
           "kind": "read",
-          "last": "2026-12-07T14:47:22Z",
+          "last": "2026-12-07T14:47:23Z",
           "step": 115,
           "lines": [
             "23:41 링크 글 속 코드 시험과 '올리기 실패 뒤 다시 실행' 시험을 더합니다.",
