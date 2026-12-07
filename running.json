@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T14:41:28Z",
+    "heartbeat": "2026-12-07T14:41:33Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cat >> scripts/test/md-lite.test.mjs <<'EOF' test('S18 — 링크 글 안의 코드·굵게도 제대로(Codex 3회차 8번), 원문 속…",
           "kind": "run",
-          "last": "2026-12-07T14:41:25Z",
+          "last": "2026-12-07T14:41:28Z",
           "step": 105,
           "lines": [
             "23:38 읽기: results-publish.mjs",
