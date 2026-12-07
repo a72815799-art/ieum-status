@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T19:32:44Z",
+    "heartbeat": "2026-12-07T19:32:51Z",
     "cards": [
       {
         "no": 26,
@@ -22,13 +22,11 @@
         "live": {
           "project": "1208 0318",
           "private": false,
-          "activity": "[하위] 명령: Search heartbeat logic",
+          "activity": "[하위] 명령: Read kickReport conditions",
           "kind": "run",
-          "last": "2026-12-07T19:32:43Z",
-          "step": 51,
+          "last": "2026-12-07T19:32:48Z",
+          "step": 53,
           "lines": [
-            "04:29 [하위] 명령: Test broken and empty json files",
-            "04:30 [하위] 깨진 running.json은 빨간 띠 안내가 나오지만, 깨진 cards.json은 안내 없이 카드 목록이 비는 것을 발견했습니다(기록). 인터넷 끊김을 재현합니다.",
             "04:30 [하위] 명령: Find offline option in agent-browser",
             "04:30 [하위] 명령: Simulate offline and recovery",
             "04:30 [하위] S12 통과(안내 후 자동 회복, 기존 내용 유지). S3(펼치기 20줄·다시 읽어도 안 닫힘)를 확인합니다.",
@@ -46,7 +44,9 @@
             "04:32 [하위] 실제 공개 화면에서 카드 26·31의 프로젝트 이름이 `1208 0318`로 나옵니다. 원인을 찾습니다.",
             "04:32 [하위] 명령: Inspect project field source",
             "04:32 [하위] 명령: Check ledger columns and room parsing",
-            "04:32 [하위] 명령: Search heartbeat logic"
+            "04:32 [하위] 명령: Search heartbeat logic",
+            "04:32 [하위] 명령: Read report kick logic",
+            "04:32 [하위] 명령: Read kickReport conditions"
           ]
         }
       }
