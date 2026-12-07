@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T16:36:44Z",
+    "heartbeat": "2026-12-07T16:36:50Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T16:36:16Z",
+          "last": "2026-12-07T16:36:46Z",
           "step": 199,
           "lines": []
         }
@@ -22,13 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|…",
-          "kind": "run",
-          "last": "2026-12-07T16:36:43Z",
-          "step": 86,
+          "activity": "시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다.",
+          "kind": "say",
+          "last": "2026-12-07T16:36:48Z",
+          "step": 87,
           "lines": [
-            "01:33 Now fix 1·2·4 in live.html.",
-            "01:33 고치기: live.html",
             "01:33 고치기: live.html",
             "01:33 고치기: live.html",
             "01:33 고치기: live.html",
@@ -46,7 +44,9 @@
             "01:36 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…",
             "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail)|Error|expected|actual\" | head -40",
             "01:36 쓰기: live-html.test.mjs",
-            "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|\\+ |\\- \" | head -40"
+            "01:36 명령: node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✔|^✖|^ℹ (pass|fail|skipped)|Error|\\+ |\\- \" | head -40",
+            "01:36 명령: node --test --test-name-pattern=\"S24 합격\" scripts/test/live-html.test.mjs 2>&1 | grep -A12 \"AssertionError\" | head -20",
+            "01:36 시험 쪽 잘못입니다(빈 목록일 때 안내 한 줄이 들어감). 시험을 고칩니다."
           ]
         }
       }
