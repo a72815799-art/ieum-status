@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T15:29:51Z",
+    "heartbeat": "2026-12-07T15:29:57Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "[하위] 명령: Render manual PDF in browser",
           "kind": "run",
-          "last": "2026-12-07T15:29:50Z",
+          "last": "2026-12-07T15:29:54Z",
           "step": 276,
           "lines": [
             "00:26 [하위] 명령: Open locked run page with key in fresh session",
