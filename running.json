@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:00:06Z",
+    "heartbeat": "2026-12-07T17:00:14Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-07T17:00:05Z",
+          "last": "2026-12-07T17:00:09Z",
           "step": 221,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts…",
-          "kind": "run",
-          "last": "2026-12-07T17:00:02Z",
+          "activity": "현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로).",
+          "kind": "say",
+          "last": "2026-12-07T17:00:06Z",
           "step": 161,
           "lines": [
-            "01:57 Codex 검토를 마쳤습니다(12회). 이제 기억 없는 검증팀을 verify 작업트리에서 띄웁니다. 먼저 작업트리를 최신 코드로 맞춥니다.",
             "01:57 명령: node /c/projects/claude-settings/scripts/status-report.mjs dev work 검증 ieum-status >/dev/null 2>&1; cd /c/projects/card31-verify-1208 && git fetch -q…",
             "01:57 하위 세션: 카드 31 검증팀(기억 없음)",
             "01:57 검증팀이 도는 동안 최종 보고 초안의 검토 숫자를 고쳐 둡니다.",
@@ -46,7 +45,8 @@
             "01:58 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다. 카드 31은 '진행 중' 그대로입니다.",
             "01:58 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/ 2>&1 | grep -E \"^ℹ (tests|pass|fail)\"",
             "01:59 [하위] 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^(ℹ|✔|✖|#)\" | head -30; head -3…",
-            "01:59 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 8"
+            "01:59 [하위] 명령: powershell -NoProfile -ExecutionPolicy Bypass -File C:\\projects\\card31-verify-1208\\scripts\\test\\dev-watch.tests.ps1 2>&1 | Select-Object -Last 8",
+            "02:00 현황판: 이번 차례에 작업대장은 바꾸지 않았습니다(카드 31은 '진행 중' 그대로)."
           ]
         }
       }
