@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-07T17:04:55Z",
+    "heartbeat": "2026-12-07T17:05:02Z",
     "cards": [
       {
         "no": 26,
@@ -24,11 +24,9 @@
           "private": false,
           "activity": "[하위] 도구: browser_evaluate",
           "kind": "tool",
-          "last": "2026-12-07T17:04:55Z",
-          "step": 237,
+          "last": "2026-12-07T17:05:01Z",
+          "step": 239,
           "lines": [
-            "02:04 [하위] 도구: browser_evaluate",
-            "02:04 [하위] 도구: browser_take_screenshot",
             "02:04 [하위] 도구: browser_resize",
             "02:04 [하위] 도구: browser_take_screenshot",
             "02:04 [하위] 명령: sed 's/| 109 | 개발 | 상담 연습실 (끝남) | 개발실(PC) | 대기(12\\/08 00시부터 검증 요청) |/| 109 | 개발 | 상담 연습실 (끝남) | 개발실(PC) | 완료(12\\/08 검증 합격) |/' verify/ledger-sam…",
@@ -46,6 +44,8 @@
             "02:04 [하위] 도구: browser_navigate",
             "02:04 [하위] 도구: browser_evaluate",
             "02:04 [하위] 도구: browser_navigate",
+            "02:04 [하위] 도구: browser_evaluate",
+            "02:04 [하위] 명령: node verify/scenario.mjs C:/tmp/v31/site/missing main && sleep 11",
             "02:04 [하위] 도구: browser_evaluate"
           ]
         }
