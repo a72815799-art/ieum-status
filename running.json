@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:50:30Z",
+    "heartbeat": "2026-12-08T07:50:36Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: 시험 결과 요약 보기",
           "kind": "run",
-          "last": "2026-12-08T07:50:28Z",
+          "last": "2026-12-08T07:50:34Z",
           "step": 210,
           "lines": [
             "16:43 명령: 공개 running.json에 대화 줄이 올라오는지 90초 동안 확인",
@@ -47,10 +47,10 @@
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T07:50:20Z",
-          "step": 24,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-08T07:50:32Z",
+          "step": 26,
           "lines": []
         }
       },
