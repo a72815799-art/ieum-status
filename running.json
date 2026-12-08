@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:27:21Z",
+    "heartbeat": "2026-12-08T01:27:55Z",
     "cards": [
       {
         "no": 33,
@@ -9,16 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && printf '{\"command\":\"start\",\"at\":\"2026…",
+          "activity": "명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && until [ ! -f .dev-watch-card91.lock ]…",
           "kind": "run",
-          "last": "2026-12-08T01:27:19Z",
-          "step": 32,
+          "last": "2026-12-08T01:27:53Z",
+          "step": 36,
           "lines": [
-            "10:15 명령: mkdir -p /c/projects/_codex-out && mv /c/projects/claude-settings/.codex-out/card33-r1-prompt.txt /c/projects/_codex-out/ && rmdir /c/projects/claude…",
-            "10:15 Codex 자리가 비었는지 확인하고, 비었으면 검토를 맡깁니다.",
-            "10:15 명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep -c lock); s=$(ls | grep -c '^claude-settings'); [ \"$s…",
-            "10:25 명령: cd /c/projects/claude-settings-card33 && sed -n 1,27p scripts/dev-watch.ps1",
-            "10:25 명령: grep -n \"running-report\\|results-publish\\|GetFolderPath\\|\\$csm\\|ai-meeting\\|Start-Process\\|schtasks\\|ieum-status\\|git push\" scripts/dev-watch.ps1 | h…",
             "10:25 명령: sed -n 240,340p scripts/dev-watch-lib.ps1",
             "10:26 명령: mkdir -p /c/projects/_codex-out/sb33 && cat > /c/projects/_codex-out/sb33/run.ps1 <<'EOF' param([string]$Src, [string]$T) $ErrorActionPreference = \"S…",
             "10:26 명령: cd /c/projects/_codex-out/sb33 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 -Src \"C:\\\\proje…",
@@ -33,7 +28,12 @@
             "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…",
             "10:27 기준 2 확인: 중단 상태에서 두 회차 모두 세션이 하나도 뜨지 않았습니다. 이제 기준 3(시작 신호 → 다음 회차에 카드가 뜸).",
             "10:27 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && printf '{\"command\":\"start\",\"at\":\"2026-12-08T10:30:00+09:00\",\"by\":\"시험\"}' > 전달메모/control.json…",
-            "10:27 ↳ 오류: Exit code 1 -File 매개 변수에 대한 인수 '../watch.ps1'이(가) 없습니다. 기존 '.ps1' 파일의 경로를 -File 매개 변수의 인수로 제공하십시오. …"
+            "10:27 ↳ 오류: Exit code 1 -File 매개 변수에 대한 인수 '../watch.ps1'이(가) 없습니다. 기존 '.ps1' 파일의 경로를 -File 매개 변수의 인수로 제공하십시오. …",
+            "10:27 명령: git -C t1/root/claude-settings log --oneline -1; powershell -NoProfile -ExecutionPolicy Bypass -File watch.ps1 -T \"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1…",
+            "10:27 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && cat .dev-watch-card91.lock; echo; printf '{\"command\":\"stop\"}' > 전달메모/control.json && git -c…",
+            "10:27 명령: sleep 70; cd /c/projects/_codex-out/sb33/t1/root/claude-settings && ls -a | grep lock; printf '99991' > .dev-watch-card92.lock; printf '{\"command\":\"s…",
+            "10:27 ↳ 오류: <tool_use_error>Blocked: sleep 70 followed by: cd /c/projects/_codex-out/sb33/t1/root/claude-settin…",
+            "10:27 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && until [ ! -f .dev-watch-card91.lock ]; do sleep 3; done; ls -a | grep lock; printf '99991' …"
           ]
         }
       },
@@ -45,43 +45,9 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:27:09Z",
+          "last": "2026-12-08T01:27:39Z",
           "step": 14,
           "lines": []
-        }
-      },
-      {
-        "no": 35,
-        "since": "2026-12-08T01:06:14Z",
-        "live": {
-          "project": "-",
-          "private": false,
-          "activity": "카드 35는 Codex 검토를 5회차까지 마치고 작업대장 상태를 '검증 요청'으로 바꿔 올렸습니다. 다만 고친 코드는 아직 현황판에 반영되지 않았습니다. claude.ai에 올라…",
-          "kind": "say",
-          "last": "2026-12-08T01:27:11Z",
-          "step": 67,
-          "lines": [
-            "10:20 명령: 전체 출력 보기",
-            "10:20 명령: 기한 손잡이 바꾸고 전체 시험",
-            "10:20 24/24 통과. 이제 매뉴얼에 새 빨간 줄 안내를 더합니다.",
-            "10:20 읽기: 매뉴얼.md",
-            "10:20 고치기: 매뉴얼.md",
-            "10:20 명령: 3회차 기록·커밋 후 4회차 검토",
-            "10:22 명령: 늦은 요청이 쓰지 않게 고치고 시험",
-            "10:23 명령: 4회차 기록·커밋 후 5회차 검토",
-            "10:25 명령: 실행방법 문서 보기",
-            "10:25 명령: 문서 고치고 검토 기록 마감, Codex 자리 반납",
-            "10:25 매뉴얼 PDF도 바뀐 내용으로 다시 만들고 브랜치를 올립니다.",
-            "10:25 명령: 마크다운 변환기 찾기",
-            "10:25 명령: 매뉴얼 PDF 만들고 브랜치 올리기",
-            "10:25 명령: 원격 브랜치 최신 커밋 확인",
-            "10:26 브랜치 올림 확인(e8370e8). 이제 작업대장 카드를 '검증 요청'으로 바꿉니다.",
-            "10:26 명령: 카드 35 상태를 검증 요청으로 바꿔 올리기",
-            "10:26 카드 올림 완료. 검토용 작업트리를 정리합니다(연결 폴더를 먼저 안전하게 끊어서 원본 playwright를 건드리지 않게).",
-            "10:26 명령: 연결 폴더 끊고 작업트리 정리, 상태 보고",
-            "10:26 카드 35는 Codex 검토를 마치고 작업대장 상태를 **'검증 요청'**으로 바꿔 올렸습니다. 다만 고친 코드는 아직 현황판에 반영되지 않았습니다. claude.ai에 올라가 있는 현황판(버전 47)은 검토 전 코드라서, 고친 파일로 다시 올리기 전까지는 성화님이 누르는 …",
-            "10:27 카드 35는 Codex 검토를 5회차까지 마치고 작업대장 상태를 '검증 요청'으로 바꿔 올렸습니다. 다만 고친 코드는 아직 현황판에 반영되지 않았습니다. claude.ai에 올라가 있는 현황판(버전 47)은 검토 전 코드라서, 다시 올리기 전까지 단추는 옛 코드로 돌아갑니다."
-          ]
         }
       }
     ]
