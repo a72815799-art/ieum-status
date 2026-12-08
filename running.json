@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:37:34Z",
+    "heartbeat": "2026-12-08T07:37:39Z",
     "cards": [
       {
         "no": 37,
@@ -9,10 +9,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T07:37:33Z",
-          "step": 38,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T07:37:37Z",
+          "step": 39,
           "lines": []
         }
       },
@@ -22,13 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: Codex 3회차 코드 검토 실행",
+          "activity": "명령: 현황판 작업트리 상태와 최종보고 앞부분 보기",
           "kind": "run",
-          "last": "2026-12-08T07:37:33Z",
-          "step": 173,
+          "last": "2026-12-08T07:37:36Z",
+          "step": 174,
           "lines": [
-            "16:29 ↳ 오류: Exit code 1 == session-live-extra == running-report == running-report-sessions == session-live == l…",
-            "16:29 명령: 시험 출력 직접 보기",
             "16:30 명령: stdin 열린 채/닫은 채 훅 시간 비교",
             "16:30 명령: 시험만 따로 두 번, 임시 폴더로도 측정",
             "16:30 명령: 전체 파일 다시 실행",
@@ -46,7 +44,9 @@
             "16:37 명령: 검토 기록 추가 후 커밋·push, Codex 자리 확인",
             "16:37 3회차 Codex 검토를 부릅니다(2회차에서 동작을 바꾼 수정 4개를 다시 확인받기 위해).",
             "16:37 명령: Codex 자리 잡고 3회차 지시문 쓰기",
-            "16:37 명령: Codex 3회차 코드 검토 실행"
+            "16:37 명령: Codex 3회차 코드 검토 실행",
+            "16:37 Codex가 도는 동안 현황판 저장소의 매뉴얼을 마무리합니다.",
+            "16:37 명령: 현황판 작업트리 상태와 최종보고 앞부분 보기"
           ]
         }
       }
