@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:27:02Z",
+    "heartbeat": "2026-12-08T01:27:08Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done;…",
-          "kind": "run",
-          "last": "2026-12-08T01:26:57Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:27:07Z",
           "step": 31,
           "lines": [
             "10:15 명령: cd /c/projects/claude-settings-card33 && grep -n \"claude -p\\|IEUM_DEV_WATCH_ID\\|Start-Process powershell\\|New-RunnerText\" scripts/dev-watch.ps1 scrip…",
