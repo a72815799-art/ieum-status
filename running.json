@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:03:36Z",
+    "heartbeat": "2026-12-08T02:03:46Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head -5",
           "kind": "run",
-          "last": "2026-12-08T02:03:16Z",
+          "last": "2026-12-08T02:03:42Z",
           "step": 137,
           "lines": [
             "10:56 명령: sed -e 's/2회차 — claude-settings/3회차 — claude-settings/' -e 's/(d5adda1)/(2a3e790)/' -e 's/git diff db884ea..HEAD/git diff d5adda1..HEAD/' -e 's/검토 기록…",
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T02:03:35Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:03:36Z",
           "step": 90,
           "lines": []
         }
