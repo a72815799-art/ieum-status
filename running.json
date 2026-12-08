@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:41:02Z",
+    "heartbeat": "2026-12-08T01:41:09Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|A…",
-          "kind": "run",
-          "last": "2026-12-08T01:41:00Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:41:07Z",
           "step": 79,
           "lines": [
             "10:33 쓰기: dev-watch-sandbox.tests.ps1",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:40:33Z",
+          "last": "2026-12-08T01:41:03Z",
           "step": 57,
           "lines": []
         }
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:41:02Z",
+          "last": "2026-12-08T01:41:09Z",
           "step": 16,
           "lines": []
         }
