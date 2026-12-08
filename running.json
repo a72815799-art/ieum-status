@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:10:57Z",
+    "heartbeat": "2026-12-08T01:11:11Z",
     "cards": [
       {
         "no": 26,
@@ -51,16 +51,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: 현황판.html",
-          "kind": "edit",
-          "last": "2026-12-08T01:10:57Z",
-          "step": 25,
+          "activity": "찾기: 현황판\\.html|CONTROL-SIGNAL",
+          "kind": "find",
+          "last": "2026-12-08T01:11:07Z",
+          "step": 28,
           "lines": [
-            "10:07 명령: playwright 연결 후 화면 시험 실행",
-            "10:07 카드 35를 '진행 중'으로 바꿔 올렸고, 지금 PR #18 브랜치의 화면 시험을 직접 돌려 보는 중입니다(브라우저 도구 연결 중).",
-            "10:07 명령: 연결 폴더 만들고 화면 시험 다시 실행",
-            "10:07 17/17 통과. 이제 Codex 자리를 잡고 코드 검토를 부릅니다.",
-            "10:07 명령: Codex 자리 잡기와 결과 폴더 준비",
             "10:08 명령: Codex 1회차 코드 검토 시작",
             "10:08 Codex가 도는 동안 저도 코드를 직접 읽어 봅니다.",
             "10:08 명령: 현황판의 신호 관련 코드 위치 찾기",
@@ -75,7 +70,12 @@
             "10:10 명령: 줄바꿈 방식 확인",
             "10:10 명령: 현황판 코드 세 군데 고치기",
             "10:10 읽기: 현황판.html",
-            "10:10 고치기: 현황판.html"
+            "10:10 고치기: 현황판.html",
+            "10:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\docs\\…",
+            "10:10 고치기: control-signal-ui.test.mjs",
+            "10:10 고치기: control-signal-ui.test.mjs",
+            "10:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\scrip…",
+            "10:11 찾기: 현황판\\.html|CONTROL-SIGNAL"
           ]
         }
       }
