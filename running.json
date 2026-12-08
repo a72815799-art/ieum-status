@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:55:33Z",
+    "heartbeat": "2026-12-08T01:55:39Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings-card33 && powershell -NoProfile -ExecutionPolicy Bypass -File sc…",
           "kind": "run",
-          "last": "2026-12-08T01:55:22Z",
+          "last": "2026-12-08T01:55:38Z",
           "step": 119,
           "lines": [
             "10:48 고치기: stop-guard.test.mjs",
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:55:32Z",
-          "step": 85,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:55:37Z",
+          "step": 86,
           "lines": []
         }
       },
