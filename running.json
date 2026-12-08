@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:58:33Z",
+    "heartbeat": "2026-12-08T01:58:54Z",
     "cards": [
       {
         "no": 33,
@@ -9,15 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3",
+          "activity": "명령: grep -n \"FromHours(3) })) {\" -A3 scripts/test/dev-watch-control.test.mjs scripts/test/*.mjs | h…",
           "kind": "run",
-          "last": "2026-12-08T01:58:32Z",
-          "step": 129,
+          "last": "2026-12-08T01:58:52Z",
+          "step": 132,
           "lines": [
-            "10:49 고치기: dev-watch.tests.ps1",
-            "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
-            "10:49 고치기: dev-watch.tests.ps1",
-            "10:49 명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
             "10:49 명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/$f > /c/projects/_codex…",
             "10:53 명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c dev-watch-sandbox.tests.ps1.txt | grep -v \"^통과 -\" | hea…",
             "10:53 고치기: dev-watch-sandbox.tests.ps1",
@@ -33,7 +29,11 @@
             "10:58 명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag' -B2 -A3 scripts/dev-watch.ps1",
             "10:58 고치기: dev-watch.ps1",
             "10:58 고치기: dev-watch.ps1",
-            "10:58 명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3"
+            "10:58 명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3",
+            "10:58 시험을 더합니다: 이어받기 표시를 못 쓰면 오래된 잠금도 남아 있는지(3시간 규칙에 지워지지 않음), 중단 요청 때 헛깨움 횟수를 비우는지.",
+            "10:58 고치기: dev-watch-sandbox.tests.ps1",
+            "10:58 고치기: dev-watch-sandbox.tests.ps1",
+            "10:58 명령: grep -n \"FromHours(3) })) {\" -A3 scripts/test/dev-watch-control.test.mjs scripts/test/*.mjs | head; for f in dev-watch.tests.ps1 dev-watch-sandbox.te…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:58:28Z",
-          "step": 96,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:58:53Z",
+          "step": 97,
           "lines": []
         }
       },
