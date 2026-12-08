@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:46:53Z",
+    "heartbeat": "2026-12-08T01:47:00Z",
     "cards": [
       {
         "no": 33,
@@ -11,11 +11,9 @@
           "private": false,
           "activity": "고치기: dev-watch.ps1",
           "kind": "edit",
-          "last": "2026-12-08T01:46:52Z",
-          "step": 97,
+          "last": "2026-12-08T01:46:59Z",
+          "step": 99,
           "lines": [
-            "10:43 전부 통과(Node 222/222, PowerShell 32/32, 임시 폴더 실기 16/16). 검토 기록을 남기고 커밋·push 뒤 Codex 2회차를 맡깁니다.",
-            "10:43 쓰기: REVIEW.md",
             "10:43 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…",
             "10:43 쓰기: REVIEW.md",
             "10:43 명령: git add -A scripts docs/카드33 && git status --short && git commit -qm \"카드 33: Codex 1회차 반영 — 원격 신호 읽기, 이어받기 기억, 3시간 규칙 생존 확인, 감시 하나만, 멈춤 방지 범위, 임시 폴더 …",
@@ -33,6 +31,8 @@
             "10:46 명령: sed -n 40,62p scripts/dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
+            "10:46 고치기: dev-watch.ps1",
+            "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1"
           ]
         }
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:46:50Z",
-          "step": 73,
+          "last": "2026-12-08T01:46:58Z",
+          "step": 74,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:46:53Z",
+          "last": "2026-12-08T01:46:59Z",
           "step": 40,
           "lines": []
         }
