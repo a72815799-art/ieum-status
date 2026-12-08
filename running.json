@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:14:17Z",
+    "heartbeat": "2026-12-08T02:14:21Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: mkdir -p /tmp/v33 && (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev…",
           "kind": "run",
-          "last": "2026-12-08T02:13:59Z",
+          "last": "2026-12-08T02:14:21Z",
           "step": 158,
           "lines": [
             "11:09 고치기: 매뉴얼.md",
@@ -71,7 +71,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:14:16Z",
+          "last": "2026-12-08T02:14:21Z",
           "step": 24,
           "lines": []
         }
