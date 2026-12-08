@@ -1,43 +1,8 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:32:19Z",
-    "cards": [
-      {
-        "no": 43,
-        "since": "2026-12-08T06:38:16Z",
-        "live": {
-          "project": "현황판",
-          "private": false,
-          "activity": "명령: 시험 재실행과 현황판 cards.json 반영 확인",
-          "kind": "run",
-          "last": "2026-12-08T08:32:17Z",
-          "step": 332,
-          "lines": [
-            "17:29 명령: 보고·PDF 커밋·push, 문서 폴더에 사본",
-            "17:30 Now updating the work-ledger card: card 43 → done, plus a new card 44.",
-            "17:30 명령: 카드 43 완료·카드 44 추가, 검증 보고 가져오기",
-            "17:30 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
-            "17:30 명령: 카드 43 완료·카드 44 추가, 검증 보고 가져오기",
-            "17:30 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
-            "17:30 The gate is blocking `git checkout -- …`. I'll pull the reports with `git show` instead and run the edit separately.",
-            "17:30 명령: 검증 보고 두 개를 verify 브랜치에서 꺼내 쓰기",
-            "17:30 쓰기: card.py",
-            "17:30 명령: 카드 상태 바꾸는 스크립트 실행",
-            "17:30 명령: 총괄 우체통 끝 형식 보기",
-            "17:31 명령: 총괄에 한 줄, 작업대장·검증 보고 커밋·push",
-            "17:31 Last steps: status report and cleanup.",
-            "17:31 명령: 현황판 완료 보고, 자리·임시 폴더 확인",
-            "17:31 ↳ 오류: Exit code 2 zz-c43-smoke zz-c43-t2",
-            "17:31 명령: 이번 작업 임시 폴더 두 개 지우기",
-            "17:31 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
-            "17:32 I'm leaving the temporary folders in place (they are outside the repositories and contain no personal data).",
-            "17:32 명령: 현황판 DB·중계 방법 찾기",
-            "17:32 명령: 시험 재실행과 현황판 cards.json 반영 확인"
-          ]
-        }
-      }
-    ],
+    "heartbeat": "2026-12-08T08:33:05Z",
+    "cards": [],
     "sessions": [
       {
         "id": "eb243c2d",
@@ -50,24 +15,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:31:11Z",
-          "step": 141,
-          "lines": []
-        }
-      },
-      {
-        "id": "33f6b207",
-        "since": "2026-12-08T07:43:32Z",
-        "alive": false,
-        "work": true,
-        "fmt": 2,
-        "live": {
-          "project": "claude-settings",
-          "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T08:32:11Z",
-          "step": 139,
+          "last": "2026-12-08T08:32:32Z",
+          "step": 142,
           "lines": []
         }
       }
