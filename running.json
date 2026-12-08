@@ -1,21 +1,8 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:20:47Z",
+    "heartbeat": "2026-12-08T01:20:53Z",
     "cards": [
-      {
-        "no": 26,
-        "since": "2026-12-08T01:08:17Z",
-        "live": {
-          "project": "1208 0318",
-          "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:15:11Z",
-          "step": 30,
-          "lines": []
-        }
-      },
       {
         "no": 33,
         "since": "2026-12-08T01:06:14Z",
@@ -24,7 +11,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep…",
           "kind": "run",
-          "last": "2026-12-08T01:20:19Z",
+          "last": "2026-12-08T01:20:49Z",
           "step": 21,
           "lines": [
             "10:06 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(클라우드) | Codex 검토 대기 | **12/08 검증팀(클라우드)' assert s.count(old)…",
@@ -56,9 +43,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: 매뉴얼.md",
-          "kind": "edit",
-          "last": "2026-12-08T01:20:46Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:20:49Z",
           "step": 57,
           "lines": [
             "10:15 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\docs\\…",
