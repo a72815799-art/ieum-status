@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:51:08Z",
+    "heartbeat": "2026-12-08T01:51:14Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPo…",
           "kind": "run",
-          "last": "2026-12-08T01:50:42Z",
+          "last": "2026-12-08T01:51:12Z",
           "step": 116,
           "lines": [
             "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:50:53Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:51:14Z",
           "step": 57,
           "lines": []
         }
