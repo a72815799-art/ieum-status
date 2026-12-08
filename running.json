@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:36:26Z",
+    "heartbeat": "2026-12-08T07:36:38Z",
     "cards": [
       {
         "no": 37,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: 두 폴더에서 번갈아 시험 실행",
           "kind": "run",
-          "last": "2026-12-08T07:36:05Z",
+          "last": "2026-12-08T07:36:37Z",
           "step": 168,
           "lines": [
             "16:25 읽기: session-live.mjs",
