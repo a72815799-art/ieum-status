@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:54:45Z",
+    "heartbeat": "2026-12-08T06:55:05Z",
     "cards": [
       {
         "no": 43,
@@ -11,11 +11,9 @@
           "private": false,
           "activity": "고치기: live.html",
           "kind": "edit",
-          "last": "2026-12-08T06:54:41Z",
-          "step": 52,
+          "last": "2026-12-08T06:55:04Z",
+          "step": 54,
           "lines": [
-            "15:50 명령: node --test scripts/test/install-status-hooks.test.mjs scripts/test/status-hook.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head -20",
-            "15:50 기존 시험이 \"상태 훅만 정확히 깔림\"을 확인하므로, 새 훅은 별도 함수(`installSessionHooks`)로 떼고 `sync-rules.mjs`에서 따로 부르겠습니다.",
             "15:50 고치기: install-status-hooks.mjs",
             "15:51 Now refactor installStatusHooks to share the file logic.",
             "15:51 고치기: install-status-hooks.mjs",
@@ -33,6 +31,8 @@
             "15:54 찾기: live\\.html",
             "15:54 고치기: live.html",
             "15:54 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
+            "15:54 고치기: live.html",
+            "15:54 고치기: live.html",
             "15:54 고치기: live.html"
           ]
         }
