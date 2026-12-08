@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:34:57Z",
+    "heartbeat": "2026-12-08T01:35:08Z",
     "cards": [
       {
         "no": 33,
@@ -9,15 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: f=scripts/test/dev-watch-sandbox.tests.ps1 && head -c3 $f | od -An -tx1 && printf '\\xef\\xbb\\xbf…",
-          "kind": "run",
-          "last": "2026-12-08T01:34:36Z",
-          "step": 67,
+          "activity": "고치기: dev-watch-sandbox.tests.ps1",
+          "kind": "edit",
+          "last": "2026-12-08T01:35:06Z",
+          "step": 70,
           "lines": [
-            "10:31 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
-            "10:31 고치기: dev-watch.ps1",
-            "10:31 고치기: dev-watch.ps1",
-            "10:31 고치기: dev-watch.ps1",
             "10:31 고치기: dev-watch.ps1",
             "10:31 고치기: dev-watch.ps1",
             "10:31 고치기: dev-watch.ps1",
@@ -33,7 +29,11 @@
             "10:33 쓰기: dev-watch-sandbox.tests.ps1",
             "10:33 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #4 this session) First creation of C:\\proj…",
             "10:34 쓰기: dev-watch-sandbox.tests.ps1",
-            "10:34 명령: f=scripts/test/dev-watch-sandbox.tests.ps1 && head -c3 $f | od -An -tx1 && printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f && head -c3 scri…"
+            "10:34 명령: f=scripts/test/dev-watch-sandbox.tests.ps1 && head -c3 $f | od -An -tx1 && printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f && head -c3 scri…",
+            "10:35 시험 장치 쪽 문제입니다(가짜 세션이 8초 만에 끝나 중단 회차 전에 사라짐). 가짜 세션을 40초로 늘립니다.",
+            "10:35 고치기: dev-watch-sandbox.tests.ps1",
+            "10:35 고치기: dev-watch-sandbox.tests.ps1",
+            "10:35 고치기: dev-watch-sandbox.tests.ps1"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:34:55Z",
+          "last": "2026-12-08T01:34:59Z",
           "step": 49,
           "lines": []
         }
