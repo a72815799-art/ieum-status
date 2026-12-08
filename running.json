@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:35:56Z",
+    "heartbeat": "2026-12-08T07:36:11Z",
     "cards": [
       {
         "no": 37,
@@ -9,10 +9,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T07:35:55Z",
-          "step": 31,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T07:36:10Z",
+          "step": 32,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: localReport 도우미와 내 변경 비교",
+          "activity": "명령: 두 폴더에서 번갈아 시험 실행",
           "kind": "run",
-          "last": "2026-12-08T07:35:51Z",
-          "step": 167,
+          "last": "2026-12-08T07:36:05Z",
+          "step": 168,
           "lines": [
-            "16:25 읽기: running-report.mjs",
             "16:25 읽기: session-live.mjs",
             "16:25 고치기: running-report.mjs",
             "16:26 고치기: session-live.mjs",
@@ -46,7 +45,8 @@
             "16:34 명령: 실패한 시험만 다시 실행",
             "16:35 읽기: running-report.test.mjs",
             "16:35 명령: 고치기 전 커밋으로 같은 시험 실행해 비교",
-            "16:35 명령: localReport 도우미와 내 변경 비교"
+            "16:35 명령: localReport 도우미와 내 변경 비교",
+            "16:36 명령: 두 폴더에서 번갈아 시험 실행"
           ]
         }
       }
