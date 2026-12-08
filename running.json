@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:10:23Z",
+    "heartbeat": "2026-12-08T02:10:28Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: cat docs/카드33/실행방법.md | tail -6; ls /c/projects/*/node_modules/playwright 2>/dev/null -d | head…",
           "kind": "run",
-          "last": "2026-12-08T02:10:04Z",
+          "last": "2026-12-08T02:10:27Z",
           "step": 146,
           "lines": [
             "11:02 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -A3 \"AssertionError\" | head -12",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:10:22Z",
+          "last": "2026-12-08T02:10:23Z",
           "step": 8,
           "lines": []
         }
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T02:10:22Z",
-          "step": 127,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:10:27Z",
+          "step": 128,
           "lines": []
         }
       },
@@ -71,7 +71,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:10:22Z",
+          "last": "2026-12-08T02:10:29Z",
           "step": 15,
           "lines": []
         }
