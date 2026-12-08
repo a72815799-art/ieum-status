@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:26:00Z",
+    "heartbeat": "2026-12-08T02:26:05Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
+          "activity": "[하위] 명령: sed -n 1,22p scripts/dev-watch.ps1; grep -n 'csm\\|live-run\\|Start-Process' scripts/dev-wat…",
           "kind": "run",
-          "last": "2026-12-08T02:25:54Z",
-          "step": 167,
+          "last": "2026-12-08T02:26:02Z",
+          "step": 168,
           "lines": [
-            "11:11 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
             "11:11 명령: cat > shot.mjs <<'EOF' import { createRequire } from 'node:module'; const req = createRequire('C:/projects/InvestScope/package.json'); const { chromi…",
             "11:12 PDF에 맑은 고딕이 들어갔습니다(한글 정상). 커밋·push하고 결과물을 문서 폴더에 복사합니다.",
             "11:12 명령: cd /c/projects/claude-settings-card33 && git add -A docs/카드33 && git commit -qm \"카드 33: Codex 4회차 기록(멈춤 조건), 결과물 3종 갱신(최종보고·매뉴얼·PDF·실행방법) Co-Authored…",
@@ -33,7 +32,8 @@
             "11:25 [하위] 명령: node --test --test-concurrency=1 scripts/test/status-report.test.mjs > /tmp/v33/t6.txt 2>&1; grep -aE \"^ℹ (pass|fail)|✖\" /tmp/v33/t6.txt | head …",
             "11:25 [하위] 명령: git diff origin/master...HEAD -- scripts/dev-watch.ps1 scripts/dev-watch-lib.ps1",
             "11:25 [하위] 명령: cat scripts/stop-check.mjs; git diff origin/master...HEAD -- scripts/stop-guard.mjs scripts/install-hooks.mjs scripts/sync-rules.mjs .gitignore",
-            "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1"
+            "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
+            "11:26 [하위] 명령: sed -n 1,22p scripts/dev-watch.ps1; grep -n 'csm\\|live-run\\|Start-Process' scripts/dev-watch.ps1 | head -20; grep -n 'live-run\\|claude' scripts/…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T02:25:59Z",
-          "step": 189,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:26:04Z",
+          "step": 190,
           "lines": []
         }
       },
