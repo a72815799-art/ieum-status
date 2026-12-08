@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:10:51Z",
+    "heartbeat": "2026-12-08T01:10:57Z",
     "cards": [
       {
         "no": 26,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:10:49Z",
+          "last": "2026-12-08T01:10:53Z",
           "step": 17,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^not ok|✖\" | head -20",
           "kind": "run",
-          "last": "2026-12-08T01:10:26Z",
+          "last": "2026-12-08T01:10:55Z",
           "step": 12,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
@@ -51,12 +51,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "읽기: 현황판.html",
-          "kind": "read",
-          "last": "2026-12-08T01:10:50Z",
-          "step": 24,
+          "activity": "고치기: 현황판.html",
+          "kind": "edit",
+          "last": "2026-12-08T01:10:57Z",
+          "step": 25,
           "lines": [
-            "10:07 명령: playwright 설치 위치 찾기",
             "10:07 명령: playwright 연결 후 화면 시험 실행",
             "10:07 카드 35를 '진행 중'으로 바꿔 올렸고, 지금 PR #18 브랜치의 화면 시험을 직접 돌려 보는 중입니다(브라우저 도구 연결 중).",
             "10:07 명령: 연결 폴더 만들고 화면 시험 다시 실행",
@@ -75,7 +74,8 @@
             "10:10 명령: 현황판 코드 세 군데 고치기",
             "10:10 명령: 줄바꿈 방식 확인",
             "10:10 명령: 현황판 코드 세 군데 고치기",
-            "10:10 읽기: 현황판.html"
+            "10:10 읽기: 현황판.html",
+            "10:10 고치기: 현황판.html"
           ]
         }
       }
