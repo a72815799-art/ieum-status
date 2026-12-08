@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:33:29Z",
+    "heartbeat": "2026-12-08T07:33:49Z",
     "cards": [
       {
         "no": 37,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:33:29Z",
-          "step": 25,
+          "last": "2026-12-08T07:33:46Z",
+          "step": 27,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: 실패한 running-report 시험 내용 보기",
           "kind": "run",
-          "last": "2026-12-08T07:33:12Z",
+          "last": "2026-12-08T07:33:42Z",
           "step": 163,
           "lines": [
             "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #12 this session) First edit of C:\\projects…",
