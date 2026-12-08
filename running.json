@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:25:28Z",
+    "heartbeat": "2026-12-08T01:25:36Z",
     "cards": [
       {
         "no": 33,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:25:27Z",
-          "step": 22,
+          "last": "2026-12-08T01:25:35Z",
+          "step": 23,
           "lines": [
-            "10:06 명령: git status -sb | head -3; node scripts/status-report.mjs dev work 검토 claude-settings; cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; git fetch -q origin; git…",
             "10:07 명령: git diff master...origin/claude/33-dev-watch-stop -- scripts/ .gitignore",
             "10:07 읽기: br4nbegxc.txt",
             "10:07 명령: git worktree add -q ../claude-settings-card33 origin/claude/33-dev-watch-stop 2>&1 | tail -2; cd ../claude-settings-card33 && git checkout -q -B clau…",
@@ -33,7 +32,8 @@
             "10:15 명령: mkdir -p /c/projects/_codex-out && mv /c/projects/claude-settings/.codex-out/card33-r1-prompt.txt /c/projects/_codex-out/ && rmdir /c/projects/claude…",
             "10:15 Codex 자리가 비었는지 확인하고, 비었으면 검토를 맡깁니다.",
             "10:15 명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep -c lock); s=$(ls | grep -c '^claude-settings'); [ \"$s…",
-            "10:25 명령: cd /c/projects/claude-settings-card33 && sed -n 1,27p scripts/dev-watch.ps1"
+            "10:25 명령: cd /c/projects/claude-settings-card33 && sed -n 1,27p scripts/dev-watch.ps1",
+            "10:25 명령: grep -n \"running-report\\|results-publish\\|GetFolderPath\\|\\$csm\\|ai-meeting\\|Start-Process\\|schtasks\\|ieum-status\\|git push\" scripts/dev-watch.ps1 | h…"
           ]
         }
       },
@@ -56,13 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 문서 고치고 검토 기록 마감, Codex 자리 반납",
+          "activity": "명령: 마크다운 변환기 찾기",
           "kind": "run",
-          "last": "2026-12-08T01:25:26Z",
-          "step": 62,
+          "last": "2026-12-08T01:25:36Z",
+          "step": 63,
           "lines": [
-            "10:17 명령: 실패한 시험 원인 보기",
-            "10:17 명령: 실패 때 화면 글자 찍어 보기",
             "10:17 명령: 기한 값이 페이지에 들어가는지 확인",
             "10:18 명령: 기한 함수 본문 확인",
             "10:18 Codex 3회차 지적(응답이 끝내 안 오면 단추가 잠김)을 60초 기한으로 고쳤는데, 그 시험이 아직 안 맞아 원인을 찾는 중입니다.",
@@ -80,7 +78,9 @@
             "10:22 명령: 늦은 요청이 쓰지 않게 고치고 시험",
             "10:23 명령: 4회차 기록·커밋 후 5회차 검토",
             "10:25 명령: 실행방법 문서 보기",
-            "10:25 명령: 문서 고치고 검토 기록 마감, Codex 자리 반납"
+            "10:25 명령: 문서 고치고 검토 기록 마감, Codex 자리 반납",
+            "10:25 매뉴얼 PDF도 바뀐 내용으로 다시 만들고 브랜치를 올립니다.",
+            "10:25 명령: 마크다운 변환기 찾기"
           ]
         }
       }
