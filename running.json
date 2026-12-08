@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:42:29Z",
+    "heartbeat": "2026-12-08T01:42:50Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; git status…",
           "kind": "run",
-          "last": "2026-12-08T01:42:14Z",
+          "last": "2026-12-08T01:42:44Z",
           "step": 81,
           "lines": [
             "10:34 쓰기: dev-watch-sandbox.tests.ps1",
