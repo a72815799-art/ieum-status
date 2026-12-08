@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:46:05Z",
+    "heartbeat": "2026-12-08T01:46:10Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings-card33 && grep -n \"function Test-LockDead\" -A22 scripts/dev-watc…",
-          "kind": "run",
-          "last": "2026-12-08T01:46:04Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:46:09Z",
           "step": 89,
           "lines": [
             "10:39 고치기: dev-watch-control.test.mjs",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:46:05Z",
+          "last": "2026-12-08T01:46:09Z",
           "step": 67,
           "lines": []
         }
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-08T01:45:58Z",
-          "step": 34,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-08T01:46:10Z",
+          "step": 37,
           "lines": []
         }
       }
