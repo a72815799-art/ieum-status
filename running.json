@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:51:36Z",
+    "heartbeat": "2026-12-08T07:51:44Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 명령: running-report.mjs 앞부분 읽기",
+          "activity": "[하위] 명령: publicLive·isPrivate 확인",
           "kind": "run",
-          "last": "2026-12-08T07:51:36Z",
-          "step": 216,
+          "last": "2026-12-08T07:51:40Z",
+          "step": 217,
           "lines": [
-            "16:47 명령: 대화 프로세스 찾기 시간 측정",
             "16:47 명령: 제한 시간이 적힌 곳 찾기",
             "16:47 명령: 찾기 제한을 6초로 바꾸고 시험",
             "16:47 명령: 기록·커밋 후 master와 공유 폴더에 반영",
@@ -33,7 +32,8 @@
             "16:50 [하위] 명령: 현재 대화 파일 내용과 claude 프로세스 확인",
             "16:51 [하위] 명령: session-live.mjs 읽기",
             "16:51 [하위] 명령: 최근 대화 id 해시와 대화 파일 이름 대조",
-            "16:51 [하위] 명령: running-report.mjs 앞부분 읽기"
+            "16:51 [하위] 명령: running-report.mjs 앞부분 읽기",
+            "16:51 [하위] 명령: publicLive·isPrivate 확인"
           ]
         }
       }
@@ -47,10 +47,10 @@
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T07:51:30Z",
-          "step": 35,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-08T07:51:42Z",
+          "step": 37,
           "lines": []
         }
       },
@@ -62,12 +62,11 @@
         "live": {
           "project": "card43-2-verify",
           "private": false,
-          "activity": "명령: running-report.mjs 앞부분 읽기",
+          "activity": "명령: publicLive·isPrivate 확인",
           "kind": "run",
-          "last": "2026-12-08T07:51:34Z",
-          "step": 24,
+          "last": "2026-12-08T07:51:38Z",
+          "step": 25,
           "lines": [
-            "16:46 명령: 현황판 저장소 최근 보고 커밋 보기",
             "16:46 명령: 확인용 대화가 올라간 내용 보기",
             "16:47 명령: 대화 프로세스 찾기 시간 측정",
             "16:47 명령: 제한 시간이 적힌 곳 찾기",
@@ -86,7 +85,8 @@
             "16:50 명령: 현재 대화 파일 내용과 claude 프로세스 확인",
             "16:51 명령: session-live.mjs 읽기",
             "16:51 명령: 최근 대화 id 해시와 대화 파일 이름 대조",
-            "16:51 명령: running-report.mjs 앞부분 읽기"
+            "16:51 명령: running-report.mjs 앞부분 읽기",
+            "16:51 명령: publicLive·isPrivate 확인"
           ]
         }
       }
