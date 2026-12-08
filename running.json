@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:03:20Z",
+    "heartbeat": "2026-12-08T08:03:29Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T08:03:19Z",
-          "step": 261,
+          "activity": "명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기",
+          "kind": "run",
+          "last": "2026-12-08T08:03:29Z",
+          "step": 262,
           "lines": [
-            "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인",
             "16:57 [하위] 명령: 시험 대화가 빠진 공개 커밋 시각, 빈 임시 폴더 제거",
             "16:57 [하위] 명령: 16:55 이후 공개 커밋에서 시험 대화 유무",
             "16:59 [하위] 명령: 엉뚱한 훅 입력 실험(임시 폴더)",
@@ -33,7 +32,8 @@
             "17:02 명령: 매뉴얼 알아 둘 것 보강 후 커밋",
             "17:02 This is a privacy path, so I'll get a Codex review. The leak risk is live, though, so the fix goes to master first; review follows right after.",
             "17:02 명령: 검증팀 지적 수정 기록·커밋·master 반영",
-            "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기"
+            "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
+            "17:03 명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기"
           ]
         }
       }
@@ -62,12 +62,13 @@
         "live": {
           "project": "claude-settings",
           "private": false,
-          "activity": "명령: Codex 자리와 지금 대화 파일 상태 보기",
+          "activity": "명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기",
           "kind": "run",
-          "last": "2026-12-08T08:03:15Z",
-          "step": 68,
+          "last": "2026-12-08T08:03:27Z",
+          "step": 69,
           "lines": [
-            "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기"
+            "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
+            "17:03 명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기"
           ]
         }
       }
