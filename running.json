@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:35:20Z",
+    "heartbeat": "2026-12-08T07:35:38Z",
     "cards": [
       {
         "no": 37,
@@ -9,10 +9,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T07:35:15Z",
-          "step": 30,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T07:35:37Z",
+          "step": 31,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "읽기: running-report.test.mjs",
-          "kind": "read",
-          "last": "2026-12-08T07:35:19Z",
-          "step": 165,
+          "activity": "명령: 고치기 전 커밋으로 같은 시험 실행해 비교",
+          "kind": "run",
+          "last": "2026-12-08T07:35:28Z",
+          "step": 166,
           "lines": [
-            "16:24 찾기: running-report\\.mjs|session-live\\.mjs",
             "16:25 명령: 작업트리 상태와 고칠 위치 확인",
             "16:25 읽기: running-report.mjs",
             "16:25 읽기: session-live.mjs",
@@ -46,7 +45,8 @@
             "16:32 2회차 지적 반영 후 시험을 돌리는 중입니다. running-report 하나가 실패해 원인을 봅니다.",
             "16:32 명령: 실패한 running-report 시험 내용 보기",
             "16:34 명령: 실패한 시험만 다시 실행",
-            "16:35 읽기: running-report.test.mjs"
+            "16:35 읽기: running-report.test.mjs",
+            "16:35 명령: 고치기 전 커밋으로 같은 시험 실행해 비교"
           ]
         }
       }
