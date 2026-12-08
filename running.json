@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:09:24Z",
+    "heartbeat": "2026-12-08T02:09:31Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "쓰기: 최종보고.md",
-          "kind": "edit",
-          "last": "2026-12-08T02:09:22Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:09:25Z",
           "step": 143,
           "lines": [
             "10:58 명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3",
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T02:09:17Z",
-          "step": 119,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-08T02:09:29Z",
+          "step": 123,
           "lines": []
         }
       },
@@ -71,8 +71,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:09:20Z",
-          "step": 10,
+          "last": "2026-12-08T02:09:29Z",
+          "step": 11,
           "lines": []
         }
       }
