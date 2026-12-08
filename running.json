@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:11:53Z",
+    "heartbeat": "2026-12-08T01:11:59Z",
     "cards": [
       {
         "no": 26,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:11:51Z",
-          "step": 19,
+          "last": "2026-12-08T01:11:58Z",
+          "step": 20,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^not ok|✖\" | head -20",
           "kind": "run",
-          "last": "2026-12-08T01:11:25Z",
+          "last": "2026-12-08T01:11:55Z",
           "step": 12,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
@@ -51,12 +51,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 전체 시험 다시 실행",
-          "kind": "run",
-          "last": "2026-12-08T01:11:52Z",
+          "activity": "21/21 통과. 검토 기록을 쓰고 커밋한 뒤 2회차를 부릅니다.",
+          "kind": "say",
+          "last": "2026-12-08T01:11:54Z",
           "step": 32,
           "lines": [
-            "10:08 명령: PC 감시의 control.json 읽기와 Codex 진행 확인",
             "10:08 명령: Codex 결과 파일 기다리기(최대 9분)",
             "10:09 명령: Codex 1회차 결과 읽기",
             "10:09 명령: 시험 코드 구조 확인",
@@ -75,7 +74,8 @@
             "10:11 고치기: control-signal-ui.test.mjs",
             "10:11 Now add UI tests for the two new paths and a unit test for isError.",
             "10:11 명령: 새 경우 시험 추가",
-            "10:11 명령: 전체 시험 다시 실행"
+            "10:11 명령: 전체 시험 다시 실행",
+            "10:11 21/21 통과. 검토 기록을 쓰고 커밋한 뒤 2회차를 부릅니다."
           ]
         }
       }
