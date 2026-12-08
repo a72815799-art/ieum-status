@@ -88,7 +88,7 @@ function agoText(iso) {
 //   activity는 자유 문장(진행 글 첫 줄 등)일 수 있어 묵은 기록에는 종류(kind) 이름만 쓴다(Codex 43-1 1회차 1번)
 const KIND_PAST = { start: '세션 시작', think: '생각 정리', run: '명령 실행', read: '파일 읽기', edit: '파일 고치기', find: '찾기',
   agent: '하위 세션 실행', web: '웹 확인', plan: '할 일 정리', tool: '도구 쓰기', say: '진행 글 쓰기', error: '오류 처리', done: '끝남' };
-const pastOf = (live) => KIND_PAST[live?.kind] ?? '알 수 없음(자세한 것은 아래 진행 글)';
+const pastOf = (live) => KIND_PAST[live?.kind] ?? '알 수 없음';
 function hhmm(iso) {
   const t = Date.parse(iso); if (!Number.isFinite(t)) return '시각 없음';
   return new Date(t).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit', hour12: false });
