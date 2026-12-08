@@ -1,8 +1,22 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:36:57Z",
-    "cards": [],
+    "heartbeat": "2026-12-08T08:37:03Z",
+    "cards": [
+      {
+        "no": 44,
+        "since": "2026-12-08T08:37:01Z",
+        "live": {
+          "project": "현황판",
+          "private": true,
+          "activity": "세션 시작",
+          "kind": "start",
+          "last": "2026-12-08T08:37:02Z",
+          "step": 0,
+          "lines": []
+        }
+      }
+    ],
     "sessions": [
       {
         "id": "eb243c2d",
