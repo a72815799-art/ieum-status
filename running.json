@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:43:20Z",
+    "heartbeat": "2026-12-08T04:43:30Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mj…",
+          "activity": "명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 2회차 — 판정: 수정 필요 (실제 문제 2개, 고침) - 1 (요구사항 누락) 묵은 카드의 펼…",
           "kind": "run",
-          "last": "2026-12-08T04:43:19Z",
-          "step": 94,
+          "last": "2026-12-08T04:43:28Z",
+          "step": 95,
           "lines": [
-            "13:41 명령: node .codex-runs/c43-patch.cjs scripts/test/live-html.test.mjs && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-…",
             "13:41 24개 통과. 검토 기록을 남기고 커밋한 뒤 Codex 2회차를 맡깁니다.",
             "13:41 명령: tail -5 scripts/REVIEW-live.md | cut -c1-200",
             "13:41 명령: cat >> scripts/REVIEW-live.md <<'EOF' ## 카드 43-1 (12/08) — 묵은 기록을 \"지금:\"으로 보이지 않게 구현: 개발실(PC, Claude Opus 5.5). 검토: Codex. 바뀐 파일: ieum-status `live.ht…",
@@ -33,7 +32,8 @@
             "13:42 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-r2-out.md ]; do sleep 10; done; cat /c/projects/claude-settings/.codex-runs/c43-r2-out.md",
             "13:43 고치기: live.html",
             "13:43 고치기: live-html.test.mjs",
-            "13:43 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\""
+            "13:43 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\"",
+            "13:43 명령: cat >> scripts/REVIEW-live.md <<'EOF' ### 2회차 — 판정: 수정 필요 (실제 문제 2개, 고침) - 1 (요구사항 누락) 묵은 카드의 펼친 진행 글 원문에 '지금:'·현재형 문장이 남을 수 있음 → 묵은 카드는 진행 글 제목을 \"마지…"
           ]
         }
       }
