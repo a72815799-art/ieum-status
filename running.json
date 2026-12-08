@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:24:29Z",
+    "heartbeat": "2026-12-08T04:24:39Z",
     "cards": [
       {
         "no": 43,
@@ -9,10 +9,10 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "Now the fix in `live.html`.",
-          "kind": "say",
-          "last": "2026-12-08T04:24:28Z",
-          "step": 11,
+          "activity": "고치기: live.html",
+          "kind": "edit",
+          "last": "2026-12-08T04:24:39Z",
+          "step": 14,
           "lines": [
             "13:23 세션 시작 (모델 claude-opus-5-5)",
             "13:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"43\" 전달메모/작업대장.md | head -20",
@@ -29,7 +29,11 @@
             "13:24 명령: cd /c/projects/claude-settings && grep -n \"중'\" scripts/live-format.mjs | head -30; sed -n 80,218p scripts/test/live-html.test.mjs | grep -n \"^test(\"",
             "13:24 기존 시험을 먼저 돌려 기준선을 확인합니다.",
             "13:24 명령: node --test scripts/test/live-html.test.mjs 2>&1 | tail -8",
-            "13:24 Now the fix in `live.html`."
+            "13:24 Now the fix in `live.html`.",
+            "13:24 고치기: live.html",
+            "13:24 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\ieum-status\\live.html, p…",
+            "13:24 고치기: live.html",
+            "13:24 고치기: live.html"
           ]
         }
       }
