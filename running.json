@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:43:10Z",
+    "heartbeat": "2026-12-08T04:43:20Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-08T04:43:09Z",
-          "step": 92,
+          "activity": "명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mj…",
+          "kind": "run",
+          "last": "2026-12-08T04:43:19Z",
+          "step": 94,
           "lines": [
-            "13:41 줄바꿈(CRLF) 차이입니다. 스크립트에서 맞춥니다.",
-            "13:41 고치기: c43-patch.cjs",
             "13:41 명령: node .codex-runs/c43-patch.cjs scripts/test/live-html.test.mjs && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-…",
             "13:41 24개 통과. 검토 기록을 남기고 커밋한 뒤 Codex 2회차를 맡깁니다.",
             "13:41 명령: tail -5 scripts/REVIEW-live.md | cut -c1-200",
@@ -33,7 +31,9 @@
             "13:42 ↳ 오류: <tool_use_error>Blocked: sleep 240 followed by: ls -la /c/projects/claude-settings/.codex-runs/c43-…",
             "13:42 Codex 결과 알림을 기다립니다.",
             "13:42 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-r2-out.md ]; do sleep 10; done; cat /c/projects/claude-settings/.codex-runs/c43-r2-out.md",
-            "13:43 고치기: live.html"
+            "13:43 고치기: live.html",
+            "13:43 고치기: live-html.test.mjs",
+            "13:43 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\""
           ]
         }
       }
