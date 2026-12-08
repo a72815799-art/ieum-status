@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:11:17Z",
+    "heartbeat": "2026-12-08T01:11:23Z",
     "cards": [
       {
         "no": 26,
@@ -51,12 +51,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: control-signal-ui.test.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T01:11:16Z",
+          "activity": "Now add UI tests for the two new paths and a unit test for isError.",
+          "kind": "say",
+          "last": "2026-12-08T01:11:21Z",
           "step": 30,
           "lines": [
-            "10:08 명령: 현황판의 신호 관련 코드 위치 찾기",
             "10:08 명령: 신호 코드 본문과 PC 감시 읽는 쪽 확인",
             "10:08 ↳ 오류: Exit code 128 내가 다시 컴퓨터 켜서 시작 버튼 누르면 개발이나 작업 시작 할 수 있도록 만들어.\" 누르면 db의 control/dev 한 줄이 바뀐다(화면 표시용).…",
             "10:08 명령: PC 감시의 control.json 읽기와 Codex 진행 확인",
@@ -75,7 +74,8 @@
             "10:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\scrip…",
             "10:11 찾기: 현황판\\.html|CONTROL-SIGNAL",
             "10:11 고치기: 현황판.html",
-            "10:11 고치기: control-signal-ui.test.mjs"
+            "10:11 고치기: control-signal-ui.test.mjs",
+            "10:11 Now add UI tests for the two new paths and a unit test for isError."
           ]
         }
       }
