@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:08:04Z",
+    "heartbeat": "2026-12-08T08:08:10Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: 4회차 기록·커밋·master 반영, 자리 확인",
           "kind": "run",
-          "last": "2026-12-08T08:08:03Z",
+          "last": "2026-12-08T08:08:10Z",
           "step": 280,
           "lines": [
             "17:03 명령: 매뉴얼 올리고 PDF 만드는 방법 찾기",
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:08:00Z",
-          "step": 91,
+          "last": "2026-12-08T08:08:09Z",
+          "step": 93,
           "lines": []
         }
       },
