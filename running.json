@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:49:01Z",
+    "heartbeat": "2026-12-08T06:49:34Z",
     "cards": [
       {
         "no": 43,
@@ -9,15 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node - <<'EOF' const fs=require('fs');const f='scripts/live-run.mjs';let t=fs.readFileSync(f,'u…",
+          "activity": "명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80…",
           "kind": "run",
-          "last": "2026-12-08T06:48:58Z",
-          "step": 31,
+          "last": "2026-12-08T06:49:33Z",
+          "step": 34,
           "lines": [
-            "15:42 쓰기: session-live.mjs",
-            "15:43 진행 글 종류에 '다음 말 기다림'(wait)을 더하고, running-report에 대화 읽기·죽은 잠금 청소를 넣습니다.",
-            "15:43 명령: node -e ' const fs=require(\"fs\");const f=\"scripts/live-format.mjs\";let t=fs.readFileSync(f,\"utf8\"); t=t.replace(\" error: \\x27오류 처리 중\\x27,\\n\",\" error:…",
-            "15:43 고치기: live-format.mjs",
             "15:43 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "15:43 찾기: live-format",
             "15:43 고치기: live-format.mjs",
@@ -33,7 +29,11 @@
             "15:48 명령: node --test scripts/test/running-report.test.mjs scripts/test/live-format.test.mjs scripts/test/live-run.test.mjs > /tmp/t.out 2>&1; echo exit $?; gr…",
             "15:48 명령: tail -10 /tmp/t.out",
             "15:48 찾기: live-run",
-            "15:48 명령: node - <<'EOF' const fs=require('fs');const f='scripts/live-run.mjs';let t=fs.readFileSync(f,'utf8'); const rep=(a,b)=>{if(!t.includes(a))throw new E…"
+            "15:48 명령: node - <<'EOF' const fs=require('fs');const f='scripts/live-run.mjs';let t=fs.readFileSync(f,'utf8'); const rep=(a,b)=>{if(!t.includes(a))throw new E…",
+            "15:49 CRLF 줄바꿈 때문인 듯합니다. Edit 도구로 고칩니다.",
+            "15:49 고치기: live-run.mjs",
+            "15:49 고치기: live-run.mjs",
+            "15:49 명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80,100p scripts/sync-rules.mjs"
           ]
         }
       }
