@@ -1,21 +1,8 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:38:22Z",
+    "heartbeat": "2026-12-08T07:38:27Z",
     "cards": [
-      {
-        "no": 37,
-        "since": "2026-12-08T07:23:18Z",
-        "live": {
-          "project": "psych-report",
-          "private": true,
-          "activity": "끝남",
-          "kind": "done",
-          "last": "2026-12-08T07:38:21Z",
-          "step": 40,
-          "lines": []
-        }
-      },
       {
         "no": 43,
         "since": "2026-12-08T06:38:16Z",
