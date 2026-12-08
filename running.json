@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:23:36Z",
+    "heartbeat": "2026-12-08T01:23:46Z",
     "cards": [
       {
         "no": 33,
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:23:33Z",
-          "step": 3,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:23:42Z",
+          "step": 5,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": false,
           "activity": "명령: 4회차 기록·커밋 후 5회차 검토",
           "kind": "run",
-          "last": "2026-12-08T01:23:16Z",
+          "last": "2026-12-08T01:23:43Z",
           "step": 60,
           "lines": [
             "10:16 명령: 60초 기한 넣기",
