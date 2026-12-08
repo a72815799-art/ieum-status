@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:49:33Z",
+    "heartbeat": "2026-12-08T01:50:07Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
+          "activity": "명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPo…",
           "kind": "run",
-          "last": "2026-12-08T01:49:29Z",
-          "step": 115,
+          "last": "2026-12-08T01:49:46Z",
+          "step": 116,
           "lines": [
-            "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
             "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
             "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
             "10:47 고치기: stop-guard.mjs",
@@ -33,7 +32,8 @@
             "10:49 고치기: dev-watch.tests.ps1",
             "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
             "10:49 고치기: dev-watch.tests.ps1",
-            "10:49 명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1"
+            "10:49 명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
+            "10:49 명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/$f > /c/projects/_codex…"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:49:09Z",
+          "last": "2026-12-08T01:49:39Z",
           "step": 82,
           "lines": []
         }
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:49:26Z",
+          "last": "2026-12-08T01:49:53Z",
           "step": 57,
           "lines": []
         }
