@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:49:54Z",
+    "heartbeat": "2026-12-08T04:50:28Z",
     "cards": [
       {
         "no": 43,
@@ -9,15 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "읽기: 매뉴얼.pdf",
-          "kind": "read",
-          "last": "2026-12-08T04:49:53Z",
-          "step": 176,
+          "activity": "명령: cd /c/projects/claude-settings && git add \"docs/verify/검증보고_카드43-1_PC.md\" && git commit -qm \"검증…",
+          "kind": "run",
+          "last": "2026-12-08T04:50:27Z",
+          "step": 178,
           "lines": [
-            "13:48 ↳ 오류: <tool_use_error>Blocked: sleep 50 followed by: curl -s \"https://a72815799-art.github.io/ieum-status…",
-            "13:48 명령: for i in $(seq 1 20); do n=$(curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\"); [ \"$n\" -gt 0 ] …",
-            "13:48 공개 주소에 반영됨. 검증팀 결과를 기다립니다.",
-            "13:48 명령: until [ -f \"/c/projects/claude-settings/docs/verify/검증보고_카드43-1_PC.md\" ]; do sleep 15; done; head -5 \"/c/projects/claude-settings/docs/verify/검증보고_카드…",
             "13:48 [하위] 쓰기: 검증보고_카드43-1_PC.md",
             "13:48 명령: sleep 1; wc -l \"/c/projects/claude-settings/docs/verify/검증보고_카드43-1_PC.md\"",
             "13:48 [하위] **판정: 합격.** 시험은 24개 중 24개 통과했습니다. 화면을 직접 띄워 본 4가지 장면에서 기준 ①~④가 모두 맞았습니다.",
@@ -33,7 +29,11 @@
             "13:49 도구: browser_run_code_unsafe",
             "13:49 명령: ls -la /c/projects/ieum-status-dev/docs/매뉴얼.pdf; cd /c/projects/ieum-status-dev && git add live.html docs && git commit -qm \"카드 43-1 마무리: 모르는 종류 문구, …",
             "13:49 명령: pdffonts /c/projects/ieum-status-dev/docs/매뉴얼.pdf 2>&1 | head -6; PowerShell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 8745 -State Listen …",
-            "13:49 읽기: 매뉴얼.pdf"
+            "13:49 읽기: 매뉴얼.pdf",
+            "13:49 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
+            "13:49 명령: grep -a -o \"/BaseFont */[A-Za-z+-]*\" /c/projects/ieum-status-dev/docs/매뉴얼.pdf | sort -u | head",
+            "13:49 Korean fonts are embedded. Committing the verification report and updating card 43.",
+            "13:50 명령: cd /c/projects/claude-settings && git add \"docs/verify/검증보고_카드43-1_PC.md\" && git commit -qm \"검증보고: 카드 43-1 합격(검증팀 PC) Co-Authored-By: Claude Opus 5.5…"
           ]
         }
       }
