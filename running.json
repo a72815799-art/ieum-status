@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:36:38Z",
+    "heartbeat": "2026-12-08T07:36:49Z",
     "cards": [
       {
         "no": 37,
@@ -9,10 +9,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T07:36:19Z",
-          "step": 32,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T07:36:45Z",
+          "step": 33,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 두 폴더에서 번갈아 시험 실행",
+          "activity": "명령: Codex 2회차 결과 다시 읽기",
           "kind": "run",
-          "last": "2026-12-08T07:36:37Z",
-          "step": 168,
+          "last": "2026-12-08T07:36:46Z",
+          "step": 170,
           "lines": [
-            "16:25 읽기: session-live.mjs",
-            "16:25 고치기: running-report.mjs",
-            "16:26 고치기: session-live.mjs",
             "16:26 고치기: session-live.mjs",
             "16:26 명령: liveCards와 tableAlive 본문 보기",
             "16:27 Now add tests.",
@@ -46,7 +43,10 @@
             "16:35 읽기: running-report.test.mjs",
             "16:35 명령: 고치기 전 커밋으로 같은 시험 실행해 비교",
             "16:35 명령: localReport 도우미와 내 변경 비교",
-            "16:36 명령: 두 폴더에서 번갈아 시험 실행"
+            "16:36 명령: 두 폴더에서 번갈아 시험 실행",
+            "16:36 실패는 PC 부하 때문에 흔들린 것이었습니다(다시 돌리니 통과). 검토 기록을 적고 커밋합니다.",
+            "16:36 명령: 임시 작업트리 정리, 검토 기록 끝부분 보기",
+            "16:36 명령: Codex 2회차 결과 다시 읽기"
           ]
         }
       }
