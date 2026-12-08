@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:26:50Z",
+    "heartbeat": "2026-12-08T04:27:01Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T04:26:50Z",
-          "step": 37,
+          "activity": "명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mj…",
+          "kind": "run",
+          "last": "2026-12-08T04:26:57Z",
+          "step": 40,
           "lines": [
-            "13:25 읽기: live.html",
-            "13:25 읽기: live.html",
-            "13:25 고치기: live.html",
             "13:25 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\ieum-status-dev\\live.htm…",
             "13:25 고치기: live.html",
             "13:25 고치기: live.html",
@@ -33,7 +30,10 @@
             "13:26 고치기: live-html.test.mjs",
             "13:26 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "13:26 고치기: live.html",
-            "13:26 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…"
+            "13:26 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…",
+            "13:26 찾기: live\\.html",
+            "13:26 고치기: live-html.test.mjs",
+            "13:26 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\"; node --test scrip…"
           ]
         }
       }
