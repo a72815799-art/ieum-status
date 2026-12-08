@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:09:25Z",
+    "heartbeat": "2026-12-08T07:09:35Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "시험 전부 통과(관련 9개 파일). 커밋하고 Codex 코드 검토 1회차를 맡깁니다.",
-          "kind": "say",
-          "last": "2026-12-08T07:09:20Z",
-          "step": 108,
+          "activity": "명령: cat > scripts/REVIEW-43-2.md <<'EOF' # 카드 43-2 검토 기록 ## 시험 작성 (Codex, 12/08 16:03~16:07) - Code…",
+          "kind": "run",
+          "last": "2026-12-08T07:09:30Z",
+          "step": 109,
           "lines": [
-            "16:04 도구: browser_take_screenshot",
             "16:04 화면 확인 중입니다(가짜 자료로 \"손으로 연 대화\"가 현황판에 어떻게 보이는지 캡처). Codex는 그동안 시험을 쓰고 있습니다.",
             "16:04 읽기: c43-pc.png",
             "16:04 명령: cat /c/projects/.playwright-mcp/console-2026-12-08T07-04-01-158Z.log | head -5",
@@ -33,7 +32,8 @@
             "16:08 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-card43/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\"; for f in runn…",
             "16:09 고치기: live-html.test.mjs",
             "16:09 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-card43/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\"",
-            "16:09 시험 전부 통과(관련 9개 파일). 커밋하고 Codex 코드 검토 1회차를 맡깁니다."
+            "16:09 시험 전부 통과(관련 9개 파일). 커밋하고 Codex 코드 검토 1회차를 맡깁니다.",
+            "16:09 명령: cat > scripts/REVIEW-43-2.md <<'EOF' # 카드 43-2 검토 기록 ## 시험 작성 (Codex, 12/08 16:03~16:07) - Codex가 시험 21건 작성(session-live.test.mjs, running-report-ses…"
           ]
         }
       }
