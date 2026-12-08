@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:08:21Z",
+    "heartbeat": "2026-12-08T02:08:33Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: until [ -s /c/projects/_codex-out/card33-r4.md ]; do sleep 15; done; cat /c/projects/_codex-out…",
-          "kind": "run",
-          "last": "2026-12-08T02:07:57Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:08:32Z",
           "step": 141,
           "lines": [
             "10:58 고치기: dev-watch-lib.ps1",
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "세션 시작",
-          "kind": "start",
-          "last": "2026-12-08T02:08:21Z",
-          "step": 0,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:08:31Z",
+          "step": 2,
           "lines": []
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T02:07:59Z",
-          "step": 114,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T02:08:28Z",
+          "step": 115,
           "lines": []
         }
       },
@@ -69,10 +69,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "세션 시작",
-          "kind": "start",
-          "last": "2026-12-08T02:08:21Z",
-          "step": 0,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:08:31Z",
+          "step": 2,
           "lines": []
         }
       }
