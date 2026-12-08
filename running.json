@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:48:40Z",
+    "heartbeat": "2026-12-08T01:48:53Z",
     "cards": [
       {
         "no": 33,
@@ -11,13 +11,9 @@
           "private": false,
           "activity": "고치기: dev-watch-sandbox.tests.ps1",
           "kind": "edit",
-          "last": "2026-12-08T01:48:37Z",
-          "step": 108,
+          "last": "2026-12-08T01:48:52Z",
+          "step": 112,
           "lines": [
-            "10:46 고치기: dev-watch-lib.ps1",
-            "10:46 명령: grep -n \"boot = \\|\\$alive = \\|^\\$boot\\|LiveLocks\\|resume\\|deadIds += \\|Remove-Item \\$lf.FullName\\|& claude -p\" scripts/dev-watch.ps1",
-            "10:46 명령: sed -n 40,62p scripts/dev-watch.ps1",
-            "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
@@ -33,6 +29,10 @@
             "10:48 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] An earlier edit to C:\\projects\\claude-settings-card…",
             "10:48 고치기: stop-guard.test.mjs",
             "10:48 고치기: stop-guard.test.mjs",
+            "10:48 고치기: dev-watch-sandbox.tests.ps1",
+            "10:48 고치기: dev-watch-sandbox.tests.ps1",
+            "10:48 고치기: dev-watch-sandbox.tests.ps1",
+            "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:48 고치기: dev-watch-sandbox.tests.ps1"
           ]
         }
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:48:37Z",
+          "last": "2026-12-08T01:48:42Z",
           "step": 82,
           "lines": []
         }
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T01:48:37Z",
-          "step": 53,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:48:47Z",
+          "step": 54,
           "lines": []
         }
       }
