@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:46:40Z",
+    "heartbeat": "2026-12-08T01:46:46Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -n 40,62p scripts/dev-watch.ps1",
-          "kind": "run",
-          "last": "2026-12-08T01:46:35Z",
-          "step": 94,
+          "activity": "고치기: dev-watch.ps1",
+          "kind": "edit",
+          "last": "2026-12-08T01:46:44Z",
+          "step": 95,
           "lines": [
-            "10:41 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|AssertionError\" | head -10",
             "10:41 고치기: dev-watch-control.test.mjs",
             "10:41 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; git status --short",
             "10:43 전부 통과(Node 222/222, PowerShell 32/32, 임시 폴더 실기 16/16). 검토 기록을 남기고 커밋·push 뒤 Codex 2회차를 맡깁니다.",
@@ -33,7 +32,8 @@
             "10:46 고치기: dev-watch-lib.ps1",
             "10:46 고치기: dev-watch-lib.ps1",
             "10:46 명령: grep -n \"boot = \\|\\$alive = \\|^\\$boot\\|LiveLocks\\|resume\\|deadIds += \\|Remove-Item \\$lf.FullName\\|& claude -p\" scripts/dev-watch.ps1",
-            "10:46 명령: sed -n 40,62p scripts/dev-watch.ps1"
+            "10:46 명령: sed -n 40,62p scripts/dev-watch.ps1",
+            "10:46 고치기: dev-watch.ps1"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T01:46:34Z",
-          "step": 71,
+          "last": "2026-12-08T01:46:46Z",
+          "step": 72,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:46:37Z",
+          "last": "2026-12-08T01:46:45Z",
           "step": 40,
           "lines": []
         }
