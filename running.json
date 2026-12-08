@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:41:43Z",
+    "heartbeat": "2026-12-08T06:41:50Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node scripts/status-report.mjs dev work 구현 현황판 >/dev/null 2>&1; sed -n 1,60p scripts/test/runni…",
-          "kind": "run",
-          "last": "2026-12-08T06:41:42Z",
+          "activity": "이제 훅 본체 `session-live.mjs`를 씁니다.",
+          "kind": "say",
+          "last": "2026-12-08T06:41:45Z",
           "step": 14,
           "lines": [
-            "15:38 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3 && grep -n \"43\" 전달메모/작업대장.md | head -20",
             "15:38 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…",
             "15:38 명령: cd /c/projects/claude-settings && git pull --rebase 2>&1 | tail -3 && grep -n \"43\" 전달메모/작업대장.md | head -20",
             "15:38 명령: grep -n \"^| 43 |\" 전달메모/작업대장.md; sed -n '1,32p' 전달메모/작업대장.md | cut -c1-300",
@@ -33,7 +32,8 @@
             "15:40 명령: cd /c/projects && ls -d ieum-status*; cd ieum-status && git status -sb | head -3; grep -n \"running\\|live\\.\\|\\.cards\\|no === 0\\|no:\" live.html | head …",
             "15:40 명령: sed -n 60,324p live.html; cd ../ieum-status-dev && git status -sb | head -2; git log --oneline -3",
             "15:41 명령: cd /c/projects/claude-settings && cat > /tmp/anc.mjs <<'EOF' import { spawnSync } from 'node:child_process'; const t=Date.now(); const r = spawnSync(…",
-            "15:41 명령: node scripts/status-report.mjs dev work 구현 현황판 >/dev/null 2>&1; sed -n 1,60p scripts/test/running-report.test.mjs; grep -n \"status-hooks\\|installStat…"
+            "15:41 명령: node scripts/status-report.mjs dev work 구현 현황판 >/dev/null 2>&1; sed -n 1,60p scripts/test/running-report.test.mjs; grep -n \"status-hooks\\|installStat…",
+            "15:41 이제 훅 본체 `session-live.mjs`를 씁니다."
           ]
         }
       }
