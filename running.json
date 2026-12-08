@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:37:39Z",
+    "heartbeat": "2026-12-08T04:37:50Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T04:37:39Z",
-          "step": 52,
+          "activity": "명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"live.html: 묵은 기록을 '지금:'으…",
+          "kind": "run",
+          "last": "2026-12-08T04:37:48Z",
+          "step": 53,
           "lines": [
-            "13:26 고치기: live.html",
-            "13:26 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…",
             "13:26 찾기: live\\.html",
             "13:26 고치기: live-html.test.mjs",
             "13:26 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\"; node --test scrip…",
@@ -33,7 +31,9 @@
             "13:31 화면 정상. 전체 시험에서 1개 실패한 것이 이번 변경과 관계있는지 확인합니다.",
             "13:31 명령: timeout 300 node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# Subtest|✖\" | head; git stash -q && timeout 300 node --test scripts/test/ 2>&1 | grep…",
             "13:35 변경 전에도 실패 1개 — 원래 있던 것입니다. 어떤 시험인지만 확인합니다.",
-            "13:35 명령: timeout 300 node --test --test-reporter=tap scripts/test/ 2>&1 | grep -E \"^\\s*not ok\" | head"
+            "13:35 명령: timeout 300 node --test --test-reporter=tap scripts/test/ 2>&1 | grep -E \"^\\s*not ok\" | head",
+            "13:37 관계없는 기존 실패(상태 보고 push 충돌 재시도 시험)입니다. 커밋하고 올립니다.",
+            "13:37 명령: cd /c/projects/ieum-status-dev && git add live.html && git commit -qm \"live.html: 묵은 기록을 '지금:'으로 보이지 않게(카드 43-1) PC 신호나 카드 움직임이 20분 넘게 묵으면 '마지막으로 하던 …"
           ]
         }
       }
