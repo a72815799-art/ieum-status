@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:25:55Z",
+    "heartbeat": "2026-12-08T07:27:41Z",
     "cards": [
       {
         "no": 37,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:25:33Z",
-          "step": 10,
+          "last": "2026-12-08T07:27:36Z",
+          "step": 11,
           "lines": []
         }
       },
@@ -22,16 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: running-report.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T07:25:48Z",
-          "step": 153,
+          "activity": "명령: 2회차 시험 3건 추가 후 관련 시험 실행",
+          "kind": "run",
+          "last": "2026-12-08T07:27:31Z",
+          "step": 157,
           "lines": [
-            "16:20 명령: cd /c/projects/ieum-status-card43 && git show --stat f137b3c | cat; ls docs docs/progress 2>/dev/null; ls \"/c/Users/~/Documents/이음랩/\" 2>/dev/null | h…",
-            "16:21 명령: cat docs/매뉴얼.md | head -80; echo ======; head -30 docs/progress/최종보고.md; ls \"/c/Users/~/Documents/이음랩/ieum-status\"",
-            "16:21 결과물 자리는 ieum-status `docs/`(매뉴얼·최종보고)와 문서\\이음랩\\ieum-status입니다. 매뉴얼에 43-2 장을 먼저 더합니다.",
-            "16:21 명령: cat >> docs/매뉴얼.md <<'EOF' --- # 손으로 연 대화도 보이게 — 보는 법 (2026-12-08, 작업대장 카드 43-2) ## 한 줄 요약 성화가 `C:\\projects`(또는 그 안의 프로젝트 폴더)에서 **직접 연 Claude 대화도** 시…",
-            "16:21 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-rev2-out.md ]; do sleep 20; done; cat /c/projects/claude-settings/.codex-runs/c43-rev2-out.md",
             "16:23 명령: cd /c/projects/claude-settings-card43 && grep -n \"process.argv.includes('--exit-code')\\|let r = 'failed';\\|try { r = report(); }\" scripts/running-rep…",
             "16:23 고치기: running-report.mjs",
             "16:23 고치기: running-report.mjs",
@@ -46,7 +41,12 @@
             "16:25 명령: 작업트리 상태와 고칠 위치 확인",
             "16:25 읽기: running-report.mjs",
             "16:25 읽기: session-live.mjs",
-            "16:25 고치기: running-report.mjs"
+            "16:25 고치기: running-report.mjs",
+            "16:26 고치기: session-live.mjs",
+            "16:26 고치기: session-live.mjs",
+            "16:26 명령: liveCards와 tableAlive 본문 보기",
+            "16:27 Now add tests.",
+            "16:27 명령: 2회차 시험 3건 추가 후 관련 시험 실행"
           ]
         }
       }
