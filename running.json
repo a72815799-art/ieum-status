@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:35:30Z",
+    "heartbeat": "2026-12-08T01:35:38Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -Executi…",
           "kind": "run",
-          "last": "2026-12-08T01:35:29Z",
+          "last": "2026-12-08T01:35:36Z",
           "step": 71,
           "lines": [
             "10:31 고치기: dev-watch.ps1",
