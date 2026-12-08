@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:35:08Z",
+    "heartbeat": "2026-12-08T01:35:30Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch-sandbox.tests.ps1",
-          "kind": "edit",
-          "last": "2026-12-08T01:35:06Z",
-          "step": 70,
+          "activity": "명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -Executi…",
+          "kind": "run",
+          "last": "2026-12-08T01:35:29Z",
+          "step": 71,
           "lines": [
-            "10:31 고치기: dev-watch.ps1",
             "10:31 고치기: dev-watch.ps1",
             "10:31 고치기: dev-watch.ps1",
             "10:32 고치기: dev-watch.ps1",
@@ -33,7 +32,8 @@
             "10:35 시험 장치 쪽 문제입니다(가짜 세션이 8초 만에 끝나 중단 회차 전에 사라짐). 가짜 세션을 40초로 늘립니다.",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
-            "10:35 고치기: dev-watch-sandbox.tests.ps1"
+            "10:35 고치기: dev-watch-sandbox.tests.ps1",
+            "10:35 명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.t…"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:34:59Z",
+          "last": "2026-12-08T01:35:26Z",
           "step": 49,
           "lines": []
         }
