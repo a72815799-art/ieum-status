@@ -1,19 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T22:48:37Z",
+  "generatedAt": "2026-12-08T00:01:26Z",
   "source": {
-    "commit": "ef6fde117837d8a9367640ac21b202c7e0385de8",
-    "committedAt": "2026-12-07T22:48:18Z"
+    "commit": "6da9cdd347ee83837288583dc3ac012150f7f962",
+    "committedAt": "2026-12-08T00:01:13Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
     {
       "no": 1,
       "text": "도구 승인: 규칙 지킴이 0.3(ieum-rule-guard, 우리 모드) — 대신할 일: 총괄이 ① 검증 못 한 Windows 코드를 성화 클릭으로 시험 ② 같은 부탁 2번 ③ 작업대장만 바꾸고 현황판 안 씀 ④ 검증 없이 \"고쳤다\"를 쓰면 답을 끝내기 전에 한 번 막아 고쳐 쓰게 함(시험 23/23). 비용 무료, 그만둘 기준: 1주에 잘못 막음 3번 넘으면 끔. 성화가 할 일(1분): 도구팀 대화 열기 https://claude.ai/code/session_01BapxTURRtdPKcXypJoJRor → 파일 카드 \"ieum-rule-guard.plugin\"의 Save plugin → \"Replace existing plugin?\"이 뜨면 Replace(안 뜨면 Continue) → 성공하면 플러그인 목록에 ieum-rule-guard 0.3.0. 막히면 그대로 두면 됨(0.2가 계속 돎)."
-    },
-    {
-      "no": 2,
-      "text": "**psych-report Q-1207-25-1(카드 25, 개인정보 경로)** — SCT 손글씨 사진을 AI로 보내도 되나. 추천 (가) 사진 읽기만 예외(가린 새 그림 1장·미리보기 뒤·지어낸·본인 연습 자료만). 보낼 한 줄: `psych Q-1207-25-1: 가` (질문함 psych-report.md)"
     }
   ],
   "cards": [
