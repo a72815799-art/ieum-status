@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:29:01Z",
+    "heartbeat": "2026-12-08T02:29:11Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: schtasks //Query //TN \"이음랩 개발실 감시\" //XML 2>&1 | iconv -f cp949 -t utf-8 -c | grep -aiE \"Ba…",
+          "activity": "[하위] 명령: $t = Get-ScheduledTask -TaskName \"이음랩 개발실 감시\"; $t.Settings | Select-Object DisallowStartIf…",
           "kind": "run",
-          "last": "2026-12-08T02:29:01Z",
-          "step": 179,
+          "last": "2026-12-08T02:29:09Z",
+          "step": 181,
           "lines": [
-            "11:20 [하위] 명령: cd /tmp/v33 && grep -aE \"^# (tests|pass|fail|skipped|cancelled|todo)\" t3.txt; grep -anE \"not ok\" t3.txt | head; wc -l t3.txt",
-            "11:20 [하위] 명령: cd /tmp/v33 && tail -40 t3.txt | iconv -f utf-8 -t utf-8 -c; grep -anE \"✖|fail\" t3.txt | head -20",
             "11:21 [하위] 명령: cd /tmp/v33 && sed -n 220,232p t3.txt; cd /c/projects/claude-settings-verify33 && git diff --stat origin/master...HEAD -- scripts/status-report.…",
             "11:22 [하위] 명령: grep -a \"✖\" /tmp/v33/t4.txt | head -3; git fetch -q origin && git worktree add -q /c/Users/~/AppData/Local/Temp/v33-master origin/master 2>&1 | …",
             "11:25 [하위] 명령: node --test --test-concurrency=1 scripts/test/status-report.test.mjs > /tmp/v33/t6.txt 2>&1; grep -aE \"^ℹ (pass|fail)|✖\" /tmp/v33/t6.txt | head …",
@@ -33,7 +31,9 @@
             "11:28 [하위] 명령: f=verify/card33-edge.tests.ps1 && printf '\\xef\\xbb\\xbf' | cat - $f > /tmp/v33/x && mv /tmp/v33/x $f && powershell -NoProfile -ExecutionPolicy By…",
             "11:28 [하위] 명령: sed -i \"s/@('{\\\"command\\\":\\[\\\"stop\\\"\\]}','none','배열 값')/@('{\\\"command\\\":[\\\"stop\\\"]}','stop','배열 값 [\\\"stop\\\"] - 문자열로 합쳐 stop(안전한 쪽, 문제 아님)')/\" ve…",
             "11:28 [하위] 명령: git diff origin/master...HEAD | grep -a '^+' | grep -aiEn 'sk-ant|ghp_|github_pat|api[_-]?key|token|password|secret|@[a-z0-9.-]+\\.(com|net|kr)|0…",
-            "11:28 [하위] 명령: schtasks //Query //TN \"이음랩 개발실 감시\" //XML 2>&1 | iconv -f cp949 -t utf-8 -c | grep -aiE \"Battery|StartBoundary|Interval|LogonType|Enabled|StartWh…"
+            "11:28 [하위] 명령: schtasks //Query //TN \"이음랩 개발실 감시\" //XML 2>&1 | iconv -f cp949 -t utf-8 -c | grep -aiE \"Battery|StartBoundary|Interval|LogonType|Enabled|StartWh…",
+            "11:29 [하위] 명령: schtasks //Query //TN \"이음랩 개발실 감시\" //XML 2>&1 | iconv -f utf-16 -t utf-8 -c 2>/dev/null | sed -n '/<Settings>/,/<\\/Settings>/p' | head -30",
+            "11:29 [하위] 명령: $t = Get-ScheduledTask -TaskName \"이음랩 개발실 감시\"; $t.Settings | Select-Object DisallowStartIfOnBatteries, StopIfGoingOnBatteries, StartWhenAvailabl…"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:28:57Z",
-          "step": 203,
+          "last": "2026-12-08T02:29:10Z",
+          "step": 204,
           "lines": []
         }
       },
