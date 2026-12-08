@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:22:57Z",
+    "heartbeat": "2026-12-08T01:23:07Z",
     "cards": [
       {
         "no": 33,
@@ -43,9 +43,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 늦은 요청이 쓰지 않게 고치고 시험",
-          "kind": "run",
-          "last": "2026-12-08T01:22:45Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:23:01Z",
           "step": 59,
           "lines": [
             "10:16 찾기: 저장도 못 했어요",
