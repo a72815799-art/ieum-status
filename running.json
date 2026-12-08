@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:16:56Z",
+    "heartbeat": "2026-12-08T01:17:01Z",
     "cards": [
       {
         "no": 26,
@@ -56,12 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:16:55Z",
-          "step": 43,
+          "activity": "명령: 기한 시험 추가 후 전체 실행",
+          "kind": "run",
+          "last": "2026-12-08T01:16:59Z",
+          "step": 44,
           "lines": [
-            "10:11 고치기: 현황판.html",
             "10:11 고치기: control-signal-ui.test.mjs",
             "10:11 Now add UI tests for the two new paths and a unit test for isError.",
             "10:11 명령: 새 경우 시험 추가",
@@ -80,7 +79,8 @@
             "10:15 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\docs\\…",
             "10:15 명령: 2회차 기록·커밋 후 3회차 검토",
             "10:16 찾기: 저장도 못 했어요",
-            "10:16 명령: 60초 기한 넣기"
+            "10:16 명령: 60초 기한 넣기",
+            "10:16 명령: 기한 시험 추가 후 전체 실행"
           ]
         }
       }
