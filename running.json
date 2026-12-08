@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:42:30Z",
+    "heartbeat": "2026-12-08T06:42:50Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T06:42:23Z",
-          "step": 15,
+          "activity": "쓰기: session-live.mjs",
+          "kind": "edit",
+          "last": "2026-12-08T06:42:48Z",
+          "step": 16,
           "lines": [
-            "15:38 명령: grep -n \"^| 43 |\" 전달메모/작업대장.md; sed -n '1,32p' 전달메모/작업대장.md | cut -c1-300",
             "15:38 43번은 '개발 지시' 상태입니다. '진행 중'으로 바꿔 올리겠습니다.",
             "15:38 명령: TS=$(TZ=Asia/Seoul date +\"%m/%d %H:%M\") && node -e ' const fs=require(\"fs\");const f=\"전달메모/작업대장.md\";let t=fs.readFileSync(f,\"utf8\"); const lines=t.spl…",
             "15:38 카드 점유 완료. 현황판 상태를 올리고 관련 스크립트를 살펴봅니다.",
@@ -33,7 +32,8 @@
             "15:41 명령: node scripts/status-report.mjs dev work 구현 현황판 >/dev/null 2>&1; sed -n 1,60p scripts/test/running-report.test.mjs; grep -n \"status-hooks\\|installStat…",
             "15:41 이제 훅 본체 `session-live.mjs`를 씁니다.",
             "15:42 쓰기: session-live.mjs",
-            "15:42 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\claude-settings\\script…"
+            "15:42 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\claude-settings\\script…",
+            "15:42 쓰기: session-live.mjs"
           ]
         }
       }
