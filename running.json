@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:45:41Z",
+    "heartbeat": "2026-12-08T06:45:51Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/running-report.test.mjs scripts/test/live-format.test.mjs scripts/test…",
           "kind": "run",
-          "last": "2026-12-08T06:45:37Z",
+          "last": "2026-12-08T06:45:42Z",
           "step": 25,
           "lines": [
             "15:40 명령: sed -n 60,324p live.html; cd ../ieum-status-dev && git status -sb | head -2; git log --oneline -3",
