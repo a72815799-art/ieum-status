@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:09:03Z",
+    "heartbeat": "2026-12-08T07:09:13Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: IEUM_LIVE_HTML=C:/projects/ieum-status-card43/live.html node --test scripts/test/live-html.test…",
-          "kind": "run",
-          "last": "2026-12-08T07:08:56Z",
-          "step": 106,
+          "activity": "고치기: live-html.test.mjs",
+          "kind": "edit",
+          "last": "2026-12-08T07:09:12Z",
+          "step": 107,
           "lines": [
-            "16:03 도구: browser_navigate",
             "16:04 도구: browser_take_screenshot",
             "16:04 ↳ 오류: ### Error Error: File access denied: C:\\Users\\~\\AppData\\Local\\Temp\\livecheck\\pc.png is outside …",
             "16:04 도구: browser_take_screenshot",
@@ -33,7 +32,8 @@
             "16:08 시험 자료가 새 칸 `work`를 모르는 옛 모양이라 실패합니다(보고 모양이 바뀐 것에 맞춰 시험 자료를 고치는 것 — 이유를 주석에 남김).",
             "16:08 고치기: live-html.test.mjs",
             "16:08 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
-            "16:08 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-card43/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\"; for f in runn…"
+            "16:08 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-card43/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\"; for f in runn…",
+            "16:09 고치기: live-html.test.mjs"
           ]
         }
       }
