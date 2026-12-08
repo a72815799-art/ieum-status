@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:26:21Z",
+    "heartbeat": "2026-12-08T04:26:32Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T04:26:21Z",
-          "step": 30,
+          "activity": "명령: cd /c/projects && sed -i \"s| assert.match(tops\\[0\\].text, /지금: 정상/);| assert.match(tops[0].text…",
+          "kind": "run",
+          "last": "2026-12-08T04:26:30Z",
+          "step": 32,
           "lines": [
-            "13:24 고치기: live.html",
-            "13:24 명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html",
             "13:24 명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html && sed -i \"s/'PC 신호가'} 끊겨/'PC 신호가'} 끊겨/\" live.html &&…",
             "13:25 명령: grep -c \"pastOf\\|43-1\" live.html; git status -s; grep -n \"reset\\|checkout\\|stash\" ../claude-settings/scripts/running-report.mjs ../claude-settings/sc…",
             "13:25 상태 보고 스크립트가 `ieum-status` 폴더를 `reset --hard`로 덮어써서 고친 것이 지워졌습니다. 시험이 이미 찾는 별도 폴더 `ieum-status-dev`에서 작업합니다.",
@@ -33,7 +31,9 @@
             "13:25 고치기: live.html",
             "13:25 Now tests for the acceptance criteria.",
             "13:26 명령: cd /c/projects/claude-settings && git pull -q --rebase 2>&1|tail -1; cat >> scripts/test/live-html.test.mjs <<'EOF' // ── 카드 43-1 (12/08): 죽은 세션의 기록이…",
-            "13:26 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -A25 \"^not ok\\|✖\" | grep -vE \"^\\s+at \" |…"
+            "13:26 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -A25 \"^not ok\\|✖\" | grep -vE \"^\\s+at \" |…",
+            "13:26 명령: sed -n 139,152p scripts/test/live-html.test.mjs",
+            "13:26 명령: cd /c/projects && sed -i \"s| assert.match(tops\\[0\\].text, /지금: 정상/);| assert.match(tops[0].text, /마지막으로 하던 일\\\\\\\\(\\\\\\\\d{2}:\\\\\\\\d{2} 기준\\\\\\\\): 정상/); // …"
           ]
         }
       }
