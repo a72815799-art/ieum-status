@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:54:13Z",
+    "heartbeat": "2026-12-08T06:54:20Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1…",
-          "kind": "run",
-          "last": "2026-12-08T06:54:12Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T06:54:19Z",
           "step": 48,
           "lines": [
             "15:49 명령: grep -rn \"install-status-hooks\\|addStatusHooks\\|wantedStatusHooks\" scripts --include=*.mjs | grep -v \"^scripts/install-status-hooks.mjs\"; file script…",
