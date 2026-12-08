@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:30:46Z",
+    "heartbeat": "2026-12-08T08:30:53Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "쓰기: card.py",
-          "kind": "edit",
-          "last": "2026-12-08T08:30:47Z",
-          "step": 325,
+          "activity": "명령: 카드 상태 바꾸는 스크립트 실행",
+          "kind": "run",
+          "last": "2026-12-08T08:30:53Z",
+          "step": 326,
           "lines": [
-            "17:26 [하위] 명령: 실제 프로세스 목록으로 죽은 잠금·대화 청소와 카드 경로 확인",
             "17:27 [하위] 명령: 화면 파일이 1차 이후 바뀌었는지 확인",
             "17:27 [하위] 명령: 매뉴얼 고침 확인",
             "17:28 [하위] 쓰기: 검증보고_카드43-2_PC_2차.md",
@@ -33,7 +32,8 @@
             "17:30 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "17:30 The gate is blocking `git checkout -- …`. I'll pull the reports with `git show` instead and run the edit separately.",
             "17:30 명령: 검증 보고 두 개를 verify 브랜치에서 꺼내 쓰기",
-            "17:30 쓰기: card.py"
+            "17:30 쓰기: card.py",
+            "17:30 명령: 카드 상태 바꾸는 스크립트 실행"
           ]
         }
       }
@@ -66,8 +66,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:30:33Z",
-          "step": 131,
+          "last": "2026-12-08T08:30:51Z",
+          "step": 133,
           "lines": []
         }
       }
