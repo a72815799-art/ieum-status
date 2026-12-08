@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T09:50:10Z",
+  "generatedAt": "2026-12-08T09:50:22Z",
   "source": {
-    "commit": "5e5525de2f6dfcc351ab9342c3aa9f4c5586fa7d",
-    "committedAt": "2026-12-08T09:49:56Z"
+    "commit": "8157da058d3332cc4b2d30e4ac01f00841025240",
+    "committedAt": "2026-12-08T09:50:10Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -727,17 +727,17 @@
     {
       "no": 45,
       "lane": "운영",
-      "what": "**개선 B — 현황판 표시 수정 5개**(사용량·죽은 idle·단추 표시·상태칸 `**` 정제·로그 .gitignore)",
+      "what": "**개선 B — 현황판 표시 수정**(사용량·상태칸·단추 표시·로그)",
       "who": "총괄",
-      "state": "대기",
-      "next": "C-부분 스냅샷 먼저 → 표시 수정 → Codex 검토. 합의안 6장 B. **카드 44와 파일 안 겹침**(44는 `session-live.mjs`·`live-run.mjs`, 45는 `cards-export.mjs`·화면 코드). **②오래된 idle은 카드 43-1·43-2가 이미 덮었는지 확인부터 — 덮었으면 그 항목 삭제.** 측정 불능을 이유로 개발 병렬 수를 바꾸지 않는다",
+      "state": "완료 — 45-1",
+      "next": "**12/08 19:00 총괄 45-1 끝**: 사용량 파싱 고침(`__%`면 null, 설명문 80% 안 집어옴)·상태칸 `**` 정제·로그 2개 추적 해제(PR #24), 화면에 단추 확인 범위 한 줄(아티팩트 `1796722871-a0f6`). 시험 33/33. **②오래된 idle은 뺐다 — 화면 문제가 아님**(카드 43 뒤로 화면은 카드로 책상을 그려 status.json 멈춘 줄을 무시). 근거·스냅샷: 프로젝트파일 `기획서/2026-12-08_카드45-1_스냅샷과_결과.md`. ③단추 실제 눌러 확인은 12/10 뒤(카드 35)",
       "due": "12/09",
-      "updated": "12/08 18:50",
+      "updated": "12/08 19:00",
       "room": "-",
-      "head": "대기",
-      "kind": "waiting",
-      "badge": "대기",
-      "section": "wait",
+      "head": "완료",
+      "kind": "done",
+      "badge": "완료",
+      "section": "archive",
       "paperRunning": false
     },
     {
@@ -817,6 +817,22 @@
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 51,
+      "lane": "운영",
+      "what": "**자료실 열쇠를 저장소 밖으로 + 새 열쇠로 교체** — 지금은 `scripts/results-key.txt`(44 B)가 저장소에 커밋돼 있다",
+      "who": "총괄",
+      "state": "성화 답 필요",
+      "next": "열쇠를 밖으로 빼면 **모든** 프로젝트가 자료실에서 링크 한 번에 안 열린다(총괄이 열쇠를 못 읽음). 편의를 지키는 길: 열쇠를 현황판 DB(성화 계정만 봄)에 두고 화면이 `#k=`를 붙임 — PC가 DB에 쓰는 길이 필요. 12/10 뒤 선택지와 비용 올림",
+      "due": "12/13",
+      "updated": "12/08 19:00",
+      "room": "-",
+      "head": "성화 답 필요",
+      "kind": "needs_answer",
+      "badge": "성화 답 필요",
       "section": "wait",
       "paperRunning": false
     }
