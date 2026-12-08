@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:18:00Z",
+    "heartbeat": "2026-12-08T01:18:07Z",
     "cards": [
       {
         "no": 26,
@@ -56,9 +56,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 기한 값이 페이지에 들어가는지 확인",
-          "kind": "run",
-          "last": "2026-12-08T01:17:58Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:18:07Z",
           "step": 47,
           "lines": [
             "10:11 명령: 전체 시험 다시 실행",
