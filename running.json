@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:47:40Z",
+    "heartbeat": "2026-12-08T01:47:53Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitig…",
+          "activity": "명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
           "kind": "run",
-          "last": "2026-12-08T01:47:26Z",
-          "step": 101,
+          "last": "2026-12-08T01:47:53Z",
+          "step": 102,
           "lines": [
-            "10:43 명령: git add -A scripts docs/카드33 && git status --short && git commit -qm \"카드 33: Codex 1회차 반영 — 원격 신호 읽기, 이어받기 기억, 3시간 규칙 생존 확인, 감시 하나만, 멈춤 방지 범위, 임시 폴더 …",
-            "10:44 명령: cd /c/projects/claude-settings/.codex-slots && find . -name '*.lock' -mmin +40 -delete; ls; cat > /c/projects/_codex-out/card33-r2-prompt.txt <<'EOF'…",
             "10:44 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card33 && codex exec --sandbox …",
             "10:44 Codex 2회차가 도는 동안 결과 보고서를 갱신할 준비를 합니다.",
             "10:44 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/매뉴얼.md; ls \"$USERPROFILE/Documents/이음랩/\" 2>/dev/null | head; ls \"$USERPROFILE/Documents/이음랩/cl…",
@@ -33,7 +31,9 @@
             "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
             "10:47 고치기: dev-watch.ps1",
-            "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…"
+            "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
+            "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
+            "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T01:47:37Z",
+          "last": "2026-12-08T01:47:47Z",
           "step": 79,
           "lines": []
         }
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:47:39Z",
-          "step": 45,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-08T01:47:45Z",
+          "step": 46,
           "lines": []
         }
       }
