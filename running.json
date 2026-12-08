@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:37:16Z",
+    "heartbeat": "2026-12-08T01:37:40Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -Executi…",
+          "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | ico…",
           "kind": "run",
-          "last": "2026-12-08T01:37:02Z",
-          "step": 71,
+          "last": "2026-12-08T01:37:39Z",
+          "step": 72,
           "lines": [
-            "10:31 고치기: dev-watch.ps1",
-            "10:31 고치기: dev-watch.ps1",
             "10:32 고치기: dev-watch.ps1",
             "10:32 찾기: dev-watch\\.ps1",
             "10:32 고치기: dev-watch.ps1",
@@ -33,7 +31,9 @@
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
-            "10:35 명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.t…"
+            "10:35 명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.t…",
+            "10:37 Sandbox 시험 16/16 통과. 기존 시험도 다시 돌리고, 글 확인 시험(`dev-watch-control.test.mjs`)이 바뀐 줄을 따라가는지 봅니다.",
+            "10:37 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | iconv -f cp949 -t utf-8 | grep -E \"^실패|통과 [0-9]\"; node --…"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:37:10Z",
+          "last": "2026-12-08T01:37:37Z",
           "step": 53,
           "lines": []
         }
