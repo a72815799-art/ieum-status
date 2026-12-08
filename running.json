@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:28:38Z",
+    "heartbeat": "2026-12-08T07:29:15Z",
     "cards": [
       {
         "no": 37,
@@ -11,7 +11,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:28:19Z",
+          "last": "2026-12-08T07:28:49Z",
           "step": 12,
           "lines": []
         }
@@ -24,10 +24,9 @@
           "private": false,
           "activity": "명령: 2회차 시험 3건 추가 후 관련 시험 실행",
           "kind": "run",
-          "last": "2026-12-08T07:28:26Z",
+          "last": "2026-12-08T07:29:13Z",
           "step": 157,
           "lines": [
-            "16:23 명령: cd /c/projects/claude-settings-card43 && grep -n \"process.argv.includes('--exit-code')\\|let r = 'failed';\\|try { r = report(); }\" scripts/running-rep…",
             "16:23 고치기: running-report.mjs",
             "16:23 고치기: running-report.mjs",
             "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…",
@@ -46,7 +45,8 @@
             "16:26 고치기: session-live.mjs",
             "16:26 명령: liveCards와 tableAlive 본문 보기",
             "16:27 Now add tests.",
-            "16:27 명령: 2회차 시험 3건 추가 후 관련 시험 실행"
+            "16:27 명령: 2회차 시험 3건 추가 후 관련 시험 실행",
+            "16:29 ↳ 오류: Exit code 1 == session-live-extra == running-report == running-report-sessions == session-live == l…"
           ]
         }
       }
