@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
+    "state": "work",
+    "stage": "시작",
     "project": "claude-settings",
-    "at": "2026-12-08T06:19:09Z"
+    "at": "2026-12-08T06:19:56Z"
   },
   {
     "id": "fd",
