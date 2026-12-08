@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T20:08:10Z",
+  "generatedAt": "2026-12-08T02:35:41Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -187,10 +187,10 @@
       ]
     },
     "psych-report": {
-      "srcHash": "3306784d61e6f546",
-      "srcTime": "2026-12-07T08:11:51Z",
+      "srcHash": "7324f0d2fed5c572",
+      "srcTime": "2026-12-08T02:21:30Z",
       "doneAt": "2026-12-07T08:11:51Z",
-      "updated": "2026-12-07T15:03:38Z",
+      "updated": "2026-12-08T02:35:41Z",
       "pcPath": "문서\\이음랩\\psych-report\\",
       "private": false,
       "links": [
@@ -206,7 +206,7 @@
         },
         {
           "kind": "report",
-          "label": "최종보고(3차)",
+          "label": "최종보고(4차)",
           "href": "r/psych-report/report.html"
         },
         {
@@ -218,6 +218,11 @@
           "kind": "other",
           "label": "최종보고(2차)",
           "href": "r/psych-report/other-2.html"
+        },
+        {
+          "kind": "other",
+          "label": "최종보고(3차)",
+          "href": "r/psych-report/other-3.html"
         }
       ]
     }
