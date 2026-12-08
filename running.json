@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:37:19Z",
+    "heartbeat": "2026-12-08T08:37:33Z",
     "cards": [
       {
         "no": 44,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:37:20Z",
-          "step": 3,
+          "last": "2026-12-08T08:37:33Z",
+          "step": 5,
           "lines": []
         }
       }
@@ -22,15 +22,15 @@
         "id": "eb243c2d",
         "since": "2026-12-08T07:43:25Z",
         "alive": true,
-        "work": false,
+        "work": true,
         "fmt": 2,
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "세션 시작",
-          "kind": "start",
-          "last": "2026-12-08T08:37:08Z",
-          "step": 144,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T08:37:27Z",
+          "step": 146,
           "lines": []
         }
       }
