@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:17:06Z",
+    "heartbeat": "2026-12-08T07:17:16Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node --test scripts/test/session-live-extra.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖|Assertio…",
+          "activity": "명령: for f in running-report install-hooks install-status-hooks live-run live-format session-live ru…",
           "kind": "run",
-          "last": "2026-12-08T07:17:06Z",
-          "step": 132,
+          "last": "2026-12-08T07:17:15Z",
+          "step": 133,
           "lines": [
-            "16:13 찾기: dev-watch\\.ps1",
             "16:13 고치기: dev-watch.ps1",
             "16:14 이제 session-live: 다시 연 대화는 pid를 새로 찾기, 임시 파일 이름을 겹치지 않게, 찾기 제한 2.5초.",
             "16:14 명령: node - <<'EOF' const fs=require('fs'); const ed=(f,a,b)=>{let t=fs.readFileSync(f,'utf8').replace(/\\r\\n/g,'\\n');if(!t.includes(a))throw new Error(f+'…",
@@ -33,7 +32,8 @@
             "16:16 쓰기: session-live-extra.test.mjs",
             "16:16 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #10 this session) First creation of C:\\pro…",
             "16:16 쓰기: session-live-extra.test.mjs",
-            "16:17 명령: node --test scripts/test/session-live-extra.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖|AssertionError|actual|expected\" | head -20"
+            "16:17 명령: node --test scripts/test/session-live-extra.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖|AssertionError|actual|expected\" | head -20",
+            "16:17 명령: for f in running-report install-hooks install-status-hooks live-run live-format session-live running-report-sessions session-live-extra status-hook; …"
           ]
         }
       }
