@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:43:00Z",
+    "heartbeat": "2026-12-08T06:43:13Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T06:43:00Z",
-          "step": 16,
+          "activity": "고치기: live-format.mjs",
+          "kind": "edit",
+          "last": "2026-12-08T06:43:11Z",
+          "step": 18,
           "lines": [
-            "15:38 43번은 '개발 지시' 상태입니다. '진행 중'으로 바꿔 올리겠습니다.",
-            "15:38 명령: TS=$(TZ=Asia/Seoul date +\"%m/%d %H:%M\") && node -e ' const fs=require(\"fs\");const f=\"전달메모/작업대장.md\";let t=fs.readFileSync(f,\"utf8\"); const lines=t.spl…",
-            "15:38 카드 점유 완료. 현황판 상태를 올리고 관련 스크립트를 살펴봅니다.",
             "15:38 명령: node scripts/status-report.mjs dev work 시작 현황판 >/dev/null 2>&1; ls scripts | head -80; ls -la scripts/running-report.mjs scripts/live-run.mjs scripts…",
             "15:39 명령: cat scripts/running-report.mjs; echo ======; cat scripts/install-status-hooks.mjs; echo =====; cat scripts/status-hook.mjs",
             "15:39 이제 세션 실행기(live-run)와 진행 글 거르기(live-format), 현황판 화면 쪽을 봅니다.",
@@ -33,7 +30,10 @@
             "15:41 이제 훅 본체 `session-live.mjs`를 씁니다.",
             "15:42 쓰기: session-live.mjs",
             "15:42 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\claude-settings\\script…",
-            "15:42 쓰기: session-live.mjs"
+            "15:42 쓰기: session-live.mjs",
+            "15:43 진행 글 종류에 '다음 말 기다림'(wait)을 더하고, running-report에 대화 읽기·죽은 잠금 청소를 넣습니다.",
+            "15:43 명령: node -e ' const fs=require(\"fs\");const f=\"scripts/live-format.mjs\";let t=fs.readFileSync(f,\"utf8\"); t=t.replace(\" error: \\x27오류 처리 중\\x27,\\n\",\" error:…",
+            "15:43 고치기: live-format.mjs"
           ]
         }
       }
