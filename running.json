@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:59:47Z",
+    "heartbeat": "2026-12-08T09:00:02Z",
     "cards": [
       {
         "no": 44,
@@ -20,24 +20,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:59:37Z",
-          "step": 194,
-          "lines": []
-        }
-      },
-      {
-        "id": "a59d63e1",
-        "since": "2026-12-08T08:59:09Z",
-        "alive": true,
-        "work": false,
-        "fmt": 2,
-        "live": {
-          "project": "cs-dev-37-psych-report-inputs",
-          "private": true,
-          "activity": "다음 말 기다림",
-          "kind": "wait",
-          "last": "2026-12-08T08:59:46Z",
-          "step": 0,
+          "last": "2026-12-08T08:59:55Z",
+          "step": 195,
           "lines": []
         }
       }
