@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:20:45Z",
+    "heartbeat": "2026-12-08T02:21:01Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.…",
+          "activity": "[하위] 명령: cd /tmp/v33 && tail -40 t3.txt | iconv -f utf-8 -t utf-8 -c; grep -anE \"✖|fail\" t3.txt | h…",
           "kind": "run",
-          "last": "2026-12-08T02:20:30Z",
-          "step": 159,
+          "last": "2026-12-08T02:21:01Z",
+          "step": 161,
           "lines": [
-            "11:09 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #10 this session) First edit of C:\\projects…",
-            "11:10 고치기: 매뉴얼.md",
             "11:10 고치기: 실행방법.md",
             "11:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…",
             "11:10 고치기: 실행방법.md",
@@ -33,7 +31,9 @@
             "11:13 [하위] 명령: cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; echo ======; cat docs/verify/검증보고_카드33.md",
             "11:13 [하위] 명령: mkdir -p /tmp/v33 && (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 > /tmp/v33/t1.txt 2>&1; echo \"exit=$?…",
             "11:14 [하위] ↳ 오류: Exit code 1 통과 - D 날짜 조건은 자정까지 보류 통과 - D 연속 깨움: 같은 상태면 누적, 상태가 바뀌면 0, 할 일 아닌 카드는 기록 지움 통과 - Invoke-…",
-            "11:14 [하위] 명령: (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /tmp/v33/t2.txt 2>&1; echo \"exit=$?\" >> /tmp/v33…"
+            "11:14 [하위] 명령: (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /tmp/v33/t2.txt 2>&1; echo \"exit=$?\" >> /tmp/v33…",
+            "11:20 [하위] 명령: cd /tmp/v33 && grep -aE \"^# (tests|pass|fail|skipped|cancelled|todo)\" t3.txt; grep -anE \"not ok\" t3.txt | head; wc -l t3.txt",
+            "11:20 [하위] 명령: cd /tmp/v33 && tail -40 t3.txt | iconv -f utf-8 -t utf-8 -c; grep -anE \"✖|fail\" t3.txt | head -20"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-08T02:20:41Z",
-          "step": 45,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:20:58Z",
+          "step": 47,
           "lines": []
         }
       },
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:20:40Z",
-          "step": 169,
+          "last": "2026-12-08T02:21:01Z",
+          "step": 172,
           "lines": []
         }
       },
@@ -69,9 +69,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:20:42Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:20:53Z",
           "step": 34,
           "lines": []
         }
