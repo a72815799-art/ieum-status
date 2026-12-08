@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:49:20Z",
+    "heartbeat": "2026-12-08T01:49:27Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch.tests.ps1",
-          "kind": "edit",
-          "last": "2026-12-08T01:49:17Z",
-          "step": 113,
+          "activity": "명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
+          "kind": "run",
+          "last": "2026-12-08T01:49:24Z",
+          "step": 115,
           "lines": [
-            "10:46 고치기: dev-watch.ps1",
-            "10:47 고치기: dev-watch.ps1",
             "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
             "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
             "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
@@ -33,7 +31,9 @@
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:49 PID 재사용 단위 시험도 `dev-watch.tests.ps1`에 더합니다.",
             "10:49 고치기: dev-watch.tests.ps1",
-            "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…"
+            "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
+            "10:49 고치기: dev-watch.tests.ps1",
+            "10:49 명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1"
           ]
         }
       },
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:49:19Z",
-          "step": 56,
+          "last": "2026-12-08T01:49:26Z",
+          "step": 57,
           "lines": []
         }
       }
