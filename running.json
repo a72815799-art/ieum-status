@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:05:42Z",
+    "heartbeat": "2026-12-08T08:05:54Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: PDF 복사하고 Codex 결과 기다려 읽기",
-          "kind": "run",
-          "last": "2026-12-08T08:05:33Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T08:05:55Z",
           "step": 272,
           "lines": [
             "17:02 명령: 매뉴얼 문장 고치고 그 절 보기",
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:05:36Z",
-          "step": 82,
+          "last": "2026-12-08T08:05:43Z",
+          "step": 83,
           "lines": []
         }
       },
@@ -62,9 +62,9 @@
         "live": {
           "project": "claude-settings",
           "private": false,
-          "activity": "명령: PDF 복사하고 Codex 결과 기다려 읽기",
-          "kind": "run",
-          "last": "2026-12-08T08:05:06Z",
+          "activity": "새 지시 받음 — 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T08:05:49Z",
           "step": 79,
           "lines": [
             "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
@@ -78,7 +78,8 @@
             "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
             "17:04 명령: 한글 표시 확인용 캡처",
             "17:05 읽기: m.png",
-            "17:05 명령: PDF 복사하고 Codex 결과 기다려 읽기"
+            "17:05 명령: PDF 복사하고 Codex 결과 기다려 읽기",
+            "17:05 새 지시 받음"
           ]
         }
       }
