@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:44:02Z",
+    "heartbeat": "2026-12-08T07:44:15Z",
     "cards": [
       {
         "no": 43,
@@ -43,14 +43,14 @@
         "id": "eb243c2d",
         "since": "2026-12-08T07:43:25Z",
         "alive": false,
-        "work": false,
+        "work": true,
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "세션 시작",
-          "kind": "start",
-          "last": "2026-12-08T07:43:58Z",
-          "step": 1,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T07:44:11Z",
+          "step": 2,
           "lines": []
         }
       },
@@ -77,17 +77,20 @@
         "id": "5d97fd4d",
         "since": "2026-12-08T07:43:40Z",
         "alive": false,
-        "work": true,
+        "work": false,
         "live": {
           "project": "zz-c43-smoke",
           "private": false,
-          "activity": "새 지시 받음 — 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T07:43:53Z",
-          "step": 0,
+          "activity": "차례 끝 — 다음 말 기다림",
+          "kind": "wait",
+          "last": "2026-12-08T07:44:12Z",
+          "step": 2,
           "lines": [
             "16:43 대화 시작",
-            "16:43 새 지시 받음"
+            "16:43 새 지시 받음",
+            "16:44 명령: 현황판 실제 확인용 기다림",
+            "16:44 명령: 현황판 실제 확인용 기다림",
+            "16:44 차례 끝"
           ]
         }
       }
