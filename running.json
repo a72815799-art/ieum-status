@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:09:49Z",
+    "heartbeat": "2026-12-08T02:10:08Z",
     "cards": [
       {
         "no": 33,
@@ -9,14 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "Manual: small updates to match the new behaviour.",
-          "kind": "say",
-          "last": "2026-12-08T02:09:46Z",
-          "step": 144,
+          "activity": "명령: cat docs/카드33/실행방법.md | tail -6; ls /c/projects/*/node_modules/playwright 2>/dev/null -d | head…",
+          "kind": "run",
+          "last": "2026-12-08T02:10:04Z",
+          "step": 146,
           "lines": [
-            "10:58 고치기: dev-watch-sandbox.tests.ps1",
-            "10:58 고치기: dev-watch-sandbox.tests.ps1",
-            "10:58 명령: grep -n \"FromHours(3) })) {\" -A3 scripts/test/dev-watch-control.test.mjs scripts/test/*.mjs | head; for f in dev-watch.tests.ps1 dev-watch-sandbox.te…",
             "11:02 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -A3 \"AssertionError\" | head -12",
             "11:02 Stop 블록이 길어져 600자 창을 넘었고, 3시간 규칙 확인 글귀도 바뀐 동작에 맞춰야 합니다. 시험 글귀를 고칩니다.",
             "11:03 고치기: dev-watch-control.test.mjs",
@@ -33,7 +30,10 @@
             "11:09 쓰기: 최종보고.md",
             "11:09 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #9 this session) First creation of C:\\proj…",
             "11:09 쓰기: 최종보고.md",
-            "11:09 Manual: small updates to match the new behaviour."
+            "11:09 Manual: small updates to match the new behaviour.",
+            "11:09 고치기: 매뉴얼.md",
+            "11:09 명령: cat docs/카드33/실행방법.md | tail -6; ls /c/projects/*/node_modules/playwright 2>/dev/null -d | head -2; npx --no-install playwright --version 2>/dev/null…",
+            "11:09 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #10 this session) First edit of C:\\projects…"
           ]
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T02:09:46Z",
+          "last": "2026-12-08T02:10:04Z",
           "step": 127,
           "lines": []
         }
@@ -69,9 +69,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:09:46Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:10:08Z",
           "step": 14,
           "lines": []
         }
