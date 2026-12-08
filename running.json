@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:26:08Z",
+    "heartbeat": "2026-12-08T01:26:18Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: mkdir -p /c/projects/_codex-out/sb33 && cat > /c/projects/_codex-out/sb33/run.ps1 <<'EOF' param…",
-          "kind": "run",
-          "last": "2026-12-08T01:26:07Z",
-          "step": 25,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:26:18Z",
+          "step": 26,
           "lines": [
-            "10:07 명령: git worktree add -q ../claude-settings-card33 origin/claude/33-dev-watch-stop 2>&1 | tail -2; cd ../claude-settings-card33 && git checkout -q -B clau…",
             "10:07 명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff origin/master 2>&1 | tail -3; git merge --abort 2>/dev/nul…",
             "10:07 Master와 충돌 없음. 이제 PC에서 PowerShell 시험과 Node 시험을 돌립니다.",
             "10:07 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tail -15; node --test scripts/test/ 2>&1 | grep -E \"^# (p…",
@@ -33,7 +32,8 @@
             "10:25 명령: cd /c/projects/claude-settings-card33 && sed -n 1,27p scripts/dev-watch.ps1",
             "10:25 명령: grep -n \"running-report\\|results-publish\\|GetFolderPath\\|\\$csm\\|ai-meeting\\|Start-Process\\|schtasks\\|ieum-status\\|git push\" scripts/dev-watch.ps1 | h…",
             "10:25 명령: sed -n 240,340p scripts/dev-watch-lib.ps1",
-            "10:26 명령: mkdir -p /c/projects/_codex-out/sb33 && cat > /c/projects/_codex-out/sb33/run.ps1 <<'EOF' param([string]$Src, [string]$T) $ErrorActionPreference = \"S…"
+            "10:26 명령: mkdir -p /c/projects/_codex-out/sb33 && cat > /c/projects/_codex-out/sb33/run.ps1 <<'EOF' param([string]$Src, [string]$T) $ErrorActionPreference = \"S…",
+            "10:26 명령: cd /c/projects/_codex-out/sb33 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 -Src \"C:\\\\proje…"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:26:07Z",
+          "last": "2026-12-08T01:26:12Z",
           "step": 14,
           "lines": []
         }
@@ -56,12 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "브랜치 올림 확인(e8370e8). 이제 작업대장 카드를 '검증 요청'으로 바꿉니다.",
-          "kind": "say",
-          "last": "2026-12-08T01:26:01Z",
-          "step": 65,
+          "activity": "명령: 카드 35 상태를 검증 요청으로 바꿔 올리기",
+          "kind": "run",
+          "last": "2026-12-08T01:26:15Z",
+          "step": 66,
           "lines": [
-            "10:18 명령: 페이지에서 기한 함수만 따로 시험",
             "10:19 명령: 타이머가 가려졌는지 찾기",
             "10:19 명령: 가짜 커넥터 코드 보기",
             "10:19 명령: 페이지 오류와 콘솔 출력 보기",
@@ -80,7 +79,8 @@
             "10:25 명령: 마크다운 변환기 찾기",
             "10:25 명령: 매뉴얼 PDF 만들고 브랜치 올리기",
             "10:25 명령: 원격 브랜치 최신 커밋 확인",
-            "10:26 브랜치 올림 확인(e8370e8). 이제 작업대장 카드를 '검증 요청'으로 바꿉니다."
+            "10:26 브랜치 올림 확인(e8370e8). 이제 작업대장 카드를 '검증 요청'으로 바꿉니다.",
+            "10:26 명령: 카드 35 상태를 검증 요청으로 바꿔 올리기"
           ]
         }
       }
