@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T05:08:13Z",
+  "generatedAt": "2026-12-08T05:26:09Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -187,10 +187,10 @@
       ]
     },
     "psych-report": {
-      "srcHash": "8f0b7e00ac9b7c48",
-      "srcTime": "2026-12-08T04:56:04Z",
+      "srcHash": "fd4053b56536a06d",
+      "srcTime": "2026-12-08T05:18:04Z",
       "doneAt": "2026-12-07T08:11:51Z",
-      "updated": "2026-12-08T05:08:13Z",
+      "updated": "2026-12-08T05:26:09Z",
       "pcPath": "문서\\이음랩\\psych-report\\",
       "private": false,
       "links": [
