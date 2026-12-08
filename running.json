@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:49:27Z",
+    "heartbeat": "2026-12-08T01:49:33Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
           "kind": "run",
-          "last": "2026-12-08T01:49:24Z",
+          "last": "2026-12-08T01:49:29Z",
           "step": 115,
           "lines": [
             "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
