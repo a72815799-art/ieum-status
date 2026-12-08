@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:01:48Z",
+    "heartbeat": "2026-12-08T08:01:54Z",
     "cards": [
       {
         "no": 43,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T08:01:49Z",
-          "step": 253,
+          "last": "2026-12-08T08:01:54Z",
+          "step": 254,
           "lines": [
-            "16:55 [하위] 도구: browser_take_screenshot",
             "16:55 [하위] 도구: browser_resize",
             "16:55 [하위] 도구: browser_take_screenshot",
             "16:55 [하위] 도구: browser_evaluate",
@@ -33,7 +32,8 @@
             "16:59 [하위] 명령: 매뉴얼의 손으로 연 대화 절 읽기",
             "17:00 [하위] 명령: IEUM_LIVE_RUN 추가 시각과 카드 43 세션 시작 시각 비교",
             "17:01 [하위] 쓰기: 검증보고_카드43-2_PC.md",
-            "17:01 [하위] 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기"
+            "17:01 [하위] 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
+            "17:01 명령: applyEvent와 publicLive 보기"
           ]
         }
       }
@@ -62,12 +62,11 @@
         "live": {
           "project": "card43-2-verify",
           "private": false,
-          "activity": "명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
+          "activity": "명령: applyEvent와 publicLive 보기",
           "kind": "run",
-          "last": "2026-12-08T08:01:17Z",
-          "step": 60,
+          "last": "2026-12-08T08:01:49Z",
+          "step": 61,
           "lines": [
-            "16:54 도구: browser_resize",
             "16:54 도구: browser_navigate",
             "16:55 도구: browser_evaluate",
             "16:55 도구: browser_take_screenshot",
@@ -86,7 +85,8 @@
             "16:59 명령: 매뉴얼의 손으로 연 대화 절 읽기",
             "17:00 명령: IEUM_LIVE_RUN 추가 시각과 카드 43 세션 시작 시각 비교",
             "17:01 쓰기: 검증보고_카드43-2_PC.md",
-            "17:01 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기"
+            "17:01 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
+            "17:01 명령: applyEvent와 publicLive 보기"
           ]
         }
       }
