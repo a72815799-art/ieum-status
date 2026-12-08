@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:52:57Z",
+    "heartbeat": "2026-12-08T01:53:02Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPo…",
+          "activity": "명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c d…",
           "kind": "run",
-          "last": "2026-12-08T01:52:42Z",
-          "step": 116,
+          "last": "2026-12-08T01:53:02Z",
+          "step": 117,
           "lines": [
-            "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
             "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
             "10:47 고치기: stop-guard.mjs",
             "10:48 고치기: stop-guard.test.mjs",
@@ -33,7 +32,8 @@
             "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
             "10:49 고치기: dev-watch.tests.ps1",
             "10:49 명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
-            "10:49 명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/$f > /c/projects/_codex…"
+            "10:49 명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/$f > /c/projects/_codex…",
+            "10:53 명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c dev-watch-sandbox.tests.ps1.txt | grep -v \"^통과 -\" | hea…"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:52:29Z",
+          "last": "2026-12-08T01:53:00Z",
           "step": 83,
           "lines": []
         }
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T01:52:55Z",
-          "step": 63,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:53:01Z",
+          "step": 65,
           "lines": []
         }
       }
