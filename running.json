@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:21:01Z",
+    "heartbeat": "2026-12-08T02:21:55Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cd /tmp/v33 && tail -40 t3.txt | iconv -f utf-8 -t utf-8 -c; grep -anE \"✖|fail\" t3.txt | h…",
+          "activity": "[하위] 명령: cd /tmp/v33 && sed -n 220,232p t3.txt; cd /c/projects/claude-settings-verify33 && git diff…",
           "kind": "run",
-          "last": "2026-12-08T02:21:01Z",
-          "step": 161,
+          "last": "2026-12-08T02:21:31Z",
+          "step": 162,
           "lines": [
-            "11:10 고치기: 실행방법.md",
             "11:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…",
             "11:10 고치기: 실행방법.md",
             "11:10 명령: mkdir -p /c/projects/_codex-out/pdf33 && cd /c/projects/_codex-out/pdf33 && cat > mk.mjs <<'EOF' import { readFileSync } from 'node:fs'; import { cre…",
@@ -33,7 +32,8 @@
             "11:14 [하위] ↳ 오류: Exit code 1 통과 - D 날짜 조건은 자정까지 보류 통과 - D 연속 깨움: 같은 상태면 누적, 상태가 바뀌면 0, 할 일 아닌 카드는 기록 지움 통과 - Invoke-…",
             "11:14 [하위] 명령: (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /tmp/v33/t2.txt 2>&1; echo \"exit=$?\" >> /tmp/v33…",
             "11:20 [하위] 명령: cd /tmp/v33 && grep -aE \"^# (tests|pass|fail|skipped|cancelled|todo)\" t3.txt; grep -anE \"not ok\" t3.txt | head; wc -l t3.txt",
-            "11:20 [하위] 명령: cd /tmp/v33 && tail -40 t3.txt | iconv -f utf-8 -t utf-8 -c; grep -anE \"✖|fail\" t3.txt | head -20"
+            "11:20 [하위] 명령: cd /tmp/v33 && tail -40 t3.txt | iconv -f utf-8 -t utf-8 -c; grep -anE \"✖|fail\" t3.txt | head -20",
+            "11:21 [하위] 명령: cd /tmp/v33 && sed -n 220,232p t3.txt; cd /c/projects/claude-settings-verify33 && git diff --stat origin/master...HEAD -- scripts/status-report.…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:20:58Z",
-          "step": 47,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T02:21:54Z",
+          "step": 50,
           "lines": []
         }
       },
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:21:01Z",
-          "step": 172,
+          "last": "2026-12-08T02:21:45Z",
+          "step": 174,
           "lines": []
         }
       },
@@ -69,10 +69,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T02:20:53Z",
-          "step": 34,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T02:21:53Z",
+          "step": 37,
           "lines": []
         }
       }
