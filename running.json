@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:55:09Z",
+    "heartbeat": "2026-12-08T07:55:15Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 도구: browser_resize",
-          "kind": "tool",
-          "last": "2026-12-08T07:55:08Z",
-          "step": 237,
+          "activity": "[하위] 읽기: cap-mobile-390.png",
+          "kind": "read",
+          "last": "2026-12-08T07:55:15Z",
+          "step": 240,
           "lines": [
-            "16:51 [하위] 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
-            "16:52 [하위] 명령: 최근 공개 running.json 몇 개 내용 비교",
-            "16:52 [하위] 명령: 분당 커밋 수 집계, live-run 보고 주기 확인",
             "16:52 [하위] 명령: 실제 claude.exe pid 찾기 시간 측정",
             "16:53 [하위] 명령: 하위 세션 폴더 전환 때 상담 진행 글 공개 여부 재현",
             "16:53 [하위] ↳ 오류: Exit code 1 node:internal/modules/esm/load:191 throw new ERR_UNSUPPORTED_ESM_URL_SCHEME(parsed, sch…",
@@ -33,7 +30,10 @@
             "16:54 [하위] 도구: browser_navigate",
             "16:55 [하위] 도구: browser_evaluate",
             "16:55 [하위] 도구: browser_take_screenshot",
-            "16:55 [하위] 도구: browser_resize"
+            "16:55 [하위] 도구: browser_resize",
+            "16:55 [하위] 도구: browser_take_screenshot",
+            "16:55 [하위] 도구: browser_evaluate",
+            "16:55 [하위] 읽기: cap-mobile-390.png"
           ]
         }
       }
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:55:08Z",
-          "step": 51,
+          "last": "2026-12-08T07:55:14Z",
+          "step": 52,
           "lines": []
         }
       },
@@ -62,13 +62,11 @@
         "live": {
           "project": "card43-2-verify",
           "private": false,
-          "activity": "도구: browser_resize",
+          "activity": "도구: browser_evaluate",
           "kind": "tool",
-          "last": "2026-12-08T07:55:08Z",
-          "step": 45,
+          "last": "2026-12-08T07:55:12Z",
+          "step": 47,
           "lines": [
-            "16:51 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
-            "16:51 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
             "16:52 명령: 최근 공개 running.json 몇 개 내용 비교",
             "16:52 명령: 분당 커밋 수 집계, live-run 보고 주기 확인",
             "16:52 명령: 실제 claude.exe pid 찾기 시간 측정",
@@ -86,7 +84,9 @@
             "16:54 도구: browser_navigate",
             "16:55 도구: browser_evaluate",
             "16:55 도구: browser_take_screenshot",
-            "16:55 도구: browser_resize"
+            "16:55 도구: browser_resize",
+            "16:55 도구: browser_take_screenshot",
+            "16:55 도구: browser_evaluate"
           ]
         }
       }
