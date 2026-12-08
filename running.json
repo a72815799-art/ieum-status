@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:56:59Z",
+    "heartbeat": "2026-12-08T07:57:05Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
+          "activity": "[하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
           "kind": "run",
-          "last": "2026-12-08T07:56:55Z",
-          "step": 241,
+          "last": "2026-12-08T07:57:02Z",
+          "step": 242,
           "lines": [
-            "16:53 [하위] 명령: 하위 세션 폴더 전환 때 상담 진행 글 공개 여부 재현",
-            "16:53 [하위] ↳ 오류: Exit code 1 node:internal/modules/esm/load:191 throw new ERR_UNSUPPORTED_ESM_URL_SCHEME(parsed, sch…",
             "16:53 [하위] 명령: 재현 스크립트 다시 실행",
             "16:53 [하위] 명령: 공개 기록에서 대화별 프로젝트·비공개 조합 집계",
             "16:54 [하위] 명령: live.html이 읽는 자료와 sessions 처리 위치 찾기",
@@ -33,7 +31,9 @@
             "16:55 [하위] 도구: browser_take_screenshot",
             "16:55 [하위] 도구: browser_evaluate",
             "16:55 [하위] 읽기: cap-mobile-390.png",
-            "16:55 [하위] 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰"
+            "16:55 [하위] 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
+            "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
+            "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…"
           ]
         }
       }
@@ -62,12 +62,11 @@
         "live": {
           "project": "card43-2-verify",
           "private": false,
-          "activity": "명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
+          "activity": "명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
           "kind": "run",
-          "last": "2026-12-08T07:55:22Z",
-          "step": 49,
+          "last": "2026-12-08T07:57:01Z",
+          "step": 50,
           "lines": [
-            "16:52 명령: 실제 claude.exe pid 찾기 시간 측정",
             "16:53 명령: 하위 세션 폴더 전환 때 상담 진행 글 공개 여부 재현",
             "16:53 명령: 재현 스크립트 다시 실행",
             "16:53 명령: 공개 기록에서 대화별 프로젝트·비공개 조합 집계",
@@ -86,7 +85,8 @@
             "16:55 도구: browser_take_screenshot",
             "16:55 도구: browser_evaluate",
             "16:55 읽기: cap-mobile-390.png",
-            "16:55 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰"
+            "16:55 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
+            "16:57 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리"
           ]
         }
       }
