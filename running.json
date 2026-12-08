@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:05:25Z",
+    "heartbeat": "2026-12-08T02:05:34Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > …",
           "kind": "run",
-          "last": "2026-12-08T02:05:00Z",
+          "last": "2026-12-08T02:05:26Z",
           "step": 138,
           "lines": [
             "10:56 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card33 && codex exec --sandbox …",
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:05:24Z",
-          "step": 93,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:05:31Z",
+          "step": 94,
           "lines": []
         }
       }
