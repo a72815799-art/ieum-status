@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:17:28Z",
+    "heartbeat": "2026-12-08T02:18:18Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.…",
           "kind": "run",
-          "last": "2026-12-08T02:16:59Z",
+          "last": "2026-12-08T02:18:00Z",
           "step": 159,
           "lines": [
             "11:09 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #10 this session) First edit of C:\\projects…",
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:17:28Z",
-          "step": 34,
+          "last": "2026-12-08T02:18:15Z",
+          "step": 37,
           "lines": []
         }
       },
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T02:17:22Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:18:18Z",
           "step": 147,
           "lines": []
         }
@@ -69,9 +69,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:17:24Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:17:33Z",
           "step": 26,
           "lines": []
         }
