@@ -1,11 +1,20 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:08:19Z",
+    "heartbeat": "2026-12-08T01:08:25Z",
     "cards": [
       {
         "no": 26,
-        "since": "2026-12-08T01:08:17Z"
+        "since": "2026-12-08T01:08:17Z",
+        "live": {
+          "project": "1208 0318",
+          "private": true,
+          "activity": "세션 시작",
+          "kind": "start",
+          "last": "2026-12-08T01:08:25Z",
+          "step": 0,
+          "lines": []
+        }
       },
       {
         "no": 33,
@@ -41,13 +50,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 신호 코드 본문과 PC 감시 읽는 쪽 확인",
+          "activity": "명령: PC 감시의 control.json 읽기와 Codex 진행 확인",
           "kind": "run",
-          "last": "2026-12-08T01:08:16Z",
-          "step": 16,
+          "last": "2026-12-08T01:08:24Z",
+          "step": 17,
           "lines": [
-            "10:06 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…",
-            "10:06 명령: 설정 저장소 최신화 후 35번 카드 찾기",
             "10:06 명령: 35번 카드 줄과 대장 머리말 보기",
             "10:06 명령: 카드 35를 진행 중으로 바꿔 올리기",
             "10:06 명령: 커밋·push 상태 확인",
@@ -65,7 +72,9 @@
             "10:08 명령: Codex 1회차 코드 검토 시작",
             "10:08 Codex가 도는 동안 저도 코드를 직접 읽어 봅니다.",
             "10:08 명령: 현황판의 신호 관련 코드 위치 찾기",
-            "10:08 명령: 신호 코드 본문과 PC 감시 읽는 쪽 확인"
+            "10:08 명령: 신호 코드 본문과 PC 감시 읽는 쪽 확인",
+            "10:08 ↳ 오류: Exit code 128 내가 다시 컴퓨터 켜서 시작 버튼 누르면 개발이나 작업 시작 할 수 있도록 만들어.\" 누르면 db의 control/dev 한 줄이 바뀐다(화면 표시용).…",
+            "10:08 명령: PC 감시의 control.json 읽기와 Codex 진행 확인"
           ]
         }
       }
