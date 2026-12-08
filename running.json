@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:10:48Z",
+    "heartbeat": "2026-12-08T02:10:57Z",
     "cards": [
       {
         "no": 33,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "고치기: 실행방법.md",
           "kind": "edit",
-          "last": "2026-12-08T02:10:47Z",
-          "step": 148,
+          "last": "2026-12-08T02:10:56Z",
+          "step": 149,
           "lines": [
-            "11:03 고치기: dev-watch-control.test.mjs",
             "11:03 고치기: dev-watch-sandbox.tests.ps1",
             "11:03 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head -5",
             "11:04 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /c/projects/_codex-out/sb.txt 2>&1; echo exit=$?; icon…",
@@ -33,7 +32,8 @@
             "11:09 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #10 this session) First edit of C:\\projects…",
             "11:10 고치기: 매뉴얼.md",
             "11:10 고치기: 실행방법.md",
-            "11:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…"
+            "11:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…",
+            "11:10 고치기: 실행방법.md"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:10:49Z",
-          "step": 10,
+          "last": "2026-12-08T02:10:55Z",
+          "step": 11,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:10:48Z",
+          "last": "2026-12-08T02:10:53Z",
           "step": 130,
           "lines": []
         }
@@ -71,7 +71,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:10:48Z",
+          "last": "2026-12-08T02:10:57Z",
           "step": 16,
           "lines": []
         }
