@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:54:49Z",
+    "heartbeat": "2026-12-08T07:54:59Z",
     "cards": [
       {
         "no": 43,
@@ -9,16 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 명령: BASE 정의 읽기",
-          "kind": "run",
-          "last": "2026-12-08T07:54:45Z",
-          "step": 229,
+          "activity": "[하위] 도구: browser_navigate",
+          "kind": "tool",
+          "last": "2026-12-08T07:54:58Z",
+          "step": 234,
           "lines": [
-            "16:50 [하위] 명령: 설정의 session-live 훅과 실제 claude-settings 코드 비교",
-            "16:50 [하위] 명령: 현재 대화 파일 내용과 claude 프로세스 확인",
-            "16:51 [하위] 명령: session-live.mjs 읽기",
-            "16:51 [하위] 명령: 최근 대화 id 해시와 대화 파일 이름 대조",
-            "16:51 [하위] 명령: running-report.mjs 앞부분 읽기",
             "16:51 [하위] 명령: publicLive·isPrivate 확인",
             "16:51 [하위] 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
             "16:51 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
@@ -33,7 +28,12 @@
             "16:54 [하위] 명령: live.html이 읽는 자료와 sessions 처리 위치 찾기",
             "16:54 [하위] 명령: live.html의 대화 그리기 부분 읽기",
             "16:54 [하위] 명령: BASE 경로와 기준 상수 확인",
-            "16:54 [하위] 명령: BASE 정의 읽기"
+            "16:54 [하위] 명령: BASE 정의 읽기",
+            "16:54 [하위] 명령: 화면 재현용 가짜 자료 서버 작성",
+            "16:54 [하위] 명령: 로컬 서버 띄우기",
+            "16:54 [하위] 도구: ToolSearch",
+            "16:54 [하위] 도구: browser_resize",
+            "16:54 [하위] 도구: browser_navigate"
           ]
         }
       }
@@ -62,16 +62,11 @@
         "live": {
           "project": "card43-2-verify",
           "private": false,
-          "activity": "명령: BASE 정의 읽기",
-          "kind": "run",
-          "last": "2026-12-08T07:54:37Z",
-          "step": 37,
+          "activity": "도구: browser_navigate",
+          "kind": "tool",
+          "last": "2026-12-08T07:54:58Z",
+          "step": 42,
           "lines": [
-            "16:50 명령: 시험 결과 요약 보기",
-            "16:50 명령: 시험 이름 목록 보기",
-            "16:50 명령: 설정의 session-live 훅과 실제 claude-settings 코드 비교",
-            "16:50 명령: 현재 대화 파일 내용과 claude 프로세스 확인",
-            "16:51 명령: session-live.mjs 읽기",
             "16:51 명령: 최근 대화 id 해시와 대화 파일 이름 대조",
             "16:51 명령: running-report.mjs 앞부분 읽기",
             "16:51 명령: publicLive·isPrivate 확인",
@@ -86,7 +81,12 @@
             "16:54 명령: live.html이 읽는 자료와 sessions 처리 위치 찾기",
             "16:54 명령: live.html의 대화 그리기 부분 읽기",
             "16:54 명령: BASE 경로와 기준 상수 확인",
-            "16:54 명령: BASE 정의 읽기"
+            "16:54 명령: BASE 정의 읽기",
+            "16:54 명령: 화면 재현용 가짜 자료 서버 작성",
+            "16:54 명령: 로컬 서버 띄우기",
+            "16:54 도구: ToolSearch",
+            "16:54 도구: browser_resize",
+            "16:54 도구: browser_navigate"
           ]
         }
       }
