@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:58:24Z",
+    "heartbeat": "2026-12-08T01:58:33Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch.ps1",
-          "kind": "edit",
-          "last": "2026-12-08T01:58:22Z",
-          "step": 127,
+          "activity": "명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3",
+          "kind": "run",
+          "last": "2026-12-08T01:58:32Z",
+          "step": 129,
           "lines": [
-            "10:48 고치기: dev-watch-sandbox.tests.ps1",
-            "10:49 PID 재사용 단위 시험도 `dev-watch.tests.ps1`에 더합니다.",
             "10:49 고치기: dev-watch.tests.ps1",
             "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…",
             "10:49 고치기: dev-watch.tests.ps1",
@@ -33,7 +31,9 @@
             "10:58 고치기: dev-watch.ps1",
             "10:58 고치기: dev-watch-lib.ps1",
             "10:58 명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag' -B2 -A3 scripts/dev-watch.ps1",
-            "10:58 고치기: dev-watch.ps1"
+            "10:58 고치기: dev-watch.ps1",
+            "10:58 고치기: dev-watch.ps1",
+            "10:58 명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:58:23Z",
-          "step": 95,
+          "last": "2026-12-08T01:58:28Z",
+          "step": 96,
           "lines": []
         }
       },
