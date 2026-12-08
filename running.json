@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:25:36Z",
+    "heartbeat": "2026-12-08T01:25:41Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:25:35Z",
-          "step": 23,
+          "activity": "명령: sed -n 240,340p scripts/dev-watch-lib.ps1",
+          "kind": "run",
+          "last": "2026-12-08T01:25:41Z",
+          "step": 24,
           "lines": [
-            "10:07 명령: git diff master...origin/claude/33-dev-watch-stop -- scripts/ .gitignore",
             "10:07 읽기: br4nbegxc.txt",
             "10:07 명령: git worktree add -q ../claude-settings-card33 origin/claude/33-dev-watch-stop 2>&1 | tail -2; cd ../claude-settings-card33 && git checkout -q -B clau…",
             "10:07 명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff origin/master 2>&1 | tail -3; git merge --abort 2>/dev/nul…",
@@ -33,7 +32,8 @@
             "10:15 Codex 자리가 비었는지 확인하고, 비었으면 검토를 맡깁니다.",
             "10:15 명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep -c lock); s=$(ls | grep -c '^claude-settings'); [ \"$s…",
             "10:25 명령: cd /c/projects/claude-settings-card33 && sed -n 1,27p scripts/dev-watch.ps1",
-            "10:25 명령: grep -n \"running-report\\|results-publish\\|GetFolderPath\\|\\$csm\\|ai-meeting\\|Start-Process\\|schtasks\\|ieum-status\\|git push\" scripts/dev-watch.ps1 | h…"
+            "10:25 명령: grep -n \"running-report\\|results-publish\\|GetFolderPath\\|\\$csm\\|ai-meeting\\|Start-Process\\|schtasks\\|ieum-status\\|git push\" scripts/dev-watch.ps1 | h…",
+            "10:25 명령: sed -n 240,340p scripts/dev-watch-lib.ps1"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:25:27Z",
+          "last": "2026-12-08T01:25:40Z",
           "step": 11,
           "lines": []
         }
