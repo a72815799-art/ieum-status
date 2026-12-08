@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:46:26Z",
+    "heartbeat": "2026-12-08T01:46:33Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch-lib.ps1",
-          "kind": "edit",
-          "last": "2026-12-08T01:46:25Z",
-          "step": 92,
+          "activity": "명령: grep -n \"boot = \\|\\$alive = \\|^\\$boot\\|LiveLocks\\|resume\\|deadIds += \\|Remove-Item \\$lf.FullNam…",
+          "kind": "run",
+          "last": "2026-12-08T01:46:29Z",
+          "step": 93,
           "lines": [
-            "10:40 명령: grep -c \"Codex 1회차\" scripts/test/dev-watch-control.test.mjs; node --test scripts/test/dev-watch-control.test.mjs scripts/test/stop-guard.test.mjs scr…",
             "10:40 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -B2 -A12 \"not ok 1\" | head -30",
             "10:41 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|AssertionError\" | head -10",
             "10:41 고치기: dev-watch-control.test.mjs",
@@ -33,7 +32,8 @@
             "10:46 명령: cd /c/projects/claude-settings-card33 && grep -n \"function Test-LockDead\" -A22 scripts/dev-watch-lib.ps1 | head -30; grep -n \"function Read-ControlCo…",
             "10:46 고치기: dev-watch-lib.ps1",
             "10:46 고치기: dev-watch-lib.ps1",
-            "10:46 고치기: dev-watch-lib.ps1"
+            "10:46 고치기: dev-watch-lib.ps1",
+            "10:46 명령: grep -n \"boot = \\|\\$alive = \\|^\\$boot\\|LiveLocks\\|resume\\|deadIds += \\|Remove-Item \\$lf.FullName\\|& claude -p\" scripts/dev-watch.ps1"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-08T01:46:23Z",
-          "step": 69,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-08T01:46:33Z",
+          "step": 70,
           "lines": []
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:46:25Z",
-          "step": 38,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-08T01:46:30Z",
+          "step": 39,
           "lines": []
         }
       }
