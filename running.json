@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:40:10Z",
+    "heartbeat": "2026-12-08T04:40:20Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "읽기: live.html",
-          "kind": "read",
-          "last": "2026-12-08T04:40:09Z",
-          "step": 68,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T04:40:19Z",
+          "step": 70,
           "lines": [
-            "13:38 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
-            "13:38 명령: git rev-parse stash@{0} && git checkout --theirs .hook-test.log && git reset -q .hook-test.log && git stash drop -q && git status -sb | head -3; git …",
             "13:38 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "13:38 명령: git show stash@{0}:.hook-test.log > .hook-test.log && git reset -q .hook-test.log; git status -sb | head -3; git log origin/master --oneline -1",
             "13:38 둘 다 올라갔습니다. Codex 자리가 비어 있어 코드 검토를 맡깁니다.",
@@ -33,7 +31,9 @@
             "13:39 명령: sed -n 1,80p scripts/live-format.mjs | grep -n \"activity\" ; grep -n \"activity\" scripts/live-run.mjs | head",
             "13:39 명령: grep -n \"activity = {\" scripts/live-format.mjs; sed -n 15,40p scripts/live-format.mjs",
             "13:40 고치기: live.html",
-            "13:40 읽기: live.html"
+            "13:40 읽기: live.html",
+            "13:40 고치기: live.html",
+            "13:40 고치기: live.html"
           ]
         }
       }
