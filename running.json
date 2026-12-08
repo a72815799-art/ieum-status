@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:31:20Z",
+    "heartbeat": "2026-12-08T04:31:30Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "도구: browser_take_screenshot",
-          "kind": "tool",
-          "last": "2026-12-08T04:31:19Z",
-          "step": 47,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T04:31:29Z",
+          "step": 50,
           "lines": [
-            "13:26 명령: sed -n 139,152p scripts/test/live-html.test.mjs",
-            "13:26 명령: cd /c/projects && sed -i \"s| assert.match(tops\\[0\\].text, /지금: 정상/);| assert.match(tops[0].text, /마지막으로 하던 일\\\\\\\\(\\\\\\\\d{2}:\\\\\\\\d{2} 기준\\\\\\\\): 정상/); // …",
-            "13:26 Sed escaping went wrong; fixing with Edit instead.",
             "13:26 읽기: live-html.test.mjs",
             "13:26 읽기: live.html",
             "13:26 고치기: live-html.test.mjs",
@@ -33,7 +30,10 @@
             "13:31 도구: ToolSearch",
             "13:31 도구: browser_navigate",
             "13:31 도구: browser_evaluate",
-            "13:31 도구: browser_take_screenshot"
+            "13:31 도구: browser_take_screenshot",
+            "13:31 도구: browser_resize",
+            "13:31 도구: browser_take_screenshot",
+            "13:31 읽기: pc.png"
           ]
         }
       }
