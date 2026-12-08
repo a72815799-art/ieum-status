@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:58:08Z",
+    "heartbeat": "2026-12-08T01:58:24Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag'…",
-          "kind": "run",
-          "last": "2026-12-08T01:58:07Z",
-          "step": 126,
+          "activity": "고치기: dev-watch.ps1",
+          "kind": "edit",
+          "last": "2026-12-08T01:58:22Z",
+          "step": 127,
           "lines": [
-            "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:49 PID 재사용 단위 시험도 `dev-watch.tests.ps1`에 더합니다.",
             "10:49 고치기: dev-watch.tests.ps1",
@@ -33,7 +32,8 @@
             "10:56 명령: until [ -s /c/projects/_codex-out/card33-r3.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r3.md",
             "10:58 고치기: dev-watch.ps1",
             "10:58 고치기: dev-watch-lib.ps1",
-            "10:58 명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag' -B2 -A3 scripts/dev-watch.ps1"
+            "10:58 명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag' -B2 -A3 scripts/dev-watch.ps1",
+            "10:58 고치기: dev-watch.ps1"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T01:58:08Z",
-          "step": 94,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:58:23Z",
+          "step": 95,
           "lines": []
         }
       },
