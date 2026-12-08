@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:26:18Z",
+    "heartbeat": "2026-12-08T01:26:28Z",
     "cards": [
       {
         "no": 33,
@@ -9,14 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:26:18Z",
-          "step": 26,
+          "activity": "명령: sed -i 's/^\\$ErrorActionPreference = \"Stop\"/$ErrorActionPreference = \"Continue\"/' run.ps1 && rm…",
+          "kind": "run",
+          "last": "2026-12-08T01:26:25Z",
+          "step": 28,
           "lines": [
-            "10:07 명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff origin/master 2>&1 | tail -3; git merge --abort 2>/dev/nul…",
-            "10:07 Master와 충돌 없음. 이제 PC에서 PowerShell 시험과 Node 시험을 돌립니다.",
-            "10:07 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tail -15; node --test scripts/test/ 2>&1 | grep -E \"^# (p…",
             "10:09 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^not ok|✖\" | head -20",
             "10:12 명령: cd /c/projects/claude-settings && git stash list | head -2; git -C /c/projects/claude-settings status -s | head; cd /c/projects/claude-settings && gi…",
             "10:14 명령: cd /c/projects/claude-settings-card33 && grep -l \"두 clone의 push 충돌\" scripts/test/*.mjs; for i in 1 2; do node --test --test-name-pattern=\"두 clone\" $(…",
@@ -33,7 +30,10 @@
             "10:25 명령: grep -n \"running-report\\|results-publish\\|GetFolderPath\\|\\$csm\\|ai-meeting\\|Start-Process\\|schtasks\\|ieum-status\\|git push\" scripts/dev-watch.ps1 | h…",
             "10:25 명령: sed -n 240,340p scripts/dev-watch-lib.ps1",
             "10:26 명령: mkdir -p /c/projects/_codex-out/sb33 && cat > /c/projects/_codex-out/sb33/run.ps1 <<'EOF' param([string]$Src, [string]$T) $ErrorActionPreference = \"S…",
-            "10:26 명령: cd /c/projects/_codex-out/sb33 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 -Src \"C:\\\\proje…"
+            "10:26 명령: cd /c/projects/_codex-out/sb33 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 -Src \"C:\\\\proje…",
+            "10:26 명령: sed -i 's/^\\$ErrorActionPreference = \"Stop\"/$ErrorActionPreference = \"Continue\"/' run.ps1 && rm -rf t1 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; pow…",
+            "10:26 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "10:26 명령: sed -i 's/^\\$ErrorActionPreference = \"Stop\"/$ErrorActionPreference = \"Continue\"/' run.ps1 && rm -rf t1 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; pow…"
           ]
         }
       },
@@ -56,13 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 카드 35 상태를 검증 요청으로 바꿔 올리기",
+          "activity": "명령: 연결 폴더 끊고 작업트리 정리, 상태 보고",
           "kind": "run",
-          "last": "2026-12-08T01:26:15Z",
-          "step": 66,
+          "last": "2026-12-08T01:26:27Z",
+          "step": 67,
           "lines": [
-            "10:19 명령: 타이머가 가려졌는지 찾기",
-            "10:19 명령: 가짜 커넥터 코드 보기",
             "10:19 명령: 페이지 오류와 콘솔 출력 보기",
             "10:19 명령: 페이지 상태 변수 찍기",
             "10:20 명령: 전체 출력 보기",
@@ -80,7 +78,9 @@
             "10:25 명령: 매뉴얼 PDF 만들고 브랜치 올리기",
             "10:25 명령: 원격 브랜치 최신 커밋 확인",
             "10:26 브랜치 올림 확인(e8370e8). 이제 작업대장 카드를 '검증 요청'으로 바꿉니다.",
-            "10:26 명령: 카드 35 상태를 검증 요청으로 바꿔 올리기"
+            "10:26 명령: 카드 35 상태를 검증 요청으로 바꿔 올리기",
+            "10:26 카드 올림 완료. 검토용 작업트리를 정리합니다(연결 폴더를 먼저 안전하게 끊어서 원본 playwright를 건드리지 않게).",
+            "10:26 명령: 연결 폴더 끊고 작업트리 정리, 상태 보고"
           ]
         }
       }
