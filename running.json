@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:08:25Z",
+    "heartbeat": "2026-12-08T01:08:31Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "세션 시작",
-          "kind": "start",
-          "last": "2026-12-08T01:08:25Z",
-          "step": 0,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:08:30Z",
+          "step": 1,
           "lines": []
         }
       },
@@ -50,9 +50,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: PC 감시의 control.json 읽기와 Codex 진행 확인",
-          "kind": "run",
-          "last": "2026-12-08T01:08:24Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:08:30Z",
           "step": 17,
           "lines": [
             "10:06 명령: 35번 카드 줄과 대장 머리말 보기",
