@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:55:59Z",
+    "heartbeat": "2026-12-08T01:56:04Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: cat >> docs/카드33/REVIEW.md <<'EOF' ## 2회차 (2026-12-08, 대상 d5adda1) — 판정: 수정 필요, 지적 7 + 1회차 미반영 …",
           "kind": "run",
-          "last": "2026-12-08T01:55:57Z",
+          "last": "2026-12-08T01:56:03Z",
           "step": 120,
           "lines": [
             "10:48 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:55:58Z",
+          "last": "2026-12-08T01:56:03Z",
           "step": 89,
           "lines": []
         }
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:55:09Z",
-          "step": 75,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:56:03Z",
+          "step": 76,
           "lines": []
         }
       }
