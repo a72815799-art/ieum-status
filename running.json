@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:30:05Z",
+    "heartbeat": "2026-12-08T02:30:10Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c1…",
-          "kind": "run",
-          "last": "2026-12-08T02:30:04Z",
-          "step": 184,
+          "activity": "[하위] 고치기: 검증보고_카드33_PC.md",
+          "kind": "edit",
+          "last": "2026-12-08T02:30:09Z",
+          "step": 185,
           "lines": [
-            "11:25 [하위] 명령: git diff origin/master...HEAD -- scripts/dev-watch.ps1 scripts/dev-watch-lib.ps1",
             "11:25 [하위] 명령: cat scripts/stop-check.mjs; git diff origin/master...HEAD -- scripts/stop-guard.mjs scripts/install-hooks.mjs scripts/sync-rules.mjs .gitignore",
             "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
             "11:26 [하위] 명령: sed -n 1,22p scripts/dev-watch.ps1; grep -n 'csm\\|live-run\\|Start-Process' scripts/dev-watch.ps1 | head -20; grep -n 'live-run\\|claude' scripts/…",
@@ -33,7 +32,8 @@
             "11:29 [하위] 명령: $t = Get-ScheduledTask -TaskName \"이음랩 개발실 감시\"; $t.Settings | Select-Object DisallowStartIfOnBatteries, StopIfGoingOnBatteries, StartWhenAvailabl…",
             "11:29 [하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c136c21/tasks/bu08clwa1.output\"; ls -la /tmp/v33/t7.txt;…",
             "11:29 [하위] 쓰기: 검증보고_카드33_PC.md",
-            "11:30 [하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c136c21/tasks/bu08clwa1.output\" | tail -3; grep -a \"✖\" /…"
+            "11:30 [하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c136c21/tasks/bu08clwa1.output\" | tail -3; grep -a \"✖\" /…",
+            "11:30 [하위] 고치기: 검증보고_카드33_PC.md"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:30:01Z",
+          "last": "2026-12-08T02:30:06Z",
           "step": 207,
           "lines": []
         }
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:30:04Z",
+          "last": "2026-12-08T02:30:07Z",
           "step": 49,
           "lines": []
         }
