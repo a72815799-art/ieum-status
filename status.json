@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "work",
-    "stage": "시작",
+    "state": "idle",
+    "stage": "멈춤",
     "project": "zz-c43-smoke",
-    "at": "2026-12-08T07:11:41Z"
+    "at": "2026-12-08T07:12:01Z"
   },
   {
     "id": "fd",
