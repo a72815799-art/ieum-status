@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:11:28Z",
+    "heartbeat": "2026-12-08T01:11:33Z",
     "cards": [
       {
         "no": 26,
@@ -51,12 +51,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "Now add UI tests for the two new paths and a unit test for isError.",
-          "kind": "say",
-          "last": "2026-12-08T01:11:21Z",
-          "step": 30,
+          "activity": "명령: 새 경우 시험 추가",
+          "kind": "run",
+          "last": "2026-12-08T01:11:32Z",
+          "step": 31,
           "lines": [
-            "10:08 명령: 신호 코드 본문과 PC 감시 읽는 쪽 확인",
             "10:08 ↳ 오류: Exit code 128 내가 다시 컴퓨터 켜서 시작 버튼 누르면 개발이나 작업 시작 할 수 있도록 만들어.\" 누르면 db의 control/dev 한 줄이 바뀐다(화면 표시용).…",
             "10:08 명령: PC 감시의 control.json 읽기와 Codex 진행 확인",
             "10:08 명령: Codex 결과 파일 기다리기(최대 9분)",
@@ -75,7 +74,8 @@
             "10:11 찾기: 현황판\\.html|CONTROL-SIGNAL",
             "10:11 고치기: 현황판.html",
             "10:11 고치기: control-signal-ui.test.mjs",
-            "10:11 Now add UI tests for the two new paths and a unit test for isError."
+            "10:11 Now add UI tests for the two new paths and a unit test for isError.",
+            "10:11 명령: 새 경우 시험 추가"
           ]
         }
       }
