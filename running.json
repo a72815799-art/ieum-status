@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:26:44Z",
+    "heartbeat": "2026-12-08T01:26:48Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:26:44Z",
-          "step": 29,
+          "activity": "명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done;…",
+          "kind": "run",
+          "last": "2026-12-08T01:26:48Z",
+          "step": 30,
           "lines": [
-            "10:14 명령: cd /c/projects/claude-settings-card33 && grep -l \"두 clone의 push 충돌\" scripts/test/*.mjs; for i in 1 2; do node --test --test-name-pattern=\"두 clone\" $(…",
-            "10:15 단독으로 돌리면 통과(흔들리는 시간 시험, 이번 변경과 무관한 파일). 이제 Codex 자리를 확인하고 검토를 맡깁니다.",
             "10:15 명령: cd /c/projects/claude-settings && git worktree remove --force ../cs-master-check; mkdir -p .codex-slots; find .codex-slots -name '*.lock' -mmin +40 -…",
             "10:15 명령: date '+%H:%M'; ls -la --time-style=+%H:%M /c/projects/claude-settings/.codex-slots/; cat /c/projects/claude-settings/.codex-slots/*.lock",
             "10:15 명령: cd /c/projects/claude-settings-card33 && grep -n \"claude -p\\|IEUM_DEV_WATCH_ID\\|Start-Process powershell\\|New-RunnerText\" scripts/dev-watch.ps1 scrip…",
@@ -33,7 +31,9 @@
             "10:26 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "10:26 명령: sed -i 's/^\\$ErrorActionPreference = \"Stop\"/$ErrorActionPreference = \"Continue\"/' run.ps1 && rm -rf t1 && T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; pow…",
             "10:26 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev-watch.ps1 2>&1 | iconv -f c…",
-            "10:26 ↳ 오류: Exit code 1 2026-12-08 10:26 켤 때 감시 시작 프로그램을 깔았음(시작 프로그램 폴더 ieum-dev-watch.vbs) cat: ''$'\\354\\240\\2…"
+            "10:26 ↳ 오류: Exit code 1 2026-12-08 10:26 켤 때 감시 시작 프로그램을 깔았음(시작 프로그램 폴더 ieum-dev-watch.vbs) cat: ''$'\\354\\240\\2…",
+            "10:26 한글 경로가 깨졌습니다(시험 장치 파일에 BOM이 없어서). 장치 파일만 고쳐 다시 돌립니다.",
+            "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…"
           ]
         }
       },
