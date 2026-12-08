@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:25:23Z",
+    "heartbeat": "2026-12-08T01:25:28Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings-card33 && sed -n 1,27p scripts/dev-watch.ps1",
-          "kind": "run",
-          "last": "2026-12-08T01:25:22Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:25:27Z",
           "step": 22,
           "lines": [
             "10:06 명령: git status -sb | head -3; node scripts/status-report.mjs dev work 검토 claude-settings; cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; git fetch -q origin; git…",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:24:57Z",
+          "last": "2026-12-08T01:25:27Z",
           "step": 11,
           "lines": []
         }
@@ -56,12 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:25:15Z",
-          "step": 61,
+          "activity": "명령: 문서 고치고 검토 기록 마감, Codex 자리 반납",
+          "kind": "run",
+          "last": "2026-12-08T01:25:26Z",
+          "step": 62,
           "lines": [
-            "10:16 명령: 기한 시험 추가 후 전체 실행",
             "10:17 명령: 실패한 시험 원인 보기",
             "10:17 명령: 실패 때 화면 글자 찍어 보기",
             "10:17 명령: 기한 값이 페이지에 들어가는지 확인",
@@ -80,7 +79,8 @@
             "10:20 명령: 3회차 기록·커밋 후 4회차 검토",
             "10:22 명령: 늦은 요청이 쓰지 않게 고치고 시험",
             "10:23 명령: 4회차 기록·커밋 후 5회차 검토",
-            "10:25 명령: 실행방법 문서 보기"
+            "10:25 명령: 실행방법 문서 보기",
+            "10:25 명령: 문서 고치고 검토 기록 마감, Codex 자리 반납"
           ]
         }
       }
