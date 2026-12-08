@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:31:07Z",
+    "heartbeat": "2026-12-08T01:31:12Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch-lib.ps1",
-          "kind": "edit",
-          "last": "2026-12-08T01:31:06Z",
-          "step": 48,
+          "activity": "명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1",
+          "kind": "run",
+          "last": "2026-12-08T01:31:10Z",
+          "step": 49,
           "lines": [
-            "10:27 명령: sleep 70; cd /c/projects/_codex-out/sb33/t1/root/claude-settings && ls -a | grep lock; printf '99991' > .dev-watch-card92.lock; printf '{\"command\":\"s…",
             "10:27 ↳ 오류: <tool_use_error>Blocked: sleep 70 followed by: cd /c/projects/_codex-out/sb33/t1/root/claude-settin…",
             "10:27 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && until [ ! -f .dev-watch-card91.lock ]; do sleep 3; done; ls -a | grep lock; printf '99991' …",
             "10:28 기준 4 확인: 죽은 PID가 적힌 잠금을 감시가 스스로 지우고 카드 92를 이어받아 다시 띄웠습니다. Codex 자리를 다시 봅니다.",
@@ -33,7 +32,8 @@
             "10:30 고치기: dev-watch-lib.ps1",
             "10:30 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
             "10:30 고치기: dev-watch-lib.ps1",
-            "10:31 고치기: dev-watch-lib.ps1"
+            "10:31 고치기: dev-watch-lib.ps1",
+            "10:31 명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:31:07Z",
-          "step": 34,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:31:10Z",
+          "step": 35,
           "lines": []
         }
       }
