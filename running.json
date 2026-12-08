@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:46:10Z",
+    "heartbeat": "2026-12-08T01:46:19Z",
     "cards": [
       {
         "no": 33,
@@ -9,14 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:46:09Z",
-          "step": 89,
+          "activity": "고치기: dev-watch-lib.ps1",
+          "kind": "edit",
+          "last": "2026-12-08T01:46:19Z",
+          "step": 92,
           "lines": [
-            "10:39 고치기: dev-watch-control.test.mjs",
-            "10:39 고치기: dev-watch-control.test.mjs",
-            "10:39 고치기: dev-watch-control.test.mjs",
             "10:40 명령: grep -c \"Codex 1회차\" scripts/test/dev-watch-control.test.mjs; node --test scripts/test/dev-watch-control.test.mjs scripts/test/stop-guard.test.mjs scr…",
             "10:40 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -B2 -A12 \"not ok 1\" | head -30",
             "10:41 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|AssertionError\" | head -10",
@@ -33,7 +30,10 @@
             "10:44 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/매뉴얼.md; ls \"$USERPROFILE/Documents/이음랩/\" 2>/dev/null | head; ls \"$USERPROFILE/Documents/이음랩/cl…",
             "10:44 ↳ 오류: Exit code 2 # 매뉴얼 — ⏸중단 / ▶시작 단추 (성화용) ## 한 줄로 PC를 끄기 전에 현황판에서 **⏸중단**을 누르고, 다시 켜면 **▶시작**을 누르세요. 나…",
             "10:44 명령: until [ -s /c/projects/_codex-out/card33-r2.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r2.md",
-            "10:46 명령: cd /c/projects/claude-settings-card33 && grep -n \"function Test-LockDead\" -A22 scripts/dev-watch-lib.ps1 | head -30; grep -n \"function Read-ControlCo…"
+            "10:46 명령: cd /c/projects/claude-settings-card33 && grep -n \"function Test-LockDead\" -A22 scripts/dev-watch-lib.ps1 | head -30; grep -n \"function Read-ControlCo…",
+            "10:46 고치기: dev-watch-lib.ps1",
+            "10:46 고치기: dev-watch-lib.ps1",
+            "10:46 고치기: dev-watch-lib.ps1"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:46:09Z",
-          "step": 67,
+          "last": "2026-12-08T01:46:18Z",
+          "step": 68,
           "lines": []
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T01:46:10Z",
-          "step": 37,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:46:17Z",
+          "step": 38,
           "lines": []
         }
       }
