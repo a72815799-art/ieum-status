@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:28:31Z",
+    "heartbeat": "2026-12-08T01:28:36Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "도구: Monitor",
-          "kind": "tool",
-          "last": "2026-12-08T01:28:30Z",
-          "step": 42,
+          "activity": "명령: until [ -s /c/projects/_codex-out/card33-r1.md ]; do sleep 15; done; cat /c/projects/_codex-out…",
+          "kind": "run",
+          "last": "2026-12-08T01:28:34Z",
+          "step": 43,
           "lines": [
-            "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…",
             "10:26 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…",
             "10:27 기준 2 확인: 중단 상태에서 두 회차 모두 세션이 하나도 뜨지 않았습니다. 이제 기준 3(시작 신호 → 다음 회차에 카드가 뜸).",
@@ -33,7 +32,8 @@
             "10:28 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/최종보고.md; cat docs/카드33/실행방법.md",
             "10:28 도구: ToolSearch",
             "10:28 명령: until [ -s /c/projects/_codex-out/card33-r1.md ] || ! pgrep -f \"codex\" >/dev/null; do sleep 10; done; ls -la /c/projects/_codex-out/; tail -c 300 /c/…",
-            "10:28 도구: Monitor"
+            "10:28 도구: Monitor",
+            "10:28 명령: until [ -s /c/projects/_codex-out/card33-r1.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r1.md"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:28:30Z",
-          "step": 18,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:28:36Z",
+          "step": 19,
           "lines": []
         }
       }
