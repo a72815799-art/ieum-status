@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:48:20Z",
+    "heartbeat": "2026-12-08T01:48:33Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: stop-guard.test.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T01:48:20Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:48:33Z",
           "step": 107,
           "lines": [
             "10:46 고치기: dev-watch-lib.ps1",
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:48:20Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T01:48:22Z",
           "step": 81,
           "lines": []
         }
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T01:48:19Z",
-          "step": 50,
+          "last": "2026-12-08T01:48:31Z",
+          "step": 52,
           "lines": []
         }
       }
