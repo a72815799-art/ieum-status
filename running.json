@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:43:33Z",
+    "heartbeat": "2026-12-08T01:43:42Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "전부 통과(Node 222/222, PowerShell 32/32, 임시 폴더 실기 16/16). 검토 기록을 남기고 커밋·push 뒤 Codex 2회차를 맡깁니다.",
-          "kind": "say",
-          "last": "2026-12-08T01:43:23Z",
-          "step": 81,
+          "activity": "쓰기: REVIEW.md",
+          "kind": "edit",
+          "last": "2026-12-08T01:43:39Z",
+          "step": 82,
           "lines": [
-            "10:34 명령: f=scripts/test/dev-watch-sandbox.tests.ps1 && head -c3 $f | od -An -tx1 && printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f && head -c3 scri…",
-            "10:35 시험 장치 쪽 문제입니다(가짜 세션이 8초 만에 끝나 중단 회차 전에 사라짐). 가짜 세션을 40초로 늘립니다.",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
@@ -33,7 +31,9 @@
             "10:41 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|AssertionError\" | head -10",
             "10:41 고치기: dev-watch-control.test.mjs",
             "10:41 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; git status --short",
-            "10:43 전부 통과(Node 222/222, PowerShell 32/32, 임시 폴더 실기 16/16). 검토 기록을 남기고 커밋·push 뒤 Codex 2회차를 맡깁니다."
+            "10:43 전부 통과(Node 222/222, PowerShell 32/32, 임시 폴더 실기 16/16). 검토 기록을 남기고 커밋·push 뒤 Codex 2회차를 맡깁니다.",
+            "10:43 쓰기: REVIEW.md",
+            "10:43 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:43:33Z",
-          "step": 63,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-08T01:43:41Z",
+          "step": 65,
           "lines": []
         }
       },
