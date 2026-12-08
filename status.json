@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "work",
-    "stage": "구현",
-    "project": "(생략)",
-    "at": "2026-12-08T07:04:29Z"
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "cs-dev-37-psych-report-inputs",
+    "at": "2026-12-08T07:11:20Z"
   },
   {
     "id": "fd",
