@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:55:24Z",
+    "heartbeat": "2026-12-08T06:55:35Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && cat /c/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/318…",
+          "activity": "명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR=/tmp/sl && mkdir -p /tmp/sl && rm…",
           "kind": "run",
-          "last": "2026-12-08T06:55:19Z",
-          "step": 57,
+          "last": "2026-12-08T06:55:31Z",
+          "step": 58,
           "lines": [
-            "15:51 고치기: sync-rules.mjs",
             "15:51 고치기: sync-rules.mjs",
             "15:51 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #4 this session) First edit of C:\\projects\\…",
             "15:51 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] An earlier edit to C:\\projects\\claude-settings\\scri…",
@@ -33,7 +32,8 @@
             "15:54 고치기: live.html",
             "15:55 찾기: KIND_PAST",
             "15:55 고치기: live.html",
-            "15:55 명령: cd /c/projects/claude-settings && cat /c/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/318aab8f-cf36-499d-bd61-85f03a7ca170/tasks/bqh8e7veu.outp…"
+            "15:55 명령: cd /c/projects/claude-settings && cat /c/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/318aab8f-cf36-499d-bd61-85f03a7ca170/tasks/bqh8e7veu.outp…",
+            "15:55 명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR=/tmp/sl && mkdir -p /tmp/sl && rm -f /tmp/sl/*; t0=$(date +%s%N); echo '{\"session_id\":\"…"
           ]
         }
       }
