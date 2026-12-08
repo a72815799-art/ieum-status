@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:16:30Z",
+    "heartbeat": "2026-12-08T01:16:46Z",
     "cards": [
       {
         "no": 26,
@@ -56,12 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 2회차 기록·커밋 후 3회차 검토",
-          "kind": "run",
-          "last": "2026-12-08T01:16:14Z",
-          "step": 41,
+          "activity": "찾기: 저장도 못 했어요",
+          "kind": "find",
+          "last": "2026-12-08T01:16:46Z",
+          "step": 42,
           "lines": [
-            "10:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\scrip…",
             "10:11 찾기: 현황판\\.html|CONTROL-SIGNAL",
             "10:11 고치기: 현황판.html",
             "10:11 고치기: control-signal-ui.test.mjs",
@@ -80,7 +79,8 @@
             "10:14 23/23 통과. 매뉴얼에 새로 생긴 빨간 줄 두 가지를 더하고 기록 후 3회차를 부릅니다.",
             "10:15 고치기: 매뉴얼.md",
             "10:15 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\docs\\…",
-            "10:15 명령: 2회차 기록·커밋 후 3회차 검토"
+            "10:15 명령: 2회차 기록·커밋 후 3회차 검토",
+            "10:16 찾기: 저장도 못 했어요"
           ]
         }
       }
