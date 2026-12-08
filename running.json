@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:13:38Z",
+    "heartbeat": "2026-12-08T02:13:45Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: git status | head -5 && git log --oneline -5 && git diff --stat origin/master...HEAD | tai…",
+          "activity": "[하위] 명령: cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; echo ======; cat docs/verify/검증보고_카드33.md",
           "kind": "run",
-          "last": "2026-12-08T02:13:37Z",
-          "step": 156,
+          "last": "2026-12-08T02:13:45Z",
+          "step": 157,
           "lines": [
-            "11:09 쓰기: 최종보고.md",
             "11:09 Manual: small updates to match the new behaviour.",
             "11:09 고치기: 매뉴얼.md",
             "11:09 명령: cat docs/카드33/실행방법.md | tail -6; ls /c/projects/*/node_modules/playwright 2>/dev/null -d | head -2; npx --no-install playwright --version 2>/dev/null…",
@@ -33,7 +32,8 @@
             "11:12 PC 검증팀(기억 없는 새 하위 세션)을 띄웁니다. 먼저 검증용 작업트리를 만듭니다.",
             "11:13 명령: cd /c/projects/claude-settings && git fetch -q origin && git worktree add -q ../claude-settings-verify33 -B verify/card33 origin/verify/card33 2>&1 |…",
             "11:13 하위 세션: 카드 33 PC 검증팀",
-            "11:13 [하위] 명령: git status | head -5 && git log --oneline -5 && git diff --stat origin/master...HEAD | tail -30 && ls docs/카드33 docs/verify"
+            "11:13 [하위] 명령: git status | head -5 && git log --oneline -5 && git diff --stat origin/master...HEAD | tail -30 && ls docs/카드33 docs/verify",
+            "11:13 [하위] 명령: cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; echo ======; cat docs/verify/검증보고_카드33.md"
           ]
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:13:37Z",
-          "step": 130,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:13:45Z",
+          "step": 131,
           "lines": []
         }
       },
@@ -71,7 +71,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:13:38Z",
+          "last": "2026-12-08T02:13:45Z",
           "step": 24,
           "lines": []
         }
