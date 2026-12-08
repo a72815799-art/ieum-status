@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:17:01Z",
+    "heartbeat": "2026-12-08T01:17:06Z",
     "cards": [
       {
         "no": 26,
@@ -58,7 +58,7 @@
           "private": false,
           "activity": "명령: 기한 시험 추가 후 전체 실행",
           "kind": "run",
-          "last": "2026-12-08T01:16:59Z",
+          "last": "2026-12-08T01:17:03Z",
           "step": 44,
           "lines": [
             "10:11 고치기: control-signal-ui.test.mjs",
