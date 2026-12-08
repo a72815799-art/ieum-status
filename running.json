@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:47:53Z",
+    "heartbeat": "2026-12-08T01:47:59Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
-          "kind": "run",
-          "last": "2026-12-08T01:47:53Z",
-          "step": 102,
+          "activity": "고치기: stop-guard.mjs",
+          "kind": "edit",
+          "last": "2026-12-08T01:47:59Z",
+          "step": 103,
           "lines": [
-            "10:44 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card33 && codex exec --sandbox …",
             "10:44 Codex 2회차가 도는 동안 결과 보고서를 갱신할 준비를 합니다.",
             "10:44 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/매뉴얼.md; ls \"$USERPROFILE/Documents/이음랩/\" 2>/dev/null | head; ls \"$USERPROFILE/Documents/이음랩/cl…",
             "10:44 ↳ 오류: Exit code 2 # 매뉴얼 — ⏸중단 / ▶시작 단추 (성화용) ## 한 줄로 PC를 끄기 전에 현황판에서 **⏸중단**을 누르고, 다시 켜면 **▶시작**을 누르세요. 나…",
@@ -33,7 +32,8 @@
             "10:47 고치기: dev-watch.ps1",
             "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
             "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
-            "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs"
+            "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
+            "10:47 고치기: stop-guard.mjs"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T01:47:47Z",
+          "last": "2026-12-08T01:47:58Z",
           "step": 79,
           "lines": []
         }
