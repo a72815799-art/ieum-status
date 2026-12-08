@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:48:13Z",
+    "heartbeat": "2026-12-08T04:48:23Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: for i in $(seq 1 20); do n=$(curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$…",
-          "kind": "run",
-          "last": "2026-12-08T04:48:13Z",
-          "step": 162,
+          "activity": "[하위] 쓰기: 검증보고_카드43-1_PC.md",
+          "kind": "edit",
+          "last": "2026-12-08T04:48:23Z",
+          "step": 164,
           "lines": [
-            "13:46 [하위] 도구: browser_take_screenshot",
-            "13:46 [하위] 도구: browser_resize",
-            "13:46 [하위] 도구: browser_take_screenshot",
             "13:46 [하위] 도구: browser_evaluate",
             "13:47 [하위] 명령: Scan diff for secrets; find server PID",
             "13:47 명령: cd /c/projects && grep -n \"(시각 없음) \\${s}\" ieum-status-dev/live.html; grep -n \"시각 없음) 명령 실행 중\" claude-settings/scripts/test/live-html.test.mjs",
@@ -33,7 +30,10 @@
             "13:48 코드는 올라갔습니다. 공개 주소에 반영됐는지 확인합니다.",
             "13:48 명령: sleep 50; curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\\|KIND_PAST\"",
             "13:48 ↳ 오류: <tool_use_error>Blocked: sleep 50 followed by: curl -s \"https://a72815799-art.github.io/ieum-status…",
-            "13:48 명령: for i in $(seq 1 20); do n=$(curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\"); [ \"$n\" -gt 0 ] …"
+            "13:48 명령: for i in $(seq 1 20); do n=$(curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\"); [ \"$n\" -gt 0 ] …",
+            "13:48 공개 주소에 반영됨. 검증팀 결과를 기다립니다.",
+            "13:48 명령: until [ -f \"/c/projects/claude-settings/docs/verify/검증보고_카드43-1_PC.md\" ]; do sleep 15; done; head -5 \"/c/projects/claude-settings/docs/verify/검증보고_카드…",
+            "13:48 [하위] 쓰기: 검증보고_카드43-1_PC.md"
           ]
         }
       }
