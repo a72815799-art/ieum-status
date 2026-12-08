@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:34:58Z",
+    "heartbeat": "2026-12-08T07:35:20Z",
     "cards": [
       {
         "no": 37,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:34:55Z",
-          "step": 29,
+          "last": "2026-12-08T07:35:15Z",
+          "step": 30,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 실패한 시험만 다시 실행",
-          "kind": "run",
-          "last": "2026-12-08T07:34:50Z",
-          "step": 164,
+          "activity": "읽기: running-report.test.mjs",
+          "kind": "read",
+          "last": "2026-12-08T07:35:19Z",
+          "step": 165,
           "lines": [
-            "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] An earlier edit to C:\\projects\\claude-settings-card…",
             "16:24 찾기: running-report\\.mjs|session-live\\.mjs",
             "16:25 명령: 작업트리 상태와 고칠 위치 확인",
             "16:25 읽기: running-report.mjs",
@@ -46,7 +45,8 @@
             "16:31 명령: 나머지 시험 파일 하나씩 실행",
             "16:32 2회차 지적 반영 후 시험을 돌리는 중입니다. running-report 하나가 실패해 원인을 봅니다.",
             "16:32 명령: 실패한 running-report 시험 내용 보기",
-            "16:34 명령: 실패한 시험만 다시 실행"
+            "16:34 명령: 실패한 시험만 다시 실행",
+            "16:35 읽기: running-report.test.mjs"
           ]
         }
       }
