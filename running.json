@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:58:01Z",
+    "heartbeat": "2026-12-08T01:58:08Z",
     "cards": [
       {
         "no": 33,
@@ -9,14 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:58:00Z",
-          "step": 123,
+          "activity": "명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag'…",
+          "kind": "run",
+          "last": "2026-12-08T01:58:07Z",
+          "step": 126,
           "lines": [
-            "10:48 고치기: dev-watch-sandbox.tests.ps1",
-            "10:48 고치기: dev-watch-sandbox.tests.ps1",
-            "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:49 PID 재사용 단위 시험도 `dev-watch.tests.ps1`에 더합니다.",
@@ -33,7 +30,10 @@
             "10:56 명령: sed -e 's/2회차 — claude-settings/3회차 — claude-settings/' -e 's/(d5adda1)/(2a3e790)/' -e 's/git diff db884ea..HEAD/git diff d5adda1..HEAD/' -e 's/검토 기록…",
             "10:56 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card33 && codex exec --sandbox …",
             "10:56 Codex 3회차가 돌고 있습니다. 끝나면 결과를 보고 진행합니다.",
-            "10:56 명령: until [ -s /c/projects/_codex-out/card33-r3.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r3.md"
+            "10:56 명령: until [ -s /c/projects/_codex-out/card33-r3.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r3.md",
+            "10:58 고치기: dev-watch.ps1",
+            "10:58 고치기: dev-watch-lib.ps1",
+            "10:58 명령: grep -n \"FromHours(3) })) {\" -A10 scripts/dev-watch.ps1; grep -n 'Set-Content -Path \\$stopFlag' -B2 -A3 scripts/dev-watch.ps1"
           ]
         }
       },
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:57:58Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T01:58:08Z",
           "step": 94,
           "lines": []
         }
