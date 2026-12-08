@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:54:59Z",
+    "heartbeat": "2026-12-08T07:55:09Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 도구: browser_navigate",
+          "activity": "[하위] 도구: browser_resize",
           "kind": "tool",
-          "last": "2026-12-08T07:54:58Z",
-          "step": 234,
+          "last": "2026-12-08T07:55:08Z",
+          "step": 237,
           "lines": [
-            "16:51 [하위] 명령: publicLive·isPrivate 확인",
-            "16:51 [하위] 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
-            "16:51 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "16:51 [하위] 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
             "16:52 [하위] 명령: 최근 공개 running.json 몇 개 내용 비교",
             "16:52 [하위] 명령: 분당 커밋 수 집계, live-run 보고 주기 확인",
@@ -33,7 +30,10 @@
             "16:54 [하위] 명령: 로컬 서버 띄우기",
             "16:54 [하위] 도구: ToolSearch",
             "16:54 [하위] 도구: browser_resize",
-            "16:54 [하위] 도구: browser_navigate"
+            "16:54 [하위] 도구: browser_navigate",
+            "16:55 [하위] 도구: browser_evaluate",
+            "16:55 [하위] 도구: browser_take_screenshot",
+            "16:55 [하위] 도구: browser_resize"
           ]
         }
       }
@@ -43,14 +43,14 @@
         "id": "eb243c2d",
         "since": "2026-12-08T07:43:25Z",
         "alive": true,
-        "work": false,
+        "work": true,
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "다음 말 기다림",
-          "kind": "wait",
-          "last": "2026-12-08T07:53:35Z",
-          "step": 50,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T07:55:08Z",
+          "step": 51,
           "lines": []
         }
       },
@@ -62,14 +62,11 @@
         "live": {
           "project": "card43-2-verify",
           "private": false,
-          "activity": "도구: browser_navigate",
+          "activity": "도구: browser_resize",
           "kind": "tool",
-          "last": "2026-12-08T07:54:58Z",
-          "step": 42,
+          "last": "2026-12-08T07:55:08Z",
+          "step": 45,
           "lines": [
-            "16:51 명령: 최근 대화 id 해시와 대화 파일 이름 대조",
-            "16:51 명령: running-report.mjs 앞부분 읽기",
-            "16:51 명령: publicLive·isPrivate 확인",
             "16:51 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
             "16:51 명령: 공개 현황판 저장소 받아 running.json 커밋 보기",
             "16:52 명령: 최근 공개 running.json 몇 개 내용 비교",
@@ -86,7 +83,10 @@
             "16:54 명령: 로컬 서버 띄우기",
             "16:54 도구: ToolSearch",
             "16:54 도구: browser_resize",
-            "16:54 도구: browser_navigate"
+            "16:54 도구: browser_navigate",
+            "16:55 도구: browser_evaluate",
+            "16:55 도구: browser_take_screenshot",
+            "16:55 도구: browser_resize"
           ]
         }
       }
