@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:17:06Z",
+    "heartbeat": "2026-12-08T01:17:27Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep…",
           "kind": "run",
-          "last": "2026-12-08T01:16:49Z",
+          "last": "2026-12-08T01:17:19Z",
           "step": 21,
           "lines": [
             "10:06 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(클라우드) | Codex 검토 대기 | **12/08 검증팀(클라우드)' assert s.count(old)…",
@@ -56,12 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: 기한 시험 추가 후 전체 실행",
+          "activity": "명령: 실패한 시험 원인 보기",
           "kind": "run",
-          "last": "2026-12-08T01:17:03Z",
-          "step": 44,
+          "last": "2026-12-08T01:17:27Z",
+          "step": 45,
           "lines": [
-            "10:11 고치기: control-signal-ui.test.mjs",
             "10:11 Now add UI tests for the two new paths and a unit test for isError.",
             "10:11 명령: 새 경우 시험 추가",
             "10:11 명령: 전체 시험 다시 실행",
@@ -80,7 +79,8 @@
             "10:15 명령: 2회차 기록·커밋 후 3회차 검토",
             "10:16 찾기: 저장도 못 했어요",
             "10:16 명령: 60초 기한 넣기",
-            "10:16 명령: 기한 시험 추가 후 전체 실행"
+            "10:16 명령: 기한 시험 추가 후 전체 실행",
+            "10:17 명령: 실패한 시험 원인 보기"
           ]
         }
       }
