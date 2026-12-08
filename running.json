@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:59:19Z",
+    "heartbeat": "2026-12-08T01:59:29Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: grep -n \"FromHours(3) })) {\" -A3 scripts/test/dev-watch-control.test.mjs scripts/test/*.mjs | h…",
           "kind": "run",
-          "last": "2026-12-08T01:59:02Z",
+          "last": "2026-12-08T01:59:28Z",
           "step": 132,
           "lines": [
             "10:49 명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/$f > /c/projects/_codex…",
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:59:19Z",
-          "step": 100,
+          "last": "2026-12-08T01:59:28Z",
+          "step": 101,
           "lines": []
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T01:57:34Z",
-          "step": 82,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:59:26Z",
+          "step": 83,
           "lines": []
         }
       }
