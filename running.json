@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:38:51Z",
+    "heartbeat": "2026-12-08T04:39:01Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T04:38:50Z",
-          "step": 61,
+          "activity": "찾기: running\\.json",
+          "kind": "find",
+          "last": "2026-12-08T04:38:52Z",
+          "step": 62,
           "lines": [
-            "13:31 도구: browser_take_screenshot",
-            "13:31 읽기: pc.png",
             "13:31 화면 정상. 전체 시험에서 1개 실패한 것이 이번 변경과 관계있는지 확인합니다.",
             "13:31 명령: timeout 300 node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# Subtest|✖\" | head; git stash -q && timeout 300 node --test scripts/test/ 2>&1 | grep…",
             "13:35 변경 전에도 실패 1개 — 원래 있던 것입니다. 어떤 시험인지만 확인합니다.",
@@ -33,7 +31,9 @@
             "13:38 명령: cd /c/projects && mkdir -p claude-settings/.codex-slots && touch \"claude-settings/.codex-slots/ieum-status-dev-$(date +%H%M).lock\" && git -C ieum-sta…",
             "13:38 명령: P='코드 검토(읽기 전용). 파일을 수정하지 말 것. 비밀값을 읽거나 적지 말 것. 답은 한국어. 먼저 읽을 것: 요구사항 = claude-settings/전달메모/작업대장.md 의 \"| 43 |\" 카드 중 \"43-1\" 부분(43-2는 이번 범위 아님). 이전 검토…",
             "13:38 Codex 검토가 도는 동안 현황판 단계 보고를 올립니다.",
-            "13:38 명령: node C:/projects/claude-settings/scripts/status-report.mjs dev work 검토 ieum-status-dev 2>&1 | tail -2"
+            "13:38 명령: node C:/projects/claude-settings/scripts/status-report.mjs dev work 검토 ieum-status-dev 2>&1 | tail -2",
+            "13:38 기다리는 동안, 같은 running.json을 그리는 다른 화면이 있는지 찾아봅니다(거기도 \"지금:\"이 남으면 고친 의미가 줄어듦).",
+            "13:38 찾기: running\\.json"
           ]
         }
       }
