@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:44:03Z",
+    "heartbeat": "2026-12-08T06:44:21Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "Now safeRow/row and report.",
-          "kind": "say",
-          "last": "2026-12-08T06:43:58Z",
-          "step": 22,
+          "activity": "명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSyn…",
+          "kind": "run",
+          "last": "2026-12-08T06:44:10Z",
+          "step": 23,
           "lines": [
-            "15:39 이 세션(감시가 띄운 것)은 현황판에 잘 올라가고 있습니다. 이제 감시가 잠금 파일을 어떻게 만드는지 확인합니다.",
             "15:39 명령: cd /c/projects/claude-settings && grep -n -i \"lock\\|live-card\\|run-.*ps1\\|ProcessId\\|\\$PID\" scripts/dev-watch.ps1 | head -60; ls -la .dev-watch* 2>/d…",
             "15:39 명령: sed -n 150,206p scripts/dev-watch.ps1; cat .dev-watch-run-card43.ps1",
             "15:40 명령: cd /c/projects && ls -d ieum-status*; cd ieum-status && git status -sb | head -3; grep -n \"running\\|live\\.\\|\\.cards\\|no === 0\\|no:\" live.html | head …",
@@ -33,10 +32,12 @@
             "15:43 고치기: live-format.mjs",
             "15:43 명령: grep -rn \"running-report\" scripts --include=*.mjs --include=*.ps1 -l",
             "15:43 고치기: running-report.mjs",
-            "15:43 Now safeRow/row and report."
+            "15:43 Now safeRow/row and report.",
+            "15:44 명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSync(f,'utf8'); const a=` return { pc: r.pc, heartbeat: r…"
           ]
         }
       }
-    ]
+    ],
+    "sessions": []
   }
 ]
