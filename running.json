@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:29:48Z",
+    "heartbeat": "2026-12-08T08:30:08Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 보고·PDF 커밋·push, 문서 폴더에 사본",
-          "kind": "run",
-          "last": "2026-12-08T08:29:40Z",
+          "activity": "Now updating the work-ledger card: card 43 → done, plus a new card 44.",
+          "kind": "say",
+          "last": "2026-12-08T08:30:04Z",
           "step": 321,
           "lines": [
-            "17:19 [하위] 명령: 대화 파일 사라짐 확인, 공개 저장소 받아 커밋 로그 보기",
             "17:19 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "17:19 [하위] 명령: 대화 파일 사라짐 확인, 공개 저장소 받아 커밋 로그 보기",
             "17:19 [하위] 명령: 실제 대화가 공개 running.json에 올라가고 빠진 것 확인",
@@ -33,7 +32,8 @@
             "17:29 명령: 최종 보고 43-2 절을 맨 위에 붙이기",
             "17:29 명령: 작업대장 마지막 카드 번호 보기",
             "17:29 44 is free. Committing and pushing the report and PDF, then copying the three files to Documents.",
-            "17:29 명령: 보고·PDF 커밋·push, 문서 폴더에 사본"
+            "17:29 명령: 보고·PDF 커밋·push, 문서 폴더에 사본",
+            "17:30 Now updating the work-ledger card: card 43 → done, plus a new card 44."
           ]
         }
       }
@@ -50,8 +50,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:29:41Z",
-          "step": 132,
+          "last": "2026-12-08T08:29:54Z",
+          "step": 134,
           "lines": []
         }
       },
