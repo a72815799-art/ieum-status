@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:57:05Z",
+    "heartbeat": "2026-12-08T07:57:11Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
+          "activity": "[하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인",
           "kind": "run",
-          "last": "2026-12-08T07:57:02Z",
-          "step": 242,
+          "last": "2026-12-08T07:57:12Z",
+          "step": 244,
           "lines": [
-            "16:53 [하위] 명령: 재현 스크립트 다시 실행",
-            "16:53 [하위] 명령: 공개 기록에서 대화별 프로젝트·비공개 조합 집계",
-            "16:54 [하위] 명령: live.html이 읽는 자료와 sessions 처리 위치 찾기",
             "16:54 [하위] 명령: live.html의 대화 그리기 부분 읽기",
             "16:54 [하위] 명령: BASE 경로와 기준 상수 확인",
             "16:54 [하위] 명령: BASE 정의 읽기",
@@ -33,7 +30,10 @@
             "16:55 [하위] 읽기: cap-mobile-390.png",
             "16:55 [하위] 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
             "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
-            "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…"
+            "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
+            "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인"
           ]
         }
       }
@@ -64,10 +64,9 @@
           "private": false,
           "activity": "명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
           "kind": "run",
-          "last": "2026-12-08T07:57:01Z",
-          "step": 50,
+          "last": "2026-12-08T07:57:07Z",
+          "step": 51,
           "lines": [
-            "16:53 명령: 하위 세션 폴더 전환 때 상담 진행 글 공개 여부 재현",
             "16:53 명령: 재현 스크립트 다시 실행",
             "16:53 명령: 공개 기록에서 대화별 프로젝트·비공개 조합 집계",
             "16:54 명령: live.html이 읽는 자료와 sessions 처리 위치 찾기",
@@ -86,6 +85,7 @@
             "16:55 도구: browser_evaluate",
             "16:55 읽기: cap-mobile-390.png",
             "16:55 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
+            "16:57 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
             "16:57 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리"
           ]
         }
