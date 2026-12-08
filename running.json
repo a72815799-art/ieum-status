@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:41:20Z",
+    "heartbeat": "2026-12-08T04:41:30Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node .codex-runs/c43-patch.cjs scripts/test/live-html.test.mjs && IEUM_LIVE_HTML=/c/projects/ie…",
+          "activity": "명령: tail -5 scripts/REVIEW-live.md | cut -c1-200",
           "kind": "run",
-          "last": "2026-12-08T04:41:18Z",
-          "step": 80,
+          "last": "2026-12-08T04:41:24Z",
+          "step": 81,
           "lines": [
-            "13:39 명령: sed -n 1,80p scripts/live-format.mjs | grep -n \"activity\" ; grep -n \"activity\" scripts/live-run.mjs | head",
-            "13:39 명령: grep -n \"activity = {\" scripts/live-format.mjs; sed -n 15,40p scripts/live-format.mjs",
             "13:40 고치기: live.html",
             "13:40 읽기: live.html",
             "13:40 고치기: live.html",
@@ -33,7 +31,9 @@
             "13:41 명령: node .codex-runs/c43-patch.cjs scripts/test/live-html.test.mjs && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-…",
             "13:41 줄바꿈(CRLF) 차이입니다. 스크립트에서 맞춥니다.",
             "13:41 고치기: c43-patch.cjs",
-            "13:41 명령: node .codex-runs/c43-patch.cjs scripts/test/live-html.test.mjs && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-…"
+            "13:41 명령: node .codex-runs/c43-patch.cjs scripts/test/live-html.test.mjs && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-…",
+            "13:41 24개 통과. 검토 기록을 남기고 커밋한 뒤 Codex 2회차를 맡깁니다.",
+            "13:41 명령: tail -5 scripts/REVIEW-live.md | cut -c1-200"
           ]
         }
       }
