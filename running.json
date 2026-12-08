@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:10:06Z",
+    "heartbeat": "2026-12-08T07:10:15Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: T=C:/Users/~/AppData/Local/Temp/sl2; rm -rf /c/Users/~/AppData/Local/Temp/sl2; mkdir -p /c/proj…",
-          "kind": "run",
-          "last": "2026-12-08T07:10:03Z",
-          "step": 111,
+          "activity": "`rm -rf` 없이 새 임시 폴더로 하겠습니다.",
+          "kind": "say",
+          "last": "2026-12-08T07:10:14Z",
+          "step": 112,
           "lines": [
-            "16:04 도구: browser_resize",
-            "16:04 도구: browser_take_screenshot",
-            "16:04 읽기: c43-mobile.png",
             "16:04 휴대폰 폭도 줄바꿈이 정상입니다. 이제 Codex 시험 작성이 끝나길 기다립니다.",
             "16:04 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-tests-out.md ]; do sleep 20; done; ls -la /c/projects/claude-settings/.codex-runs/c43-tests*",
             "16:07 명령: cat /c/projects/claude-settings/.codex-runs/c43-tests-out.md; cd /c/projects/claude-settings-card43 && git status --short",
@@ -33,7 +30,10 @@
             "16:09 명령: cat > scripts/REVIEW-43-2.md <<'EOF' # 카드 43-2 검토 기록 ## 시험 작성 (Codex, 12/08 16:03~16:07) - Codex가 시험 21건 작성(session-live.test.mjs, running-report-ses…",
             "16:09 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card43 && R=/c/projects/claude-…",
             "16:10 명령: T=C:/Users/~/AppData/Local/Temp/sl2; rm -rf /c/Users/~/AppData/Local/Temp/sl2; mkdir -p /c/projects/zz-c43-smoke /c/Users/~/AppData/Local/Temp/sl2; S…",
-            "16:10 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…"
+            "16:10 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "16:10 명령: T=C:/Users/~/AppData/Local/Temp/sl2; rm -rf /c/Users/~/AppData/Local/Temp/sl2; mkdir -p /c/projects/zz-c43-smoke /c/Users/~/AppData/Local/Temp/sl2; S…",
+            "16:10 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
+            "16:10 `rm -rf` 없이 새 임시 폴더로 하겠습니다."
           ]
         }
       }
