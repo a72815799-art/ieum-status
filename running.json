@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:49:44Z",
+    "heartbeat": "2026-12-08T04:49:54Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: ls -la /c/projects/ieum-status-dev/docs/매뉴얼.pdf; cd /c/projects/ieum-status-dev && git add live…",
-          "kind": "run",
-          "last": "2026-12-08T04:49:43Z",
-          "step": 174,
+          "activity": "읽기: 매뉴얼.pdf",
+          "kind": "read",
+          "last": "2026-12-08T04:49:53Z",
+          "step": 176,
           "lines": [
-            "13:48 코드는 올라갔습니다. 공개 주소에 반영됐는지 확인합니다.",
-            "13:48 명령: sleep 50; curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\\|KIND_PAST\"",
             "13:48 ↳ 오류: <tool_use_error>Blocked: sleep 50 followed by: curl -s \"https://a72815799-art.github.io/ieum-status…",
             "13:48 명령: for i in $(seq 1 20); do n=$(curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\"); [ \"$n\" -gt 0 ] …",
             "13:48 공개 주소에 반영됨. 검증팀 결과를 기다립니다.",
@@ -33,7 +31,9 @@
             "13:49 명령: cd /c/projects/claude-settings && node -e \" import('./scripts/md-lite.mjs').then(({mdPage})=>{const fs=require('fs'); fs.writeFileSync('.codex-runs/c…",
             "13:49 도구: ToolSearch",
             "13:49 도구: browser_run_code_unsafe",
-            "13:49 명령: ls -la /c/projects/ieum-status-dev/docs/매뉴얼.pdf; cd /c/projects/ieum-status-dev && git add live.html docs && git commit -qm \"카드 43-1 마무리: 모르는 종류 문구, …"
+            "13:49 명령: ls -la /c/projects/ieum-status-dev/docs/매뉴얼.pdf; cd /c/projects/ieum-status-dev && git add live.html docs && git commit -qm \"카드 43-1 마무리: 모르는 종류 문구, …",
+            "13:49 명령: pdffonts /c/projects/ieum-status-dev/docs/매뉴얼.pdf 2>&1 | head -6; PowerShell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 8745 -State Listen …",
+            "13:49 읽기: 매뉴얼.pdf"
           ]
         }
       }
