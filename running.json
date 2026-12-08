@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:40:26Z",
+    "heartbeat": "2026-12-08T01:40:35Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: grep -c \"Codex 1회차\" scripts/test/dev-watch-control.test.mjs; node --test scripts/test/dev-watch…",
           "kind": "run",
-          "last": "2026-12-08T01:40:07Z",
+          "last": "2026-12-08T01:40:34Z",
           "step": 77,
           "lines": [
             "10:32 고치기: stop-guard.mjs",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:40:03Z",
+          "last": "2026-12-08T01:40:33Z",
           "step": 57,
           "lines": []
         }
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:40:26Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:40:34Z",
           "step": 13,
           "lines": []
         }
