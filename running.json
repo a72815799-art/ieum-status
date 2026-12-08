@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:49:07Z",
+    "heartbeat": "2026-12-08T01:49:20Z",
     "cards": [
       {
         "no": 33,
@@ -9,14 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: dev-watch-sandbox.tests.ps1",
+          "activity": "고치기: dev-watch.tests.ps1",
           "kind": "edit",
-          "last": "2026-12-08T01:49:06Z",
-          "step": 112,
+          "last": "2026-12-08T01:49:17Z",
+          "step": 113,
           "lines": [
-            "10:46 고치기: dev-watch.ps1",
-            "10:46 고치기: dev-watch.ps1",
-            "10:46 고치기: dev-watch.ps1",
             "10:46 고치기: dev-watch.ps1",
             "10:47 고치기: dev-watch.ps1",
             "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
@@ -33,7 +30,10 @@
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
             "10:48 고치기: dev-watch-sandbox.tests.ps1",
-            "10:48 고치기: dev-watch-sandbox.tests.ps1"
+            "10:48 고치기: dev-watch-sandbox.tests.ps1",
+            "10:49 PID 재사용 단위 시험도 `dev-watch.tests.ps1`에 더합니다.",
+            "10:49 고치기: dev-watch.tests.ps1",
+            "10:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #8 this session) First edit of C:\\projects\\…"
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:48:42Z",
+          "last": "2026-12-08T01:49:09Z",
           "step": 82,
           "lines": []
         }
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:49:06Z",
-          "step": 55,
+          "last": "2026-12-08T01:49:19Z",
+          "step": 56,
           "lines": []
         }
       }
