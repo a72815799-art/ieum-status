@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:37:50Z",
+    "heartbeat": "2026-12-08T01:38:08Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | ico…",
           "kind": "run",
-          "last": "2026-12-08T01:37:39Z",
+          "last": "2026-12-08T01:38:06Z",
           "step": 72,
           "lines": [
             "10:32 고치기: dev-watch.ps1",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:37:37Z",
+          "last": "2026-12-08T01:38:07Z",
           "step": 53,
           "lines": []
         }
