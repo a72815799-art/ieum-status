@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:35:31Z",
+    "heartbeat": "2026-12-08T04:35:41Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: timeout 300 node --test --test-reporter=tap scripts/test/ 2>&1 | grep -E \"^\\s*not ok\" | head",
           "kind": "run",
-          "last": "2026-12-08T04:35:29Z",
+          "last": "2026-12-08T04:35:32Z",
           "step": 52,
           "lines": [
             "13:26 고치기: live.html",
