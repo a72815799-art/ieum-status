@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:29:11Z",
+    "heartbeat": "2026-12-08T02:29:17Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: $t = Get-ScheduledTask -TaskName \"이음랩 개발실 감시\"; $t.Settings | Select-Object DisallowStartIf…",
           "kind": "run",
-          "last": "2026-12-08T02:29:09Z",
+          "last": "2026-12-08T02:29:14Z",
           "step": 181,
           "lines": [
             "11:21 [하위] 명령: cd /tmp/v33 && sed -n 220,232p t3.txt; cd /c/projects/claude-settings-verify33 && git diff --stat origin/master...HEAD -- scripts/status-report.…",
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:29:10Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:29:16Z",
           "step": 204,
           "lines": []
         }
