@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:39:59Z",
+    "heartbeat": "2026-12-08T04:40:10Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T04:39:58Z",
-          "step": 66,
+          "activity": "읽기: live.html",
+          "kind": "read",
+          "last": "2026-12-08T04:40:09Z",
+          "step": 68,
           "lines": [
-            "13:37 명령: git stash -q && git pull -q --rebase && git push -q 2>&1|tail -2; git stash pop -q; git status -sb|head -2; git -C ../ieum-status-dev status -sb | he…",
-            "13:38 명령: git checkout --theirs .hook-test.log && git reset -q .hook-test.log && git stash drop -q && git status -sb | head -3; git log origin/master --oneline…",
             "13:38 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "13:38 명령: git rev-parse stash@{0} && git checkout --theirs .hook-test.log && git reset -q .hook-test.log && git stash drop -q && git status -sb | head -3; git …",
             "13:38 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
@@ -33,7 +31,9 @@
             "13:39 명령: cd /c/projects/claude-settings && cat .codex-runs/c43-r1-out.md; grep -n \"지금\" scripts/now.mjs | head",
             "13:39 Codex 1회차: 지적 3개. 1번이 맞는지 실제 activity 값이 어떻게 만들어지는지 확인합니다.",
             "13:39 명령: sed -n 1,80p scripts/live-format.mjs | grep -n \"activity\" ; grep -n \"activity\" scripts/live-run.mjs | head",
-            "13:39 명령: grep -n \"activity = {\" scripts/live-format.mjs; sed -n 15,40p scripts/live-format.mjs"
+            "13:39 명령: grep -n \"activity = {\" scripts/live-format.mjs; sed -n 15,40p scripts/live-format.mjs",
+            "13:40 고치기: live.html",
+            "13:40 읽기: live.html"
           ]
         }
       }
