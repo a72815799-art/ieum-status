@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:50:34Z",
+    "heartbeat": "2026-12-08T06:50:54Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: install-status-hooks.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T06:50:33Z",
-          "step": 38,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T06:50:53Z",
+          "step": 39,
           "lines": [
-            "15:43 Now safeRow/row and report.",
             "15:44 명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSync(f,'utf8'); const a=` return { pc: r.pc, heartbeat: r…",
             "15:44 기존 시험은 `sessions`가 없는 모양을 기대합니다. 대화가 없을 때는 `sessions` 칸을 아예 빼서 예전 모양을 그대로 지키겠습니다.",
             "15:44 명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSync(f,'utf8'); const a=\" return { pc: r.pc, heartbeat: r…",
@@ -33,7 +32,8 @@
             "15:49 고치기: install-status-hooks.mjs",
             "15:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "15:49 고치기: install-status-hooks.mjs",
-            "15:50 고치기: install-status-hooks.mjs"
+            "15:50 고치기: install-status-hooks.mjs",
+            "15:50 명령: node --test scripts/test/install-status-hooks.test.mjs scripts/test/status-hook.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head -20"
           ]
         }
       }
