@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:07:17Z",
+    "heartbeat": "2026-12-08T01:07:27Z",
     "cards": [
       {
         "no": 33,
@@ -11,8 +11,8 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:07:16Z",
-          "step": 8,
+          "last": "2026-12-08T01:07:27Z",
+          "step": 9,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
             "10:06 명령: cd /c/projects/claude-settings && git pull 2>&1 | tail -3 && grep -n \"^## \\|^### \" 전달메모/작업대장.md | head -80",
@@ -23,7 +23,8 @@
             "10:06 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(클라우드) | Codex 검토 대기 | **12/08 검증팀(클라우드)' assert s.count(old)…",
             "10:06 명령: git status -sb | head -3; node scripts/status-report.mjs dev work 검토 claude-settings; cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; git fetch -q origin; git…",
             "10:07 명령: git diff master...origin/claude/33-dev-watch-stop -- scripts/ .gitignore",
-            "10:07 읽기: br4nbegxc.txt"
+            "10:07 읽기: br4nbegxc.txt",
+            "10:07 명령: git worktree add -q ../claude-settings-card33 origin/claude/33-dev-watch-stop 2>&1 | tail -2; cd ../claude-settings-card33 && git checkout -q -B clau…"
           ]
         }
       },
@@ -33,10 +34,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: playwright 설치 위치 찾기",
+          "activity": "명령: playwright 연결 후 화면 시험 실행",
           "kind": "run",
-          "last": "2026-12-08T01:07:14Z",
-          "step": 10,
+          "last": "2026-12-08T01:07:23Z",
+          "step": 11,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
             "10:06 명령: 설정 저장소 최신화 후 35번 카드 찾기",
@@ -50,7 +51,8 @@
             "10:06 명령: 파일명, bat 변경, Codex 자리, 지시문 틀 보기",
             "10:07 명령: 검토용 작업트리 만들고 시험 실행",
             "10:07 명령: 건너뛴 화면 시험 이유 확인",
-            "10:07 명령: playwright 설치 위치 찾기"
+            "10:07 명령: playwright 설치 위치 찾기",
+            "10:07 명령: playwright 연결 후 화면 시험 실행"
           ]
         }
       }
