@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:51:15Z",
+    "heartbeat": "2026-12-08T04:51:25Z",
     "cards": [
       {
         "no": 43,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T04:51:10Z",
+          "last": "2026-12-08T04:51:24Z",
           "step": 181,
           "lines": [
-            "13:48 명령: 시험용 웹 서버 두 개 끄기",
             "13:48 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"ℹ …",
             "13:48 명령: cd /c/projects/claude-settings && head -20 scripts/md-lite.mjs; grep -n \"^export\" scripts/md-lite.mjs",
             "13:48 Now the final report section, then PDF.",
@@ -33,7 +32,8 @@
             "13:50 쓰기: c43-card.cjs",
             "13:50 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #5 this session) First creation of C:\\proj…",
             "13:50 쓰기: c43-card.cjs",
-            "13:50 명령: git stash -q; git pull -q --rebase; node .codex-runs/c43-card.cjs && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 43-1 완료(검증 합격), 43-2는 12/11 Co-…"
+            "13:50 명령: git stash -q; git pull -q --rebase; node .codex-runs/c43-card.cjs && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 43-1 완료(검증 합격), 43-2는 12/11 Co-…",
+            "13:51 카드 43-1을 끝냈습니다. 이제 현황판에서 세션이 죽은 뒤 남은 기록이 \"지금 하는 일\"로 보이지 않습니다. 고친 화면은 공개 주소(https://a72815799-art.github.io/ieum-status/live.html)에 올라간 것까지 확인했고, 검증팀도 합격으…"
           ]
         }
       }
