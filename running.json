@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:32:29Z",
+    "heartbeat": "2026-12-08T01:32:38Z",
     "cards": [
       {
         "no": 33,
@@ -9,15 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:32:28Z",
-          "step": 60,
+          "activity": "찾기: stopRequested",
+          "kind": "find",
+          "last": "2026-12-08T01:32:36Z",
+          "step": 63,
           "lines": [
-            "10:30 명령: schtasks //Create //F //SC ONSTART //TN \"ieum-test-onstart-33\" //TR \"cmd /c exit\" 2>&1 | iconv -f cp949 -t utf-8; schtasks //Create //F //SC ONLOGON …",
-            "10:30 고치기: dev-watch-lib.ps1",
-            "10:30 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
-            "10:30 고치기: dev-watch-lib.ps1",
             "10:31 고치기: dev-watch-lib.ps1",
             "10:31 명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1",
             "10:31 Now the watcher edits (mutex, remote signal, keep dead locks while stopped, resume markers, 3-hour rule, sync-path marker).",
@@ -33,7 +29,11 @@
             "10:31 고치기: dev-watch.ps1",
             "10:32 고치기: dev-watch.ps1",
             "10:32 찾기: dev-watch\\.ps1",
-            "10:32 고치기: dev-watch.ps1"
+            "10:32 고치기: dev-watch.ps1",
+            "10:32 고치기: dev-watch.ps1",
+            "10:32 고치기: stop-guard.mjs",
+            "10:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
+            "10:32 찾기: stopRequested"
           ]
         }
       },
