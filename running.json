@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:48:21Z",
+    "heartbeat": "2026-12-08T07:48:37Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 새 대화가 프로세스 번호를 잡는지 확인",
+          "activity": "명령: 기존 검증 브랜치·작업트리·보고 보기",
           "kind": "run",
-          "last": "2026-12-08T07:48:08Z",
-          "step": 203,
+          "last": "2026-12-08T07:48:36Z",
+          "step": 204,
           "lines": [
-            "16:42 명령: master와의 관계 확인",
-            "16:42 명령: master 최신을 카드 브랜치에 합치기",
             "16:42 명령: 합친 뒤 scripts 변화 확인과 시험 재실행",
             "16:43 명령: 카드 브랜치를 master에 올리기",
             "16:43 master에 올렸습니다. 이 PC에서 훅을 실제로 깔아 봅니다.",
@@ -33,7 +31,9 @@
             "16:47 명령: 찾기 제한을 6초로 바꾸고 시험",
             "16:47 명령: 기록·커밋 후 master와 공유 폴더에 반영",
             "16:48 다시 실제 대화로 '살아 있음'이 잡히는지 확인합니다.",
-            "16:48 명령: 새 대화가 프로세스 번호를 잡는지 확인"
+            "16:48 명령: 새 대화가 프로세스 번호를 잡는지 확인",
+            "16:48 The process number (pid) was found. Next I set up a verify worktree and start the verification team (a new sub-session with no memory of this work).",
+            "16:48 명령: 기존 검증 브랜치·작업트리·보고 보기"
           ]
         }
       }
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:48:06Z",
-          "step": 13,
+          "last": "2026-12-08T07:48:33Z",
+          "step": 15,
           "lines": []
         }
       },
@@ -60,12 +60,12 @@
         "alive": false,
         "work": true,
         "live": {
-          "project": "claude-settings",
+          "project": "zz-c43-smoke",
           "private": false,
-          "activity": "명령: 새 대화가 프로세스 번호를 잡는지 확인",
+          "activity": "명령: 기존 검증 브랜치·작업트리·보고 보기",
           "kind": "run",
-          "last": "2026-12-08T07:48:04Z",
-          "step": 11,
+          "last": "2026-12-08T07:48:37Z",
+          "step": 12,
           "lines": [
             "16:43 명령: 손으로 연 것처럼 짧은 대화 하나 실행",
             "16:43 명령: 공개 running.json에 대화 줄이 올라오는지 90초 동안 확인",
@@ -78,25 +78,8 @@
             "16:47 명령: 제한 시간이 적힌 곳 찾기",
             "16:47 명령: 찾기 제한을 6초로 바꾸고 시험",
             "16:47 명령: 기록·커밋 후 master와 공유 폴더에 반영",
-            "16:48 명령: 새 대화가 프로세스 번호를 잡는지 확인"
-          ]
-        }
-      },
-      {
-        "id": "7e94e980",
-        "since": "2026-12-08T07:48:10Z",
-        "alive": true,
-        "work": true,
-        "live": {
-          "project": "zz-c43-smoke",
-          "private": false,
-          "activity": "새 지시 받음 — 생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T07:48:20Z",
-          "step": 0,
-          "lines": [
-            "16:48 대화 시작",
-            "16:48 새 지시 받음"
+            "16:48 명령: 새 대화가 프로세스 번호를 잡는지 확인",
+            "16:48 명령: 기존 검증 브랜치·작업트리·보고 보기"
           ]
         }
       }
