@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:53:56Z",
+    "heartbeat": "2026-12-08T06:54:13Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp…",
+          "activity": "명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1…",
           "kind": "run",
-          "last": "2026-12-08T06:53:55Z",
-          "step": 47,
+          "last": "2026-12-08T06:54:12Z",
+          "step": 48,
           "lines": [
-            "15:49 고치기: live-run.mjs",
-            "15:49 명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80,100p scripts/sync-rules.mjs",
             "15:49 명령: grep -rn \"install-status-hooks\\|addStatusHooks\\|wantedStatusHooks\" scripts --include=*.mjs | grep -v \"^scripts/install-status-hooks.mjs\"; file script…",
             "15:49 고치기: install-status-hooks.mjs",
             "15:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
@@ -33,7 +31,9 @@
             "15:51 찾기: sync-rules",
             "15:51 고치기: sync-rules.mjs",
             "15:51 고치기: sync-rules.mjs",
-            "15:51 명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head"
+            "15:51 명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head",
+            "15:54 Meanwhile, live.html changes in ieum-status-dev.",
+            "15:54 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1,59p live.html | grep -n \"class=\\|\\.room\\|\\.now\\|\\.pro…"
           ]
         }
       }
