@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:54:20Z",
+    "heartbeat": "2026-12-08T06:54:27Z",
     "cards": [
       {
         "no": 43,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T06:54:19Z",
-          "step": 48,
+          "last": "2026-12-08T06:54:27Z",
+          "step": 49,
           "lines": [
-            "15:49 명령: grep -rn \"install-status-hooks\\|addStatusHooks\\|wantedStatusHooks\" scripts --include=*.mjs | grep -v \"^scripts/install-status-hooks.mjs\"; file script…",
             "15:49 고치기: install-status-hooks.mjs",
             "15:49 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "15:49 고치기: install-status-hooks.mjs",
@@ -33,7 +32,8 @@
             "15:51 고치기: sync-rules.mjs",
             "15:51 명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head",
             "15:54 Meanwhile, live.html changes in ieum-status-dev.",
-            "15:54 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1,59p live.html | grep -n \"class=\\|\\.room\\|\\.now\\|\\.pro…"
+            "15:54 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1,59p live.html | grep -n \"class=\\|\\.room\\|\\.now\\|\\.pro…",
+            "15:54 명령: sed -n 36,58p live.html"
           ]
         }
       }
