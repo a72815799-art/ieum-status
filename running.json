@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:32:45Z",
+    "heartbeat": "2026-12-08T01:33:01Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: stop-guard.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T01:32:42Z",
+          "activity": "이제 임시 폴더 실기 장치를 저장소의 자동 시험(`scripts/test/dev-watch-sandbox.tests.ps1`)으로 옮기고, 지적 3·6·8·9 경우도 넣습니다.",
+          "kind": "say",
+          "last": "2026-12-08T01:32:50Z",
           "step": 64,
           "lines": [
-            "10:31 명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1",
             "10:31 Now the watcher edits (mutex, remote signal, keep dead locks while stopped, resume markers, 3-hour rule, sync-path marker).",
             "10:31 명령: cat > /c/projects/_codex-out/patch33.py <<'PYEOF' import sys p = sys.argv[1] b = open(p, 'rb').read() assert b[:3] == b'\\xef\\xbb\\xbf' s = b[3:].decod…",
             "10:31 메모리 규칙대로(역슬래시 든 수정은 Edit 도구로) 파일은 건드리지 않은 상태에서 Edit 도구로 바꿉니다.",
@@ -33,7 +32,8 @@
             "10:32 고치기: stop-guard.mjs",
             "10:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
             "10:32 찾기: stopRequested",
-            "10:32 고치기: stop-guard.mjs"
+            "10:32 고치기: stop-guard.mjs",
+            "10:32 이제 임시 폴더 실기 장치를 저장소의 자동 시험(`scripts/test/dev-watch-sandbox.tests.ps1`)으로 옮기고, 지적 3·6·8·9 경우도 넣습니다."
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T01:32:27Z",
-          "step": 41,
+          "last": "2026-12-08T01:32:59Z",
+          "step": 42,
           "lines": []
         }
       }
