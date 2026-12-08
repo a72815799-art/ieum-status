@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:02:40Z",
+    "heartbeat": "2026-12-08T08:02:50Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T08:02:40Z",
-          "step": 258,
+          "activity": "This is a privacy path, so I'll get a Codex review. The leak risk is live, though, so the fix goes …",
+          "kind": "say",
+          "last": "2026-12-08T08:02:50Z",
+          "step": 259,
           "lines": [
-            "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
-            "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
             "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인",
@@ -33,7 +31,9 @@
             "17:02 명령: 누출 재현 시험 2건 추가 후 실행",
             "17:02 Both regression tests pass. I'm also fixing the manual sentence the verification team flagged.",
             "17:02 명령: 매뉴얼에서 해당 문장 찾기",
-            "17:02 명령: 매뉴얼 문장 고치고 그 절 보기"
+            "17:02 명령: 매뉴얼 문장 고치고 그 절 보기",
+            "17:02 명령: 매뉴얼 알아 둘 것 보강 후 커밋",
+            "17:02 This is a privacy path, so I'll get a Codex review. The leak risk is live, though, so the fix goes to master first; review follows right after."
           ]
         }
       }
@@ -62,12 +62,11 @@
         "live": {
           "project": "ieum-status-card43",
           "private": false,
-          "activity": "명령: 매뉴얼 문장 고치고 그 절 보기",
+          "activity": "명령: 매뉴얼 알아 둘 것 보강 후 커밋",
           "kind": "run",
-          "last": "2026-12-08T08:02:36Z",
-          "step": 65,
+          "last": "2026-12-08T08:02:45Z",
+          "step": 66,
           "lines": [
-            "16:55 도구: browser_take_screenshot",
             "16:55 도구: browser_evaluate",
             "16:55 읽기: cap-mobile-390.png",
             "16:55 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
@@ -86,7 +85,8 @@
             "17:02 명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정",
             "17:02 명령: 누출 재현 시험 2건 추가 후 실행",
             "17:02 명령: 매뉴얼에서 해당 문장 찾기",
-            "17:02 명령: 매뉴얼 문장 고치고 그 절 보기"
+            "17:02 명령: 매뉴얼 문장 고치고 그 절 보기",
+            "17:02 명령: 매뉴얼 알아 둘 것 보강 후 커밋"
           ]
         }
       }
