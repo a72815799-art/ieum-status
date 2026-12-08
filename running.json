@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:24:51Z",
+    "heartbeat": "2026-12-08T04:24:59Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html",
+          "activity": "명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html…",
           "kind": "run",
-          "last": "2026-12-08T04:24:49Z",
-          "step": 16,
+          "last": "2026-12-08T04:24:58Z",
+          "step": 17,
           "lines": [
-            "13:23 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…",
             "13:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"43\" 전달메모/작업대장.md | head -20",
             "13:23 명령: grep -n \"^| 43 |\" 전달메모/작업대장.md | cut -c1-6000; sed -n 1,32p 전달메모/작업대장.md | cut -c1-400",
             "13:23 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(PC) | **개발 지시** | **성화 원문(13:16)**' assert s.count(old)==1 s…",
@@ -33,7 +32,8 @@
             "13:24 고치기: live.html",
             "13:24 고치기: live.html",
             "13:24 고치기: live.html",
-            "13:24 명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html"
+            "13:24 명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html",
+            "13:24 명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html && sed -i \"s/'PC 신호가'} 끊겨/'PC 신호가'} 끊겨/\" live.html &&…"
           ]
         }
       }
