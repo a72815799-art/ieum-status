@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:46:40Z",
+    "heartbeat": "2026-12-08T06:47:01Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: sed -n 130,175p scripts/test/running-report.test.mjs; node --test scripts/test/running-report.t…",
           "kind": "run",
-          "last": "2026-12-08T06:46:32Z",
+          "last": "2026-12-08T06:46:59Z",
           "step": 26,
           "lines": [
             "15:41 명령: cd /c/projects/claude-settings && cat > /tmp/anc.mjs <<'EOF' import { spawnSync } from 'node:child_process'; const t=Date.now(); const r = spawnSync(…",
