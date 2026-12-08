@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:53:11Z",
+    "heartbeat": "2026-12-08T01:53:24Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c d…",
+          "activity": "명령: cd /c/projects/claude-settings-card33 && powershell -NoProfile -ExecutionPolicy Bypass -File sc…",
           "kind": "run",
-          "last": "2026-12-08T01:53:09Z",
-          "step": 117,
+          "last": "2026-12-08T01:53:19Z",
+          "step": 119,
           "lines": [
-            "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
-            "10:47 고치기: stop-guard.mjs",
             "10:48 고치기: stop-guard.test.mjs",
             "10:48 고치기: stop-guard.test.mjs",
             "10:48 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…",
@@ -33,7 +31,9 @@
             "10:49 고치기: dev-watch.tests.ps1",
             "10:49 명령: grep -n 'WriteAllText($lk, \"$PID\")' scripts/test/dev-watch.tests.ps1",
             "10:49 명령: for f in dev-watch.tests.ps1 dev-watch-sandbox.tests.ps1; do powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/$f > /c/projects/_codex…",
-            "10:53 명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c dev-watch-sandbox.tests.ps1.txt | grep -v \"^통과 -\" | hea…"
+            "10:53 명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c dev-watch-sandbox.tests.ps1.txt | grep -v \"^통과 -\" | hea…",
+            "10:53 고치기: dev-watch-sandbox.tests.ps1",
+            "10:53 명령: cd /c/projects/claude-settings-card33 && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /c/projects/_…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T01:53:09Z",
-          "step": 84,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:53:22Z",
+          "step": 85,
           "lines": []
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:53:11Z",
-          "step": 65,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:53:19Z",
+          "step": 67,
           "lines": []
         }
       }
