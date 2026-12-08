@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:37:07Z",
+    "heartbeat": "2026-12-08T07:37:13Z",
     "cards": [
       {
         "no": 37,
@@ -11,8 +11,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:37:06Z",
-          "step": 35,
+          "last": "2026-12-08T07:37:10Z",
+          "step": 36,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: 검토 기록 추가 후 커밋·push, Codex 자리 확인",
           "kind": "run",
-          "last": "2026-12-08T07:37:06Z",
+          "last": "2026-12-08T07:37:13Z",
           "step": 171,
           "lines": [
             "16:26 명령: liveCards와 tableAlive 본문 보기",
