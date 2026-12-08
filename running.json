@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:37:13Z",
+    "heartbeat": "2026-12-08T07:37:19Z",
     "cards": [
       {
         "no": 37,
@@ -9,9 +9,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T07:37:10Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T07:37:18Z",
           "step": 36,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 검토 기록 추가 후 커밋·push, Codex 자리 확인",
-          "kind": "run",
-          "last": "2026-12-08T07:37:13Z",
+          "activity": "3회차 Codex 검토를 부릅니다(2회차에서 동작을 바꾼 수정 4개를 다시 확인받기 위해).",
+          "kind": "say",
+          "last": "2026-12-08T07:37:17Z",
           "step": 171,
           "lines": [
-            "16:26 명령: liveCards와 tableAlive 본문 보기",
             "16:27 Now add tests.",
             "16:27 명령: 2회차 시험 3건 추가 후 관련 시험 실행",
             "16:29 ↳ 오류: Exit code 1 == session-live-extra == running-report == running-report-sessions == session-live == l…",
@@ -46,7 +45,8 @@
             "16:36 실패는 PC 부하 때문에 흔들린 것이었습니다(다시 돌리니 통과). 검토 기록을 적고 커밋합니다.",
             "16:36 명령: 임시 작업트리 정리, 검토 기록 끝부분 보기",
             "16:36 명령: Codex 2회차 결과 다시 읽기",
-            "16:37 명령: 검토 기록 추가 후 커밋·push, Codex 자리 확인"
+            "16:37 명령: 검토 기록 추가 후 커밋·push, Codex 자리 확인",
+            "16:37 3회차 Codex 검토를 부릅니다(2회차에서 동작을 바꾼 수정 4개를 다시 확인받기 위해)."
           ]
         }
       }
