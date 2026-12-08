@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:28:39Z",
+    "heartbeat": "2026-12-08T04:29:10Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mj…",
+          "activity": "명령: cd /c/projects/ieum-status-dev && (python -m http.server 8743 >/dev/null 2>&1 &) ; sleep 1; cur…",
           "kind": "run",
-          "last": "2026-12-08T04:28:28Z",
-          "step": 40,
+          "last": "2026-12-08T04:29:09Z",
+          "step": 41,
           "lines": [
-            "13:25 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\ieum-status-dev\\live.htm…",
-            "13:25 고치기: live.html",
             "13:25 고치기: live.html",
             "13:25 찾기: live\\.html",
             "13:25 고치기: live.html",
@@ -33,7 +31,9 @@
             "13:26 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…",
             "13:26 찾기: live\\.html",
             "13:26 고치기: live-html.test.mjs",
-            "13:26 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\"; node --test scrip…"
+            "13:26 명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖|ℹ (pass|fail)\"; node --test scrip…",
+            "13:29 시험 21개 모두 통과. 이제 실제 화면을 브라우저로 확인합니다(지금 running.json 그대로 + 묵은 기록).",
+            "13:29 명령: cd /c/projects/ieum-status-dev && (python -m http.server 8743 >/dev/null 2>&1 &) ; sleep 1; curl -s -o /dev/null -w \"%{http_code}\\n\" \"http://localhos…"
           ]
         }
       }
