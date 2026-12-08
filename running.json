@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:48:33Z",
+    "heartbeat": "2026-12-08T01:48:40Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:48:33Z",
-          "step": 107,
+          "activity": "고치기: dev-watch-sandbox.tests.ps1",
+          "kind": "edit",
+          "last": "2026-12-08T01:48:37Z",
+          "step": 108,
           "lines": [
-            "10:46 고치기: dev-watch-lib.ps1",
             "10:46 고치기: dev-watch-lib.ps1",
             "10:46 명령: grep -n \"boot = \\|\\$alive = \\|^\\$boot\\|LiveLocks\\|resume\\|deadIds += \\|Remove-Item \\$lf.FullName\\|& claude -p\" scripts/dev-watch.ps1",
             "10:46 명령: sed -n 40,62p scripts/dev-watch.ps1",
@@ -33,7 +32,8 @@
             "10:48 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…",
             "10:48 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] An earlier edit to C:\\projects\\claude-settings-card…",
             "10:48 고치기: stop-guard.test.mjs",
-            "10:48 고치기: stop-guard.test.mjs"
+            "10:48 고치기: stop-guard.test.mjs",
+            "10:48 고치기: dev-watch-sandbox.tests.ps1"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T01:48:22Z",
-          "step": 81,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:48:37Z",
+          "step": 82,
           "lines": []
         }
       },
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T01:48:31Z",
-          "step": 52,
+          "last": "2026-12-08T01:48:37Z",
+          "step": 53,
           "lines": []
         }
       }
