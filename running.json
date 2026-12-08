@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:26:05Z",
+    "heartbeat": "2026-12-08T02:26:11Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: sed -n 1,22p scripts/dev-watch.ps1; grep -n 'csm\\|live-run\\|Start-Process' scripts/dev-wat…",
           "kind": "run",
-          "last": "2026-12-08T02:26:02Z",
+          "last": "2026-12-08T02:26:07Z",
           "step": 168,
           "lines": [
             "11:11 명령: cat > shot.mjs <<'EOF' import { createRequire } from 'node:module'; const req = createRequire('C:/projects/InvestScope/package.json'); const { chromi…",
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:26:04Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:26:10Z",
           "step": 190,
           "lines": []
         }
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:25:50Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:26:11Z",
           "step": 44,
           "lines": []
         }
