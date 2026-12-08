@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:51:54Z",
+    "heartbeat": "2026-12-08T06:52:13Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp…",
           "kind": "run",
-          "last": "2026-12-08T06:51:53Z",
+          "last": "2026-12-08T06:51:58Z",
           "step": 47,
           "lines": [
             "15:49 고치기: live-run.mjs",
