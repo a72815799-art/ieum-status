@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:31:43Z",
+    "heartbeat": "2026-12-08T01:31:49Z",
     "cards": [
       {
         "no": 33,
@@ -9,16 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "메모리 규칙대로(역슬래시 든 수정은 Edit 도구로) 파일은 건드리지 않은 상태에서 Edit 도구로 바꿉니다.",
-          "kind": "say",
-          "last": "2026-12-08T01:31:39Z",
-          "step": 50,
+          "activity": "고치기: dev-watch.ps1",
+          "kind": "edit",
+          "last": "2026-12-08T01:31:49Z",
+          "step": 54,
           "lines": [
-            "10:28 명령: cd /c/projects/claude-settings/.codex-slots; find . -name '*.lock' -mmin +40 -delete; date +%H:%M; ls",
-            "10:28 자리가 났습니다. 자리를 잡고 Codex 검토(1회차)를 맡깁니다.",
-            "10:28 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; ls /c/projects/claude-settings/.codex-slots; cd /c/projects/cl…",
-            "10:28 Codex가 도는 동안 결과 보고서를 읽어 둡니다.",
-            "10:28 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/최종보고.md; cat docs/카드33/실행방법.md",
             "10:28 도구: ToolSearch",
             "10:28 명령: until [ -s /c/projects/_codex-out/card33-r1.md ] || ! pgrep -f \"codex\" >/dev/null; do sleep 10; done; ls -la /c/projects/_codex-out/; tail -c 300 /c/…",
             "10:28 도구: Monitor",
@@ -33,7 +28,12 @@
             "10:31 명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1",
             "10:31 Now the watcher edits (mutex, remote signal, keep dead locks while stopped, resume markers, 3-hour rule, sync-path marker).",
             "10:31 명령: cat > /c/projects/_codex-out/patch33.py <<'PYEOF' import sys p = sys.argv[1] b = open(p, 'rb').read() assert b[:3] == b'\\xef\\xbb\\xbf' s = b[3:].decod…",
-            "10:31 메모리 규칙대로(역슬래시 든 수정은 Edit 도구로) 파일은 건드리지 않은 상태에서 Edit 도구로 바꿉니다."
+            "10:31 메모리 규칙대로(역슬래시 든 수정은 Edit 도구로) 파일은 건드리지 않은 상태에서 Edit 도구로 바꿉니다.",
+            "10:31 고치기: dev-watch.ps1",
+            "10:31 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
+            "10:31 고치기: dev-watch.ps1",
+            "10:31 고치기: dev-watch.ps1",
+            "10:31 고치기: dev-watch.ps1"
           ]
         }
       },
