@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:06:04Z",
+    "heartbeat": "2026-12-08T08:06:25Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 대화 파일 이름 규칙과 import 보기",
+          "activity": "명령: v1 미공개·하위 경로 판정·비공개 표식 파일 반영",
           "kind": "run",
-          "last": "2026-12-08T08:06:05Z",
-          "step": 274,
+          "last": "2026-12-08T08:06:22Z",
+          "step": 275,
           "lines": [
-            "17:02 This is a privacy path, so I'll get a Codex review. The leak risk is live, though, so the fix goes to master first; review follows right after.",
             "17:02 명령: 검증팀 지적 수정 기록·커밋·master 반영",
             "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
             "17:03 명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기",
@@ -33,7 +32,8 @@
             "17:05 Korean text renders correctly. I'll wait for the Codex result.",
             "17:05 명령: PDF 복사하고 Codex 결과 기다려 읽기",
             "17:05 명령: 자리 반납, handle 본문 다시 보기",
-            "17:06 명령: 대화 파일 이름 규칙과 import 보기"
+            "17:06 명령: 대화 파일 이름 규칙과 import 보기",
+            "17:06 명령: v1 미공개·하위 경로 판정·비공개 표식 파일 반영"
           ]
         }
       }
@@ -62,10 +62,10 @@
         "live": {
           "project": "claude-settings",
           "private": false,
-          "activity": "명령: 자리 반납, handle 본문 다시 보기",
+          "activity": "명령: v1 미공개·하위 경로 판정·비공개 표식 파일 반영",
           "kind": "run",
-          "last": "2026-12-08T08:05:59Z",
-          "step": 80,
+          "last": "2026-12-08T08:06:22Z",
+          "step": 82,
           "lines": [
             "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
             "17:03 명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기",
@@ -80,7 +80,9 @@
             "17:05 읽기: m.png",
             "17:05 명령: PDF 복사하고 Codex 결과 기다려 읽기",
             "17:05 새 지시 받음",
-            "17:05 명령: 자리 반납, handle 본문 다시 보기"
+            "17:05 명령: 자리 반납, handle 본문 다시 보기",
+            "17:06 명령: 대화 파일 이름 규칙과 import 보기",
+            "17:06 명령: v1 미공개·하위 경로 판정·비공개 표식 파일 반영"
           ]
         }
       }
