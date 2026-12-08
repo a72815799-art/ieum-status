@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:44:21Z",
+    "heartbeat": "2026-12-08T06:44:41Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSyn…",
           "kind": "run",
-          "last": "2026-12-08T06:44:10Z",
+          "last": "2026-12-08T06:44:37Z",
           "step": 23,
           "lines": [
             "15:39 명령: cd /c/projects/claude-settings && grep -n -i \"lock\\|live-card\\|run-.*ps1\\|ProcessId\\|\\$PID\" scripts/dev-watch.ps1 | head -60; ls -la .dev-watch* 2>/d…",
