@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
-    "project": "ieum-status-card43",
-    "at": "2026-12-08T08:32:22Z"
+    "state": "work",
+    "stage": "시작",
+    "project": "cs-dev-37-psych-report-inputs",
+    "at": "2026-12-08T08:35:51Z"
   },
   {
     "id": "fd",
