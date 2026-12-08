@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:53:19Z",
+    "heartbeat": "2026-12-08T07:53:29Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: 공개 기록에서 대화별 프로젝트·비공개 조합 집계",
           "kind": "run",
-          "last": "2026-12-08T07:53:17Z",
+          "last": "2026-12-08T07:53:21Z",
           "step": 225,
           "lines": [
             "16:49 [하위] 명령: 계획서와 시험 목록 읽기",
@@ -47,10 +47,10 @@
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "도구 쓰는 중",
-          "kind": "tool",
-          "last": "2026-12-08T07:53:18Z",
-          "step": 49,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T07:53:22Z",
+          "step": 50,
           "lines": []
         }
       },
