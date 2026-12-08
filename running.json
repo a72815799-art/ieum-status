@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:17:29Z",
+    "heartbeat": "2026-12-08T08:17:34Z",
     "cards": [
       {
         "no": 43,
@@ -69,6 +69,24 @@
           "last": "2026-12-08T08:17:26Z",
           "step": 110,
           "lines": []
+        }
+      },
+      {
+        "id": "ab34d089",
+        "since": "2026-12-08T08:17:30Z",
+        "alive": true,
+        "work": false,
+        "fmt": 2,
+        "live": {
+          "project": "zz-v43b-real",
+          "private": false,
+          "activity": "대화 시작 — 지시 기다림",
+          "kind": "start",
+          "last": "2026-12-08T08:17:30Z",
+          "step": 0,
+          "lines": [
+            "17:17 대화 시작"
+          ]
         }
       }
     ]
