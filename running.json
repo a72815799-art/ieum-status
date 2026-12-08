@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:43:22Z",
+    "heartbeat": "2026-12-08T06:43:31Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T06:43:21Z",
-          "step": 19,
+          "activity": "명령: grep -rn \"running-report\" scripts --include=*.mjs --include=*.ps1 -l",
+          "kind": "run",
+          "last": "2026-12-08T06:43:29Z",
+          "step": 21,
           "lines": [
-            "15:39 이제 세션 실행기(live-run)와 진행 글 거르기(live-format), 현황판 화면 쪽을 봅니다.",
-            "15:39 명령: cat scripts/live-run.mjs; echo =====; cat scripts/live-format.mjs; ls scripts/test",
             "15:39 현황판 화면(live.html)이 running.json을 어떻게 그리는지 봅니다.",
             "15:39 명령: head -40 scripts/test/live-html.test.mjs; ls /c/projects/ieum-status; cd /c/projects/ieum-status && git log --oneline -3 && cat running.json | head -…",
             "15:39 이 세션(감시가 띄운 것)은 현황판에 잘 올라가고 있습니다. 이제 감시가 잠금 파일을 어떻게 만드는지 확인합니다.",
@@ -33,7 +31,9 @@
             "15:43 명령: node -e ' const fs=require(\"fs\");const f=\"scripts/live-format.mjs\";let t=fs.readFileSync(f,\"utf8\"); t=t.replace(\" error: \\x27오류 처리 중\\x27,\\n\",\" error:…",
             "15:43 고치기: live-format.mjs",
             "15:43 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
-            "15:43 찾기: live-format"
+            "15:43 찾기: live-format",
+            "15:43 고치기: live-format.mjs",
+            "15:43 명령: grep -rn \"running-report\" scripts --include=*.mjs --include=*.ps1 -l"
           ]
         }
       }
