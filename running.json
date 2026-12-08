@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:47:44Z",
+    "heartbeat": "2026-12-08T04:47:53Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
+          "activity": "[하위] 생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T04:47:43Z",
-          "step": 158,
+          "last": "2026-12-08T04:47:52Z",
+          "step": 160,
           "lines": [
-            "13:46 [하위] 도구: browser_resize",
-            "13:46 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-r4-out.md ]; do sleep 15; done; cat /c/projects/claude-settings/.codex-runs/c43-r4-out.md",
             "13:46 [하위] 도구: browser_take_screenshot",
             "13:46 [하위] 명령: Switch to scenario 4",
             "13:46 [하위] 도구: browser_navigate",
@@ -33,7 +31,9 @@
             "13:47 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…",
             "13:47 [하위] 명령: Confirm my server served and stop it",
             "13:47 [하위] 도구: browser_close",
-            "13:47 [하위] 명령: Check report folder and captures"
+            "13:47 [하위] 명령: Check report folder and captures",
+            "13:47 명령: rm -f .codex-slots/ieum-status-dev-*.lock && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차 — 판정: 수정 필요 (실제 문제 1개 + 그 시험, 고침) - 1 (요구사항 누락) 시각 없는 줄 앞 …",
+            "13:47 [하위] 명령: Check console errors"
           ]
         }
       }
