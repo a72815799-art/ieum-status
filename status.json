@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "work",
-    "stage": "검증",
-    "project": "bowen-expert",
-    "at": "2026-12-08T01:08:57Z"
+    "state": "done",
+    "stage": "완료",
+    "project": "claude-settings",
+    "at": "2026-12-08T01:26:32Z"
   },
   {
     "id": "fd",
