@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:25:44Z",
+    "heartbeat": "2026-12-08T02:25:54Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: git diff origin/master...HEAD -- scripts/dev-watch.ps1 scripts/dev-watch-lib.ps1",
+          "activity": "[하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
           "kind": "run",
-          "last": "2026-12-08T02:25:37Z",
-          "step": 165,
+          "last": "2026-12-08T02:25:54Z",
+          "step": 167,
           "lines": [
-            "11:11 PDF의 한글 글꼴을 눈으로 확인합니다.",
-            "11:11 읽기: 매뉴얼.pdf",
             "11:11 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
             "11:11 명령: cat > shot.mjs <<'EOF' import { createRequire } from 'node:module'; const req = createRequire('C:/projects/InvestScope/package.json'); const { chromi…",
             "11:12 PDF에 맑은 고딕이 들어갔습니다(한글 정상). 커밋·push하고 결과물을 문서 폴더에 복사합니다.",
@@ -33,7 +31,9 @@
             "11:21 [하위] 명령: cd /tmp/v33 && sed -n 220,232p t3.txt; cd /c/projects/claude-settings-verify33 && git diff --stat origin/master...HEAD -- scripts/status-report.…",
             "11:22 [하위] 명령: grep -a \"✖\" /tmp/v33/t4.txt | head -3; git fetch -q origin && git worktree add -q /c/Users/~/AppData/Local/Temp/v33-master origin/master 2>&1 | …",
             "11:25 [하위] 명령: node --test --test-concurrency=1 scripts/test/status-report.test.mjs > /tmp/v33/t6.txt 2>&1; grep -aE \"^ℹ (pass|fail)|✖\" /tmp/v33/t6.txt | head …",
-            "11:25 [하위] 명령: git diff origin/master...HEAD -- scripts/dev-watch.ps1 scripts/dev-watch-lib.ps1"
+            "11:25 [하위] 명령: git diff origin/master...HEAD -- scripts/dev-watch.ps1 scripts/dev-watch-lib.ps1",
+            "11:25 [하위] 명령: cat scripts/stop-check.mjs; git diff origin/master...HEAD -- scripts/stop-guard.mjs scripts/install-hooks.mjs scripts/sync-rules.mjs .gitignore",
+            "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:25:40Z",
-          "step": 188,
+          "last": "2026-12-08T02:25:54Z",
+          "step": 189,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:25:20Z",
+          "last": "2026-12-08T02:25:50Z",
           "step": 44,
           "lines": []
         }
