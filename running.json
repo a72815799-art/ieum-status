@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:30:08Z",
+    "heartbeat": "2026-12-08T08:30:18Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "Now updating the work-ledger card: card 43 → done, plus a new card 44.",
-          "kind": "say",
-          "last": "2026-12-08T08:30:04Z",
-          "step": 321,
+          "activity": "명령: 카드 43 완료·카드 44 추가, 검증 보고 가져오기",
+          "kind": "run",
+          "last": "2026-12-08T08:30:17Z",
+          "step": 322,
           "lines": [
-            "17:19 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
-            "17:19 [하위] 명령: 대화 파일 사라짐 확인, 공개 저장소 받아 커밋 로그 보기",
             "17:19 [하위] 명령: 실제 대화가 공개 running.json에 올라가고 빠진 것 확인",
             "17:19 [하위] 명령: 공개 running.json 기록 전체의 대화 줄을 훑어 상담 낱말 찾기",
             "17:23 [하위] 명령: 의심 줄 시각과 공개된 진행 글 전체 목록 뽑기",
@@ -33,7 +31,9 @@
             "17:29 명령: 작업대장 마지막 카드 번호 보기",
             "17:29 44 is free. Committing and pushing the report and PDF, then copying the three files to Documents.",
             "17:29 명령: 보고·PDF 커밋·push, 문서 폴더에 사본",
-            "17:30 Now updating the work-ledger card: card 43 → done, plus a new card 44."
+            "17:30 Now updating the work-ledger card: card 43 → done, plus a new card 44.",
+            "17:30 명령: 카드 43 완료·카드 44 추가, 검증 보고 가져오기",
+            "17:30 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…"
           ]
         }
       }
@@ -50,8 +50,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:29:54Z",
-          "step": 134,
+          "last": "2026-12-08T08:30:09Z",
+          "step": 135,
           "lines": []
         }
       },
@@ -66,8 +66,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:29:36Z",
-          "step": 128,
+          "last": "2026-12-08T08:30:16Z",
+          "step": 129,
           "lines": []
         }
       }
