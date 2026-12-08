@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:51:35Z",
+    "heartbeat": "2026-12-08T06:51:54Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "찾기: sync-rules",
-          "kind": "find",
-          "last": "2026-12-08T06:51:31Z",
-          "step": 44,
+          "activity": "명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp…",
+          "kind": "run",
+          "last": "2026-12-08T06:51:53Z",
+          "step": 47,
           "lines": [
-            "15:48 명령: node - <<'EOF' const fs=require('fs');const f='scripts/live-run.mjs';let t=fs.readFileSync(f,'utf8'); const rep=(a,b)=>{if(!t.includes(a))throw new E…",
-            "15:49 CRLF 줄바꿈 때문인 듯합니다. Edit 도구로 고칩니다.",
-            "15:49 고치기: live-run.mjs",
             "15:49 고치기: live-run.mjs",
             "15:49 명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80,100p scripts/sync-rules.mjs",
             "15:49 명령: grep -rn \"install-status-hooks\\|addStatusHooks\\|wantedStatusHooks\" scripts --include=*.mjs | grep -v \"^scripts/install-status-hooks.mjs\"; file script…",
@@ -33,7 +30,10 @@
             "15:51 고치기: sync-rules.mjs",
             "15:51 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #4 this session) First edit of C:\\projects\\…",
             "15:51 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] An earlier edit to C:\\projects\\claude-settings\\scri…",
-            "15:51 찾기: sync-rules"
+            "15:51 찾기: sync-rules",
+            "15:51 고치기: sync-rules.mjs",
+            "15:51 고치기: sync-rules.mjs",
+            "15:51 명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head"
           ]
         }
       }
