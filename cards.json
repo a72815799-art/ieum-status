@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T00:48:42Z",
+  "generatedAt": "2026-12-08T00:49:19Z",
   "source": {
-    "commit": "5241278b9916a38f7cf3027a884793de9284bf1e",
-    "committedAt": "2026-12-08T00:48:31Z"
+    "commit": "e11ffef51a2c7cc709a8094db63629d11b0e4618",
+    "committedAt": "2026-12-08T00:49:02Z"
   },
   "usagePercent": 80,
   "needsAnswer": [
@@ -538,6 +538,22 @@
       "head": "Codex 검토 대기",
       "kind": "codex_wait",
       "badge": "Codex 검토 대기",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 34,
+      "lane": "개발",
+      "what": "**psych-report 4차 — 실제 출판사 결과지 읽기 + 자료실에서 저장**",
+      "who": "개발실",
+      "state": "**개발 지시**",
+      "next": "지시문 `전달메모/지시문/psych-report-4-실제양식.md`, 첨부 `전달메모/첨부/psych-report_실제양식구조_2026-12-08.md`(점수·이름 가린 칸 배치). **계기(12/08 09:30 성화)**: 자료실 3차판에 실제 마음사랑 MMPI-2·TCI 결과지를 넣었는데 값이 하나도 안 들어감 + 결과지 저장 안 됨. 총괄이 `PRX.readSheet`에 같은 PDF를 넣어 재현 — MMPI 값 들어간 칸 **0개**(bad 24·빈 16·척도 못 찾음 3), TCI **8척도 중 6개 못 찾음**. 틀린 숫자는 0건(안전장치는 정상). 원인 4가지 확인: ①글자가 한 글자씩 쪼개져 `전체규준 T` 같은 줄 이름을 못 찾음 ②척도 이름이 y 3줄로 흩어짐(Hs·Pt 못 찾음) ③`전체규준 T`가 K교정·K교정안함 2줄이라 '2곳에서 보임' ④TCI 사전이 `인내력(P)`·`연대감(C)`인데 실제는 `인내력(PS)`·`연대감(CO)`. 값 x좌표는 이미 맞아 열 짝짓기 로직은 그대로 씀. **놓친 지점(규칙상 기록)**: 점검표 ①에 '실제 출판사 결과지'와 '자료실에서 열기' 장면이 아예 없었고 검증은 지어낸 양식 10가지로만 함 → 두 장면을 PLAN.md 점검표에 추가. 성화 할 일 없음. 비용 0원",
+      "due": "12/09",
+      "updated": "12/08 09:50",
+      "room": "psych-report",
+      "head": "개발 지시",
+      "kind": "dev_order",
+      "badge": "개발 지시",
       "section": "wait",
       "paperRunning": false
     }
