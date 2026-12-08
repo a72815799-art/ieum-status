@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:53:02Z",
+    "heartbeat": "2026-12-08T01:53:11Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/_codex-out && file dev-watch-sandbox.tests.ps1.txt; iconv -f cp949 -t utf-8 -c d…",
           "kind": "run",
-          "last": "2026-12-08T01:53:02Z",
+          "last": "2026-12-08T01:53:09Z",
           "step": 117,
           "lines": [
             "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:53:00Z",
-          "step": 83,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-08T01:53:09Z",
+          "step": 84,
           "lines": []
         }
       },
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:53:01Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:53:11Z",
           "step": 65,
           "lines": []
         }
