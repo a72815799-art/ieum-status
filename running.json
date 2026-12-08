@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:03:55Z",
+    "heartbeat": "2026-12-08T07:04:06Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "도구: browser_navigate",
+          "activity": "도구: browser_take_screenshot",
           "kind": "tool",
-          "last": "2026-12-08T07:03:53Z",
-          "step": 92,
+          "last": "2026-12-08T07:04:06Z",
+          "step": 93,
           "lines": [
-            "16:02 Codex 자리는 비어 있습니다. 화면 쪽도 작업트리로 떼고, Codex가 읽을 계획서(요구·합격 기준·사용 장면)를 씁니다.",
             "16:02 명령: cd /c/projects/ieum-status-dev && git worktree add -q ../ieum-status-card43 card43-2 && ls ../ieum-status-card43/live.html && grep -c \"liveSessions\" …",
             "16:02 쓰기: PLAN-43-2.md",
             "16:02 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #7 this session) First creation of C:\\proj…",
@@ -33,7 +32,8 @@
             "16:03 도구: browser_navigate",
             "16:03 ↳ 오류: ### Error Error: browserBackend.callTool: net::ERR_CONNECTION_REFUSED at http://localhost:8743/live…",
             "16:03 명령: cd /c/Users/~/AppData/Local/Temp/livecheck && node -e ' const http=require(\"http\"),fs=require(\"fs\"),path=require(\"path\"); http.createServer((q,r)=>{c…",
-            "16:03 도구: browser_navigate"
+            "16:03 도구: browser_navigate",
+            "16:04 도구: browser_take_screenshot"
           ]
         }
       }
