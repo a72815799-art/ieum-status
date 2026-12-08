@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "work",
-    "stage": "시작",
+    "state": "idle",
+    "stage": "멈춤",
     "project": "zz-v432-tmp",
-    "at": "2026-12-08T07:55:27Z"
+    "at": "2026-12-08T07:55:40Z"
   },
   {
     "id": "fd",
