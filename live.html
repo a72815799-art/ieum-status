@@ -184,13 +184,13 @@ function render() {
 }
 
 // 카드 43-2: 손으로 연 대화(running.json 줄의 sessions). 보이는 조건 = PC 신호 20분 안 +
-//   (마지막 움직임 20분 안, 또는 PC가 그 대화 프로세스가 살아 있다고 확인했고(alive) 움직임이 6시간 안).
+//   (마지막 움직임 20분 안, 또는 PC가 그 대화 프로세스가 살아 있다고 확인했고(alive) 일하는 중(work)이며 움직임이 6시간 안).
 //   PC가 꺼지거나 대화가 죽어 보고가 끊기면 PC 신호가 20분 넘게 묵어 저절로 빠진다.
 const SESSION_ALIVE_MAX_MIN = 360;
 function judgeSession(row, s) {
   const lastIso = s.live?.last;
   const pcOk = withinMin(row.heartbeat, EVIDENCE_MIN);
-  const moveOk = withinMin(lastIso, EVIDENCE_MIN) || (s.alive === true && withinMin(lastIso, SESSION_ALIVE_MAX_MIN));
+  const moveOk = withinMin(lastIso, EVIDENCE_MIN) || (s.alive === true && s.work === true && withinMin(lastIso, SESSION_ALIVE_MAX_MIN));
   return { running: pcOk && moveOk, pcOk, last: withinMin(lastIso, Infinity) ? lastIso : null };
 }
 function liveSessions() {
