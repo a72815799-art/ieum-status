@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:23:38Z",
+    "heartbeat": "2026-12-08T07:24:05Z",
     "cards": [
       {
         "no": 37,
@@ -9,10 +9,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "세션 시작",
-          "kind": "start",
-          "last": "2026-12-08T07:23:37Z",
-          "step": 0,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T07:24:01Z",
+          "step": 1,
           "lines": []
         }
       },
@@ -22,14 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: session-live.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T07:23:28Z",
-          "step": 148,
+          "activity": "찾기: running-report\\.mjs|session-live\\.mjs",
+          "kind": "find",
+          "last": "2026-12-08T07:24:05Z",
+          "step": 149,
           "lines": [
-            "16:19 명령: $e = $null; $t = $null; $null = [System.Management.Automation.Language.Parser]::ParseFile('C:\\projects\\claude-settings-card43\\scripts\\dev-watch.ps1',…",
-            "16:19 전부 통과, dev-watch.ps1 구문 오류 없음. 감시 시험(`dev-watch.tests.ps1`)도 돌립니다.",
-            "16:19 명령: Set-Location C:\\projects\\claude-settings-card43; $o = powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Out…",
             "16:20 Commit and Codex round 2.",
             "16:20 명령: cat >> scripts/REVIEW-43-2.md <<'EOF' ## 코드 검토 1회차 (Codex, 12/08 16:08) — 판정: 수정 필요, 지적 9개 | # | 등급 | 요지 | 처리 | |---|---|---|---| | 1 | 버그 | 도구 설명·명령…",
             "16:20 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card43 && R=/c/projects/claude-…",
@@ -46,7 +43,10 @@
             "16:23 고치기: running-report.mjs",
             "16:23 고치기: running-report.mjs",
             "16:23 고치기: session-live.mjs",
-            "16:23 고치기: session-live.mjs"
+            "16:23 고치기: session-live.mjs",
+            "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #12 this session) First edit of C:\\projects…",
+            "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] An earlier edit to C:\\projects\\claude-settings-card…",
+            "16:24 찾기: running-report\\.mjs|session-live\\.mjs"
           ]
         }
       }
