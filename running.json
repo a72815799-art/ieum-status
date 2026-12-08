@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:42:20Z",
+    "heartbeat": "2026-12-08T06:42:30Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "쓰기: session-live.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T06:42:17Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T06:42:23Z",
           "step": 15,
           "lines": [
             "15:38 명령: grep -n \"^| 43 |\" 전달메모/작업대장.md; sed -n '1,32p' 전달메모/작업대장.md | cut -c1-300",
