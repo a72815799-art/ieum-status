@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:24:59Z",
+    "heartbeat": "2026-12-08T04:25:10Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html…",
+          "activity": "명령: cd /c/projects && ls -d ieum-status-dev 2>&1; git -C ieum-status worktree list",
           "kind": "run",
-          "last": "2026-12-08T04:24:58Z",
-          "step": 17,
+          "last": "2026-12-08T04:25:10Z",
+          "step": 19,
           "lines": [
-            "13:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"43\" 전달메모/작업대장.md | head -20",
-            "13:23 명령: grep -n \"^| 43 |\" 전달메모/작업대장.md | cut -c1-6000; sed -n 1,32p 전달메모/작업대장.md | cut -c1-400",
-            "13:23 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(PC) | **개발 지시** | **성화 원문(13:16)**' assert s.count(old)==1 s…",
             "13:23 명령: cd /c/projects && ls -d */ | head -50; ls ieum-status 2>/dev/null; node claude-settings/scripts/status-report.mjs dev work 구현 ieum-status >/dev/null …",
             "13:23 명령: cd /c/projects/ieum-status && git status -sb | head; git pull -q; git log --oneline -5; wc -c live.html running.json; cat running.json | head -60; ls…",
             "13:23 명령: cd /c/projects; ls -la ieum-status/.git/refs/remotes/origin/; grep -rln \"live.html\" claude-settings --include=*.mjs --include=*.md --include=*.ps1 2>…",
@@ -33,7 +30,10 @@
             "13:24 고치기: live.html",
             "13:24 고치기: live.html",
             "13:24 명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html",
-            "13:24 명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html && sed -i \"s/'PC 신호가'} 끊겨/'PC 신호가'} 끊겨/\" live.html &&…"
+            "13:24 명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html && sed -i \"s/'PC 신호가'} 끊겨/'PC 신호가'} 끊겨/\" live.html &&…",
+            "13:25 명령: grep -c \"pastOf\\|43-1\" live.html; git status -s; grep -n \"reset\\|checkout\\|stash\" ../claude-settings/scripts/running-report.mjs ../claude-settings/sc…",
+            "13:25 상태 보고 스크립트가 `ieum-status` 폴더를 `reset --hard`로 덮어써서 고친 것이 지워졌습니다. 시험이 이미 찾는 별도 폴더 `ieum-status-dev`에서 작업합니다.",
+            "13:25 명령: cd /c/projects && ls -d ieum-status-dev 2>&1; git -C ieum-status worktree list"
           ]
         }
       }
