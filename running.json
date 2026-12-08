@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:04:43Z",
+    "heartbeat": "2026-12-08T08:04:50Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
+          "activity": "명령: 한글 표시 확인용 캡처",
           "kind": "run",
-          "last": "2026-12-08T08:04:43Z",
-          "step": 269,
+          "last": "2026-12-08T08:04:47Z",
+          "step": 270,
           "lines": [
-            "17:01 명령: applyEvent와 publicLive 보기",
-            "17:02 명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정",
             "17:02 명령: 누출 재현 시험 2건 추가 후 실행",
             "17:02 Both regression tests pass. I'm also fixing the manual sentence the verification team flagged.",
             "17:02 명령: 매뉴얼에서 해당 문장 찾기",
@@ -33,7 +31,9 @@
             "17:04 쓰기: md2html.mjs",
             "17:04 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #13 this session) First creation of C:\\pro…",
             "17:04 쓰기: md2html.mjs",
-            "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄"
+            "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
+            "17:04 Checking the Korean font in the PDF by viewing the new section's page.",
+            "17:04 명령: 한글 표시 확인용 캡처"
           ]
         }
       }
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:04:39Z",
-          "step": 75,
+          "last": "2026-12-08T08:04:46Z",
+          "step": 76,
           "lines": []
         }
       },
@@ -62,10 +62,10 @@
         "live": {
           "project": "claude-settings",
           "private": false,
-          "activity": "명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
+          "activity": "명령: 한글 표시 확인용 캡처",
           "kind": "run",
-          "last": "2026-12-08T08:04:30Z",
-          "step": 76,
+          "last": "2026-12-08T08:04:47Z",
+          "step": 77,
           "lines": [
             "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
             "17:03 명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기",
@@ -75,7 +75,8 @@
             "17:03 명령: PDF 만들 도구 찾기",
             "17:04 쓰기: md2html.mjs",
             "17:04 쓰기: md2html.mjs",
-            "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄"
+            "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
+            "17:04 명령: 한글 표시 확인용 캡처"
           ]
         }
       }
