@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:44:41Z",
+    "heartbeat": "2026-12-08T06:45:01Z",
     "cards": [
       {
         "no": 43,
@@ -11,11 +11,9 @@
           "private": false,
           "activity": "명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSyn…",
           "kind": "run",
-          "last": "2026-12-08T06:44:37Z",
-          "step": 23,
+          "last": "2026-12-08T06:44:57Z",
+          "step": 24,
           "lines": [
-            "15:39 명령: cd /c/projects/claude-settings && grep -n -i \"lock\\|live-card\\|run-.*ps1\\|ProcessId\\|\\$PID\" scripts/dev-watch.ps1 | head -60; ls -la .dev-watch* 2>/d…",
-            "15:39 명령: sed -n 150,206p scripts/dev-watch.ps1; cat .dev-watch-run-card43.ps1",
             "15:40 명령: cd /c/projects && ls -d ieum-status*; cd ieum-status && git status -sb | head -3; grep -n \"running\\|live\\.\\|\\.cards\\|no === 0\\|no:\" live.html | head …",
             "15:40 명령: sed -n 60,324p live.html; cd ../ieum-status-dev && git status -sb | head -2; git log --oneline -3",
             "15:41 명령: cd /c/projects/claude-settings && cat > /tmp/anc.mjs <<'EOF' import { spawnSync } from 'node:child_process'; const t=Date.now(); const r = spawnSync(…",
@@ -33,11 +31,12 @@
             "15:43 명령: grep -rn \"running-report\" scripts --include=*.mjs --include=*.ps1 -l",
             "15:43 고치기: running-report.mjs",
             "15:43 Now safeRow/row and report.",
-            "15:44 명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSync(f,'utf8'); const a=` return { pc: r.pc, heartbeat: r…"
+            "15:44 명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSync(f,'utf8'); const a=` return { pc: r.pc, heartbeat: r…",
+            "15:44 기존 시험은 `sessions`가 없는 모양을 기대합니다. 대화가 없을 때는 `sessions` 칸을 아예 빼서 예전 모양을 그대로 지키겠습니다.",
+            "15:44 명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSync(f,'utf8'); const a=\" return { pc: r.pc, heartbeat: r…"
           ]
         }
       }
-    ],
-    "sessions": []
+    ]
   }
 ]
