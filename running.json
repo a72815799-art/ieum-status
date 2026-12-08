@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:48:33Z",
+    "heartbeat": "2026-12-08T04:48:43Z",
     "cards": [
       {
         "no": 43,
@@ -9,15 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "[하위] 쓰기: 검증보고_카드43-1_PC.md",
-          "kind": "edit",
-          "last": "2026-12-08T04:48:32Z",
-          "step": 164,
+          "activity": "명령: 시험용 웹 서버 두 개 끄기",
+          "kind": "run",
+          "last": "2026-12-08T04:48:42Z",
+          "step": 167,
           "lines": [
-            "13:46 [하위] 도구: browser_evaluate",
-            "13:47 [하위] 명령: Scan diff for secrets; find server PID",
-            "13:47 명령: cd /c/projects && grep -n \"(시각 없음) \\${s}\" ieum-status-dev/live.html; grep -n \"시각 없음) 명령 실행 중\" claude-settings/scripts/test/live-html.test.mjs",
-            "13:47 명령: cd /c/projects && grep -n \"시각 없음\" claude-settings/scripts/test/live-html.test.mjs | tail -3",
             "13:47 [하위] 명령: Identify processes on port 8743",
             "13:47 고치기: live.html",
             "13:47 고치기: live-html.test.mjs",
@@ -33,7 +29,11 @@
             "13:48 명령: for i in $(seq 1 20); do n=$(curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\"); [ \"$n\" -gt 0 ] …",
             "13:48 공개 주소에 반영됨. 검증팀 결과를 기다립니다.",
             "13:48 명령: until [ -f \"/c/projects/claude-settings/docs/verify/검증보고_카드43-1_PC.md\" ]; do sleep 15; done; head -5 \"/c/projects/claude-settings/docs/verify/검증보고_카드…",
-            "13:48 [하위] 쓰기: 검증보고_카드43-1_PC.md"
+            "13:48 [하위] 쓰기: 검증보고_카드43-1_PC.md",
+            "13:48 명령: sleep 1; wc -l \"/c/projects/claude-settings/docs/verify/검증보고_카드43-1_PC.md\"",
+            "13:48 [하위] **판정: 합격.** 시험은 24개 중 24개 통과했습니다. 화면을 직접 띄워 본 4가지 장면에서 기준 ①~④가 모두 맞았습니다.",
+            "13:48 고치기: live.html",
+            "13:48 명령: 시험용 웹 서버 두 개 끄기"
           ]
         }
       }
