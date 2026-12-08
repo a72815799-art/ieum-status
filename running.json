@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:56:24Z",
+    "heartbeat": "2026-12-08T06:56:34Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T06:56:24Z",
-          "step": 61,
+          "activity": "명령: grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head; cd /tmp; t0=$(date +%s%N); wmic process …",
+          "kind": "run",
+          "last": "2026-12-08T06:56:33Z",
+          "step": 62,
           "lines": [
-            "15:51 고치기: sync-rules.mjs",
             "15:51 명령: node --test scripts/test/*.test.mjs > /tmp/all.out 2>&1; grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head",
             "15:54 Meanwhile, live.html changes in ieum-status-dev.",
             "15:54 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1,59p live.html | grep -n \"class=\\|\\.room\\|\\.now\\|\\.pro…",
@@ -33,7 +32,8 @@
             "15:55 명령: echo \"LR=$IEUM_LIVE_RUN PR=$IEUM_PROJECTS_ROOT\"; IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl' node --input-type=module -e \" import {handle,sessio…",
             "15:55 명령: cat > /tmp/dbg.mjs <<'EOF' import path from 'node:path'; import {sessionProject} from 'file:///C:/projects/claude-settings/scripts/session-live.mjs';…",
             "15:55 (bash heredoc 안의 역슬래시가 먹히는 문제 — 함수 자체는 정상입니다.) 앞 시험을 슬래시 경로로 다시 해 봅니다.",
-            "15:56 명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; t0=$(date +%s%N); echo '{\"session_id\":\"smoke-1\",\"cw…"
+            "15:56 명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; t0=$(date +%s%N); echo '{\"session_id\":\"smoke-1\",\"cw…",
+            "15:56 명령: grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head; cd /tmp; t0=$(date +%s%N); wmic process get ProcessId,ParentProcessId,Name /format:csv >/dev/n…"
           ]
         }
       }
