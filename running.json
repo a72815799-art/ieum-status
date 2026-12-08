@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:25:10Z",
+    "heartbeat": "2026-12-08T04:25:22Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects && ls -d ieum-status-dev 2>&1; git -C ieum-status worktree list",
+          "activity": "명령: git pull -q --ff-only && git log --oneline -1 && grep -n \"if (live) {\" live.html",
           "kind": "run",
-          "last": "2026-12-08T04:25:10Z",
-          "step": 19,
+          "last": "2026-12-08T04:25:14Z",
+          "step": 21,
           "lines": [
-            "13:23 명령: cd /c/projects && ls -d */ | head -50; ls ieum-status 2>/dev/null; node claude-settings/scripts/status-report.mjs dev work 구현 ieum-status >/dev/null …",
-            "13:23 명령: cd /c/projects/ieum-status && git status -sb | head; git pull -q; git log --oneline -5; wc -c live.html running.json; cat running.json | head -60; ls…",
-            "13:23 명령: cd /c/projects; ls -la ieum-status/.git/refs/remotes/origin/; grep -rln \"live.html\" claude-settings --include=*.mjs --include=*.md --include=*.ps1 2>…",
             "13:23 카드 43을 '진행 중'으로 바꿨고, 현황판(ieum-status)의 `live.html` 코드를 살펴보는 중입니다. 11:31에 죽은 세션이 남긴 git 잠금 파일도 찾았습니다.",
             "13:24 명령: cd /c/projects/ieum-status && rm .git/refs/remotes/origin/main.lock && git pull -q --rebase 2>&1|tail -2; git push -q 2>&1|tail -2; git status -sb|he…",
             "13:24 명령: cd /c/projects && cat ieum-status/live.html; echo ======; head -80 claude-settings/scripts/test/live-html.test.mjs; wc -l claude-settings/scripts/tes…",
@@ -33,7 +30,10 @@
             "13:24 명령: sed -i \"s/\\${j.pcOk ? '이 카드 기록' : 'PC 신호'}이 끊겨/\\${j.pcOk ? '이 카드 기록이' : 'PC 신호가'}끊겨/\" live.html && sed -i \"s/'PC 신호가'} 끊겨/'PC 신호가'} 끊겨/\" live.html &&…",
             "13:25 명령: grep -c \"pastOf\\|43-1\" live.html; git status -s; grep -n \"reset\\|checkout\\|stash\" ../claude-settings/scripts/running-report.mjs ../claude-settings/sc…",
             "13:25 상태 보고 스크립트가 `ieum-status` 폴더를 `reset --hard`로 덮어써서 고친 것이 지워졌습니다. 시험이 이미 찾는 별도 폴더 `ieum-status-dev`에서 작업합니다.",
-            "13:25 명령: cd /c/projects && ls -d ieum-status-dev 2>&1; git -C ieum-status worktree list"
+            "13:25 명령: cd /c/projects && ls -d ieum-status-dev 2>&1; git -C ieum-status worktree list",
+            "13:25 명령: cd /c/projects/ieum-status-dev && git status -sb | head -5; git log --oneline -3; git stash list | head -3",
+            "13:25 Clean separate clone. Updating it and applying the changes there.",
+            "13:25 명령: git pull -q --ff-only && git log --oneline -1 && grep -n \"if (live) {\" live.html"
           ]
         }
       }
