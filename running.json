@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:55:41Z",
+    "heartbeat": "2026-12-08T07:55:50Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
           "kind": "run",
-          "last": "2026-12-08T07:55:26Z",
+          "last": "2026-12-08T07:55:45Z",
           "step": 241,
           "lines": [
             "16:53 [하위] 명령: 하위 세션 폴더 전환 때 상담 진행 글 공개 여부 재현",
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T07:55:34Z",
-          "step": 55,
+          "last": "2026-12-08T07:55:43Z",
+          "step": 56,
           "lines": []
         }
       },
@@ -87,25 +87,6 @@
             "16:55 도구: browser_evaluate",
             "16:55 읽기: cap-mobile-390.png",
             "16:55 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰"
-          ]
-        }
-      },
-      {
-        "id": "d0f59461",
-        "since": "2026-12-08T07:55:27Z",
-        "alive": true,
-        "work": false,
-        "live": {
-          "project": "zz-v432-tmp",
-          "private": false,
-          "activity": "차례 끝 — 다음 말 기다림",
-          "kind": "wait",
-          "last": "2026-12-08T07:55:40Z",
-          "step": 0,
-          "lines": [
-            "16:55 대화 시작",
-            "16:55 새 지시 받음",
-            "16:55 차례 끝"
           ]
         }
       }
