@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:42:50Z",
+    "heartbeat": "2026-12-08T06:43:00Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "쓰기: session-live.mjs",
-          "kind": "edit",
-          "last": "2026-12-08T06:42:48Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T06:43:00Z",
           "step": 16,
           "lines": [
             "15:38 43번은 '개발 지시' 상태입니다. '진행 중'으로 바꿔 올리겠습니다.",
