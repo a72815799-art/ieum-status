@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:09:50Z",
+    "heartbeat": "2026-12-08T01:10:00Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:09:28Z",
-          "step": 8,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:09:58Z",
+          "step": 11,
           "lines": []
         }
       },
@@ -22,10 +22,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tai…",
+          "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^not ok|✖\" | head -20",
           "kind": "run",
-          "last": "2026-12-08T01:09:41Z",
-          "step": 11,
+          "last": "2026-12-08T01:09:59Z",
+          "step": 12,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
             "10:06 명령: cd /c/projects/claude-settings && git pull 2>&1 | tail -3 && grep -n \"^## \\|^### \" 전달메모/작업대장.md | head -80",
@@ -40,7 +40,8 @@
             "10:07 명령: git worktree add -q ../claude-settings-card33 origin/claude/33-dev-watch-stop 2>&1 | tail -2; cd ../claude-settings-card33 && git checkout -q -B clau…",
             "10:07 명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff origin/master 2>&1 | tail -3; git merge --abort 2>/dev/nul…",
             "10:07 Master와 충돌 없음. 이제 PC에서 PowerShell 시험과 Node 시험을 돌립니다.",
-            "10:07 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tail -15; node --test scripts/test/ 2>&1 | grep -E \"^# (p…"
+            "10:07 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tail -15; node --test scripts/test/ 2>&1 | grep -E \"^# (p…",
+            "10:09 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^not ok|✖\" | head -20"
           ]
         }
       },
@@ -50,12 +51,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:09:49Z",
-          "step": 19,
+          "activity": "명령: 시험 코드 구조 확인",
+          "kind": "run",
+          "last": "2026-12-08T01:09:55Z",
+          "step": 20,
           "lines": [
-            "10:06 명령: 커밋·push 상태 확인",
             "10:06 Pushed 완료. 이제 PR #18 브랜치를 보겠습니다.",
             "10:06 명령: PR 브랜치 변경 목록과 지시문 보기",
             "10:06 명령: 파일명, bat 변경, Codex 자리, 지시문 틀 보기",
@@ -74,7 +74,8 @@
             "10:08 ↳ 오류: Exit code 128 내가 다시 컴퓨터 켜서 시작 버튼 누르면 개발이나 작업 시작 할 수 있도록 만들어.\" 누르면 db의 control/dev 한 줄이 바뀐다(화면 표시용).…",
             "10:08 명령: PC 감시의 control.json 읽기와 Codex 진행 확인",
             "10:08 명령: Codex 결과 파일 기다리기(최대 9분)",
-            "10:09 명령: Codex 1회차 결과 읽기"
+            "10:09 명령: Codex 1회차 결과 읽기",
+            "10:09 명령: 시험 코드 구조 확인"
           ]
         }
       }
