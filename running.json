@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:39:22Z",
+    "heartbeat": "2026-12-08T01:39:31Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | ico…",
           "kind": "run",
-          "last": "2026-12-08T01:39:06Z",
+          "last": "2026-12-08T01:39:29Z",
           "step": 72,
           "lines": [
             "10:32 고치기: dev-watch.ps1",
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T01:39:20Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:39:28Z",
           "step": 56,
           "lines": []
         }
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:39:21Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:39:30Z",
           "step": 11,
           "lines": []
         }
