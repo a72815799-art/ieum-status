@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:28:09Z",
+    "heartbeat": "2026-12-08T04:28:39Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mj…",
           "kind": "run",
-          "last": "2026-12-08T04:27:58Z",
+          "last": "2026-12-08T04:28:28Z",
           "step": 40,
           "lines": [
             "13:25 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\ieum-status-dev\\live.htm…",
