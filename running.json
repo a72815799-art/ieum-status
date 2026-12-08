@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:23:07Z",
+    "heartbeat": "2026-12-08T07:23:12Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T07:23:06Z",
-          "step": 141,
+          "activity": "명령: cd /c/projects/claude-settings-card43 && grep -n \"process.argv.includes('--exit-code')\\|let r =…",
+          "kind": "run",
+          "last": "2026-12-08T07:23:12Z",
+          "step": 142,
           "lines": [
-            "16:14 명령: node .fix66.cjs && rm .fix66.cjs && sed -n 64,70p scripts/running-report.mjs && node -e \"import('./scripts/running-report.mjs').then(m=>{const a=m.ta…",
             "16:15 고쳐졌습니다. Codex가 지적한 시험 공백(장면 2·11, 실제 훅 명령, 다시 열기, 청소 경합)을 메우는 시험을 더합니다.",
             "16:15 명령: sed -n 1,40p scripts/test/running-report-sessions.test.mjs",
             "16:16 쓰기: session-live-extra.test.mjs",
@@ -33,7 +32,8 @@
             "16:21 명령: cat docs/매뉴얼.md | head -80; echo ======; head -30 docs/progress/최종보고.md; ls \"/c/Users/~/Documents/이음랩/ieum-status\"",
             "16:21 결과물 자리는 ieum-status `docs/`(매뉴얼·최종보고)와 문서\\이음랩\\ieum-status입니다. 매뉴얼에 43-2 장을 먼저 더합니다.",
             "16:21 명령: cat >> docs/매뉴얼.md <<'EOF' --- # 손으로 연 대화도 보이게 — 보는 법 (2026-12-08, 작업대장 카드 43-2) ## 한 줄 요약 성화가 `C:\\projects`(또는 그 안의 프로젝트 폴더)에서 **직접 연 Claude 대화도** 시…",
-            "16:21 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-rev2-out.md ]; do sleep 20; done; cat /c/projects/claude-settings/.codex-runs/c43-rev2-out.md"
+            "16:21 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-rev2-out.md ]; do sleep 20; done; cat /c/projects/claude-settings/.codex-runs/c43-rev2-out.md",
+            "16:23 명령: cd /c/projects/claude-settings-card43 && grep -n \"process.argv.includes('--exit-code')\\|let r = 'failed';\\|try { r = report(); }\" scripts/running-rep…"
           ]
         }
       }
