@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:19:47Z",
+    "heartbeat": "2026-12-08T07:20:07Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: Set-Location C:\\projects\\claude-settings-card43; $o = powershell -NoProfile -ExecutionPolicy By…",
           "kind": "run",
-          "last": "2026-12-08T07:19:28Z",
+          "last": "2026-12-08T07:19:55Z",
           "step": 135,
           "lines": [
             "16:14 명령: node - <<'EOF' const fs=require('fs'); const f='scripts/running-report.mjs'; let t=fs.readFileSync(f,'utf8').replace(/\\r\\n/g,'\\n'); const ed=(a,b)=>{…",
