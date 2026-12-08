@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:27:17Z",
+    "heartbeat": "2026-12-08T01:27:21Z",
     "cards": [
       {
         "no": 33,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && printf '{\"command\":\"start\",\"at\":\"2026…",
           "kind": "run",
-          "last": "2026-12-08T01:27:13Z",
+          "last": "2026-12-08T01:27:19Z",
           "step": 32,
           "lines": [
-            "10:15 명령: mkdir -p /c/projects/claude-settings/.codex-out && cat > /c/projects/claude-settings/.codex-out/card33-r1-prompt.txt <<'EOF' 파일을 수정하지 말 것(읽기 전용 검토). …",
             "10:15 명령: mkdir -p /c/projects/_codex-out && mv /c/projects/claude-settings/.codex-out/card33-r1-prompt.txt /c/projects/_codex-out/ && rmdir /c/projects/claude…",
             "10:15 Codex 자리가 비었는지 확인하고, 비었으면 검토를 맡깁니다.",
             "10:15 명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep -c lock); s=$(ls | grep -c '^claude-settings'); [ \"$s…",
@@ -33,7 +32,8 @@
             "10:26 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…",
             "10:27 기준 2 확인: 중단 상태에서 두 회차 모두 세션이 하나도 뜨지 않았습니다. 이제 기준 3(시작 신호 → 다음 회차에 카드가 뜸).",
-            "10:27 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && printf '{\"command\":\"start\",\"at\":\"2026-12-08T10:30:00+09:00\",\"by\":\"시험\"}' > 전달메모/control.json…"
+            "10:27 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && printf '{\"command\":\"start\",\"at\":\"2026-12-08T10:30:00+09:00\",\"by\":\"시험\"}' > 전달메모/control.json…",
+            "10:27 ↳ 오류: Exit code 1 -File 매개 변수에 대한 인수 '../watch.ps1'이(가) 없습니다. 기존 '.ps1' 파일의 경로를 -File 매개 변수의 인수로 제공하십시오. …"
           ]
         }
       },
