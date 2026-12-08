@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:40:30Z",
+    "heartbeat": "2026-12-08T04:40:40Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "읽기: live-html.test.mjs",
           "kind": "read",
-          "last": "2026-12-08T04:40:28Z",
+          "last": "2026-12-08T04:40:30Z",
           "step": 73,
           "lines": [
             "13:38 명령: cd /c/projects && mkdir -p claude-settings/.codex-slots && touch \"claude-settings/.codex-slots/ieum-status-dev-$(date +%H%M).lock\" && git -C ieum-sta…",
