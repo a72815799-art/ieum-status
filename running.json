@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:38:40Z",
+    "heartbeat": "2026-12-08T04:38:51Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node C:/projects/claude-settings/scripts/status-report.mjs dev work 검토 ieum-status-dev 2>&1 | t…",
-          "kind": "run",
-          "last": "2026-12-08T04:38:38Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T04:38:50Z",
           "step": 61,
           "lines": [
             "13:31 도구: browser_take_screenshot",
