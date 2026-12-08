@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:30:54Z",
+    "heartbeat": "2026-12-08T07:31:20Z",
     "cards": [
       {
         "no": 37,
@@ -9,10 +9,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T07:30:53Z",
-          "step": 15,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-08T07:31:15Z",
+          "step": 17,
           "lines": []
         }
       },
@@ -22,12 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 전체 파일 다시 실행",
+          "activity": "명령: 나머지 시험 파일 하나씩 실행",
           "kind": "run",
-          "last": "2026-12-08T07:30:52Z",
-          "step": 161,
+          "last": "2026-12-08T07:31:08Z",
+          "step": 162,
           "lines": [
-            "16:23 고치기: running-report.mjs",
             "16:23 고치기: session-live.mjs",
             "16:23 고치기: session-live.mjs",
             "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #12 this session) First edit of C:\\projects…",
@@ -46,7 +45,8 @@
             "16:29 명령: 시험 출력 직접 보기",
             "16:30 명령: stdin 열린 채/닫은 채 훅 시간 비교",
             "16:30 명령: 시험만 따로 두 번, 임시 폴더로도 측정",
-            "16:30 명령: 전체 파일 다시 실행"
+            "16:30 명령: 전체 파일 다시 실행",
+            "16:31 명령: 나머지 시험 파일 하나씩 실행"
           ]
         }
       }
