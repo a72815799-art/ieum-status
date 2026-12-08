@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:30:00Z",
+    "heartbeat": "2026-12-08T02:30:05Z",
     "cards": [
       {
         "no": 33,
@@ -11,11 +11,9 @@
           "private": false,
           "activity": "[하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c1…",
           "kind": "run",
-          "last": "2026-12-08T02:29:59Z",
-          "step": 182,
+          "last": "2026-12-08T02:30:04Z",
+          "step": 184,
           "lines": [
-            "11:22 [하위] 명령: grep -a \"✖\" /tmp/v33/t4.txt | head -3; git fetch -q origin && git worktree add -q /c/Users/~/AppData/Local/Temp/v33-master origin/master 2>&1 | …",
-            "11:25 [하위] 명령: node --test --test-concurrency=1 scripts/test/status-report.test.mjs > /tmp/v33/t6.txt 2>&1; grep -aE \"^ℹ (pass|fail)|✖\" /tmp/v33/t6.txt | head …",
             "11:25 [하위] 명령: git diff origin/master...HEAD -- scripts/dev-watch.ps1 scripts/dev-watch-lib.ps1",
             "11:25 [하위] 명령: cat scripts/stop-check.mjs; git diff origin/master...HEAD -- scripts/stop-guard.mjs scripts/install-hooks.mjs scripts/sync-rules.mjs .gitignore",
             "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
@@ -33,7 +31,9 @@
             "11:28 [하위] 명령: schtasks //Query //TN \"이음랩 개발실 감시\" //XML 2>&1 | iconv -f cp949 -t utf-8 -c | grep -aiE \"Battery|StartBoundary|Interval|LogonType|Enabled|StartWh…",
             "11:29 [하위] 명령: schtasks //Query //TN \"이음랩 개발실 감시\" //XML 2>&1 | iconv -f utf-16 -t utf-8 -c 2>/dev/null | sed -n '/<Settings>/,/<\\/Settings>/p' | head -30",
             "11:29 [하위] 명령: $t = Get-ScheduledTask -TaskName \"이음랩 개발실 감시\"; $t.Settings | Select-Object DisallowStartIfOnBatteries, StopIfGoingOnBatteries, StartWhenAvailabl…",
-            "11:29 [하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c136c21/tasks/bu08clwa1.output\"; ls -la /tmp/v33/t7.txt;…"
+            "11:29 [하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c136c21/tasks/bu08clwa1.output\"; ls -la /tmp/v33/t7.txt;…",
+            "11:29 [하위] 쓰기: 검증보고_카드33_PC.md",
+            "11:30 [하위] 명령: cat \"C:/Users/~/AppData/Local/Temp/claude/9919beaa12ed540b/b4833cab-8bab-4496-91b6-46b49c136c21/tasks/bu08clwa1.output\" | tail -3; grep -a \"✖\" /…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T02:29:50Z",
-          "step": 206,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:30:01Z",
+          "step": 207,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T02:29:59Z",
+          "last": "2026-12-08T02:30:04Z",
           "step": 49,
           "lines": []
         }
