@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:49:34Z",
+    "heartbeat": "2026-12-08T06:49:53Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80…",
+          "activity": "명령: grep -rn \"install-status-hooks\\|addStatusHooks\\|wantedStatusHooks\" scripts --include=*.mjs | gr…",
           "kind": "run",
-          "last": "2026-12-08T06:49:33Z",
-          "step": 34,
+          "last": "2026-12-08T06:49:50Z",
+          "step": 35,
           "lines": [
-            "15:43 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "15:43 찾기: live-format",
             "15:43 고치기: live-format.mjs",
             "15:43 명령: grep -rn \"running-report\" scripts --include=*.mjs --include=*.ps1 -l",
@@ -33,7 +32,8 @@
             "15:49 CRLF 줄바꿈 때문인 듯합니다. Edit 도구로 고칩니다.",
             "15:49 고치기: live-run.mjs",
             "15:49 고치기: live-run.mjs",
-            "15:49 명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80,100p scripts/sync-rules.mjs"
+            "15:49 명령: node --test scripts/test/live-run.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\" | head; sed -n 80,100p scripts/sync-rules.mjs",
+            "15:49 명령: grep -rn \"install-status-hooks\\|addStatusHooks\\|wantedStatusHooks\" scripts --include=*.mjs | grep -v \"^scripts/install-status-hooks.mjs\"; file script…"
           ]
         }
       }
