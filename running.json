@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:43:47Z",
+    "heartbeat": "2026-12-08T01:43:54Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:43:43Z",
-          "step": 82,
+          "activity": "쓰기: REVIEW.md",
+          "kind": "edit",
+          "last": "2026-12-08T01:43:54Z",
+          "step": 83,
           "lines": [
-            "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
             "10:35 명령: head -c3 scripts/test/dev-watch-sandbox.tests.ps1 | od -An -tx1; powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.t…",
@@ -33,7 +32,8 @@
             "10:41 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; git status --short",
             "10:43 전부 통과(Node 222/222, PowerShell 32/32, 임시 폴더 실기 16/16). 검토 기록을 남기고 커밋·push 뒤 Codex 2회차를 맡깁니다.",
             "10:43 쓰기: REVIEW.md",
-            "10:43 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…"
+            "10:43 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #6 this session) First creation of C:\\proj…",
+            "10:43 쓰기: REVIEW.md"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-08T01:43:43Z",
-          "step": 65,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:43:51Z",
+          "step": 67,
           "lines": []
         }
       },
