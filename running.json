@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:55:05Z",
+    "heartbeat": "2026-12-08T06:55:13Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-08T06:55:04Z",
-          "step": 54,
+          "activity": "찾기: KIND_PAST",
+          "kind": "find",
+          "last": "2026-12-08T06:55:11Z",
+          "step": 55,
           "lines": [
-            "15:50 고치기: install-status-hooks.mjs",
             "15:51 Now refactor installStatusHooks to share the file logic.",
             "15:51 고치기: install-status-hooks.mjs",
             "15:51 고치기: sync-rules.mjs",
@@ -33,7 +32,8 @@
             "15:54 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
             "15:54 고치기: live.html",
             "15:54 고치기: live.html",
-            "15:54 고치기: live.html"
+            "15:54 고치기: live.html",
+            "15:55 찾기: KIND_PAST"
           ]
         }
       }
