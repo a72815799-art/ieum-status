@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:45:12Z",
+    "heartbeat": "2026-12-08T06:45:31Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: node - <<'EOF' const fs=require('fs');const f='scripts/running-report.mjs';let t=fs.readFileSyn…",
           "kind": "run",
-          "last": "2026-12-08T06:45:01Z",
+          "last": "2026-12-08T06:45:28Z",
           "step": 24,
           "lines": [
             "15:40 명령: cd /c/projects && ls -d ieum-status*; cd ieum-status && git status -sb | head -3; grep -n \"running\\|live\\.\\|\\.cards\\|no === 0\\|no:\" live.html | head …",
