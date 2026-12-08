@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:57:33Z",
+    "heartbeat": "2026-12-08T06:57:43Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T06:57:27Z",
-          "step": 63,
+          "activity": "명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR…",
+          "kind": "run",
+          "last": "2026-12-08T06:57:40Z",
+          "step": 65,
           "lines": [
-            "15:54 Meanwhile, live.html changes in ieum-status-dev.",
-            "15:54 명령: cd /c/projects/ieum-status-dev && git pull -q --rebase 2>&1 | tail -2; file live.html; sed -n 1,59p live.html | grep -n \"class=\\|\\.room\\|\\.now\\|\\.pro…",
             "15:54 명령: sed -n 36,58p live.html",
             "15:54 찾기: live\\.html",
             "15:54 고치기: live.html",
@@ -33,7 +31,9 @@
             "15:55 (bash heredoc 안의 역슬래시가 먹히는 문제 — 함수 자체는 정상입니다.) 앞 시험을 슬래시 경로로 다시 해 봅니다.",
             "15:56 명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; t0=$(date +%s%N); echo '{\"session_id\":\"smoke-1\",\"cw…",
             "15:56 명령: grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head; cd /tmp; t0=$(date +%s%N); wmic process get ProcessId,ParentProcessId,Name /format:csv >/dev/n…",
-            "15:57 명령: cd /tmp && cat > walk.ps1 <<'EOF' param([int]$p) for ($i=0; $i -lt 12; $i++) { $x = Get-CimInstance Win32_Process -Filter \"ProcessId=$p\" -Property Pr…"
+            "15:57 명령: cd /tmp && cat > walk.ps1 <<'EOF' param([int]$p) for ($i=0; $i -lt 12; $i++) { $x = Get-CimInstance Win32_Process -Filter \"ProcessId=$p\" -Property Pr…",
+            "15:57 고치기: session-live.mjs",
+            "15:57 명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; rm -f /tmp/sl/.de…"
           ]
         }
       }
