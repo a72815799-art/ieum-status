@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:59:31Z",
+    "heartbeat": "2026-12-08T08:59:47Z",
     "cards": [
       {
         "no": 44,
@@ -18,10 +18,10 @@
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-08T08:59:28Z",
-          "step": 193,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T08:59:37Z",
+          "step": 194,
           "lines": []
         }
       },
@@ -29,14 +29,14 @@
         "id": "a59d63e1",
         "since": "2026-12-08T08:59:09Z",
         "alive": true,
-        "work": true,
+        "work": false,
         "fmt": 2,
         "live": {
           "project": "cs-dev-37-psych-report-inputs",
           "private": true,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T08:59:19Z",
+          "activity": "다음 말 기다림",
+          "kind": "wait",
+          "last": "2026-12-08T08:59:46Z",
           "step": 0,
           "lines": []
         }
