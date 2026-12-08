@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:02:26Z",
+    "heartbeat": "2026-12-08T08:02:31Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T08:02:27Z",
-          "step": 256,
+          "activity": "명령: 매뉴얼에서 해당 문장 찾기",
+          "kind": "run",
+          "last": "2026-12-08T08:02:33Z",
+          "step": 257,
           "lines": [
-            "16:55 [하위] 도구: browser_evaluate",
-            "16:55 [하위] 읽기: cap-mobile-390.png",
             "16:55 [하위] 명령: 실제 claude -p 실행 중 대화 파일 생김·사라짐 관찰",
             "16:57 [하위] 명령: 공개 기록에 시험 대화가 올라갔다 빠졌는지 확인, 임시 폴더 정리",
             "16:57 [하위] ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
@@ -33,7 +31,9 @@
             "17:01 [하위] 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
             "17:01 명령: applyEvent와 publicLive 보기",
             "17:02 명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정",
-            "17:02 명령: 누출 재현 시험 2건 추가 후 실행"
+            "17:02 명령: 누출 재현 시험 2건 추가 후 실행",
+            "17:02 Both regression tests pass. I'm also fixing the manual sentence the verification team flagged.",
+            "17:02 명령: 매뉴얼에서 해당 문장 찾기"
           ]
         }
       }
@@ -62,12 +62,11 @@
         "live": {
           "project": "claude-settings-card43",
           "private": false,
-          "activity": "명령: 누출 재현 시험 2건 추가 후 실행",
+          "activity": "명령: 매뉴얼에서 해당 문장 찾기",
           "kind": "run",
-          "last": "2026-12-08T08:02:20Z",
-          "step": 63,
+          "last": "2026-12-08T08:02:29Z",
+          "step": 64,
           "lines": [
-            "16:55 도구: browser_take_screenshot",
             "16:55 도구: browser_resize",
             "16:55 도구: browser_take_screenshot",
             "16:55 도구: browser_evaluate",
@@ -86,7 +85,8 @@
             "17:01 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
             "17:01 명령: applyEvent와 publicLive 보기",
             "17:02 명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정",
-            "17:02 명령: 누출 재현 시험 2건 추가 후 실행"
+            "17:02 명령: 누출 재현 시험 2건 추가 후 실행",
+            "17:02 명령: 매뉴얼에서 해당 문장 찾기"
           ]
         }
       }
