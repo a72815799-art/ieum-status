@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:42:08Z",
+    "heartbeat": "2026-12-08T07:42:19Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "Moving on: 134 passed in total, 0 failed. Next I merge ieum-status into main.",
-          "kind": "say",
-          "last": "2026-12-08T07:42:08Z",
-          "step": 184,
+          "activity": "명령: 현황판 main에 올리기",
+          "kind": "run",
+          "last": "2026-12-08T07:42:16Z",
+          "step": 186,
           "lines": [
-            "16:37 3회차 Codex 검토를 부릅니다(2회차에서 동작을 바꾼 수정 4개를 다시 확인받기 위해).",
-            "16:37 명령: Codex 자리 잡고 3회차 지시문 쓰기",
             "16:37 명령: Codex 3회차 코드 검토 실행",
             "16:37 Codex가 도는 동안 현황판 저장소의 매뉴얼을 마무리합니다.",
             "16:37 명령: 현황판 작업트리 상태와 최종보고 앞부분 보기",
@@ -33,7 +31,9 @@
             "16:40 명령: 3회차 기록·커밋·push",
             "16:40 시험 전체를 다시 돌린 뒤 합칩니다(현황판 화면 먼저, 그다음 훅).",
             "16:40 명령: 관련 시험 전부 하나씩 실행",
-            "16:42 Moving on: 134 passed in total, 0 failed. Next I merge ieum-status into main."
+            "16:42 Moving on: 134 passed in total, 0 failed. Next I merge ieum-status into main.",
+            "16:42 명령: 현황판 최신 main 받아 내 커밋 다시 얹기",
+            "16:42 명령: 현황판 main에 올리기"
           ]
         }
       }
