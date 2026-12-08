@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:42:11Z",
+    "heartbeat": "2026-12-08T04:42:21Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "도구: browser_evaluate",
-          "kind": "tool",
-          "last": "2026-12-08T04:42:10Z",
-          "step": 87,
+          "activity": "읽기: mobile-r2.png",
+          "kind": "read",
+          "last": "2026-12-08T04:42:20Z",
+          "step": 89,
           "lines": [
-            "13:40 읽기: live-html.test.mjs",
-            "13:40 명령: node - <<'EOF' const fs=require('fs');const p='scripts/test/live-html.test.mjs';let s=fs.readFileSync(p,'utf8'); const rep=(a,b)=>{if(!s.includes(a))…",
             "13:40 (메모리에 적힌 대로 heredoc 안 역슬래시 문제) — 스크립트를 파일로 써서 돌립니다.",
             "13:40 쓰기: c43-patch.cjs",
             "13:40 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #4 this session) First creation of C:\\proj…",
@@ -33,7 +31,9 @@
             "13:42 Codex 2회차가 도는 동안 바뀐 화면을 다시 캡처합니다.",
             "13:42 명령: cp /c/projects/ieum-status-dev/live.html /c/projects/claude-settings/.codex-runs/c43-shot/live.html && echo ok",
             "13:42 도구: browser_navigate",
-            "13:42 도구: browser_evaluate"
+            "13:42 도구: browser_evaluate",
+            "13:42 도구: browser_take_screenshot",
+            "13:42 읽기: mobile-r2.png"
           ]
         }
       }
