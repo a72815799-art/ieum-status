@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:48:15Z",
+    "heartbeat": "2026-12-08T07:48:21Z",
     "cards": [
       {
         "no": 43,
@@ -86,16 +86,17 @@
         "id": "7e94e980",
         "since": "2026-12-08T07:48:10Z",
         "alive": true,
-        "work": false,
+        "work": true,
         "live": {
           "project": "zz-c43-smoke",
           "private": false,
-          "activity": "대화 시작 — 지시 기다림",
-          "kind": "start",
-          "last": "2026-12-08T07:48:10Z",
+          "activity": "새 지시 받음 — 생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T07:48:20Z",
           "step": 0,
           "lines": [
-            "16:48 대화 시작"
+            "16:48 대화 시작",
+            "16:48 새 지시 받음"
           ]
         }
       }
