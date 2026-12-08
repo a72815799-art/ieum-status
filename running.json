@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:21:55Z",
+    "heartbeat": "2026-12-08T02:22:14Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: cd /tmp/v33 && sed -n 220,232p t3.txt; cd /c/projects/claude-settings-verify33 && git diff…",
           "kind": "run",
-          "last": "2026-12-08T02:21:31Z",
+          "last": "2026-12-08T02:22:01Z",
           "step": 162,
           "lines": [
             "11:10 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…",
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T02:21:54Z",
-          "step": 50,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T02:22:04Z",
+          "step": 51,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:21:45Z",
+          "last": "2026-12-08T02:22:14Z",
           "step": 174,
           "lines": []
         }
@@ -69,10 +69,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T02:21:53Z",
-          "step": 37,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:22:13Z",
+          "step": 39,
           "lines": []
         }
       }
