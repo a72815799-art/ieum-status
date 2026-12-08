@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:04:50Z",
+    "heartbeat": "2026-12-08T08:05:03Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: 한글 표시 확인용 캡처",
-          "kind": "run",
-          "last": "2026-12-08T08:04:47Z",
-          "step": 270,
+          "activity": "Korean text renders correctly. I'll wait for the Codex result.",
+          "kind": "say",
+          "last": "2026-12-08T08:05:04Z",
+          "step": 271,
           "lines": [
-            "17:02 명령: 누출 재현 시험 2건 추가 후 실행",
-            "17:02 Both regression tests pass. I'm also fixing the manual sentence the verification team flagged.",
             "17:02 명령: 매뉴얼에서 해당 문장 찾기",
             "17:02 명령: 매뉴얼 문장 고치고 그 절 보기",
             "17:02 명령: 매뉴얼 알아 둘 것 보강 후 커밋",
@@ -33,7 +31,9 @@
             "17:04 쓰기: md2html.mjs",
             "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
             "17:04 Checking the Korean font in the PDF by viewing the new section's page.",
-            "17:04 명령: 한글 표시 확인용 캡처"
+            "17:04 명령: 한글 표시 확인용 캡처",
+            "17:04 읽기: m.png",
+            "17:05 Korean text renders correctly. I'll wait for the Codex result."
           ]
         }
       }
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:04:46Z",
-          "step": 76,
+          "last": "2026-12-08T08:05:02Z",
+          "step": 78,
           "lines": []
         }
       },
@@ -62,10 +62,10 @@
         "live": {
           "project": "claude-settings",
           "private": false,
-          "activity": "명령: 한글 표시 확인용 캡처",
-          "kind": "run",
-          "last": "2026-12-08T08:04:47Z",
-          "step": 77,
+          "activity": "읽기: m.png",
+          "kind": "read",
+          "last": "2026-12-08T08:05:00Z",
+          "step": 78,
           "lines": [
             "17:03 명령: Codex 자리와 지금 대화 파일 상태 보기",
             "17:03 명령: 자리 잡고 개인정보 경로 검토 지시문 쓰기",
@@ -76,7 +76,8 @@
             "17:04 쓰기: md2html.mjs",
             "17:04 쓰기: md2html.mjs",
             "17:04 명령: 매뉴얼을 HTML로 바꾸고 크롬으로 PDF 인쇄",
-            "17:04 명령: 한글 표시 확인용 캡처"
+            "17:04 명령: 한글 표시 확인용 캡처",
+            "17:05 읽기: m.png"
           ]
         }
       }
