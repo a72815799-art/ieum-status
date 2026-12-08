@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:08:41Z",
+    "heartbeat": "2026-12-08T01:08:46Z",
     "cards": [
       {
         "no": 26,
@@ -9,10 +9,10 @@
         "live": {
           "project": "1208 0318",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:08:39Z",
-          "step": 2,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T01:08:45Z",
+          "step": 3,
           "lines": []
         }
       },
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tai…",
           "kind": "run",
-          "last": "2026-12-08T01:08:11Z",
+          "last": "2026-12-08T01:08:41Z",
           "step": 11,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
