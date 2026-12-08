@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:01:44Z",
+    "heartbeat": "2026-12-08T07:01:53Z",
     "cards": [
       {
         "no": 43,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: git checkout -q master && git pull -q --rebase 2>&1|tail -1; git status -sb | head -2; git log …",
           "kind": "run",
-          "last": "2026-12-08T07:01:39Z",
+          "last": "2026-12-08T07:01:46Z",
           "step": 78,
           "lines": [
             "15:57 명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; rm -f /tmp/sl/.de…",
