@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T06:57:43Z",
+    "heartbeat": "2026-12-08T06:57:52Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR…",
+          "activity": "명령: for f in running-report install-hooks; do node --test scripts/test/$f.test.mjs > /tmp/$f.out 2>…",
           "kind": "run",
-          "last": "2026-12-08T06:57:40Z",
-          "step": 65,
+          "last": "2026-12-08T06:57:52Z",
+          "step": 66,
           "lines": [
-            "15:54 명령: sed -n 36,58p live.html",
-            "15:54 찾기: live\\.html",
             "15:54 고치기: live.html",
             "15:54 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
             "15:54 고치기: live.html",
@@ -33,7 +31,9 @@
             "15:56 명령: grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head; cd /tmp; t0=$(date +%s%N); wmic process get ProcessId,ParentProcessId,Name /format:csv >/dev/n…",
             "15:57 명령: cd /tmp && cat > walk.ps1 <<'EOF' param([int]$p) for ($i=0; $i -lt 12; $i++) { $x = Get-CimInstance Win32_Process -Filter \"ProcessId=$p\" -Property Pr…",
             "15:57 고치기: session-live.mjs",
-            "15:57 명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; rm -f /tmp/sl/.de…"
+            "15:57 명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; rm -f /tmp/sl/.de…",
+            "15:57 시작 훅 1.8초로 줄었고 claude 프로세스도 정확히 찾습니다. 실패한 시험 파일들을 하나씩 다시 돌립니다.",
+            "15:57 명령: for f in running-report install-hooks; do node --test scripts/test/$f.test.mjs > /tmp/$f.out 2>&1; echo \"$f: $(grep -E '^ℹ (pass|fail)' /tmp/$f.out |…"
           ]
         }
       }
