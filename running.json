@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:06:20Z",
+    "heartbeat": "2026-12-08T01:06:23Z",
     "cards": [
       {
         "no": 33,
@@ -9,11 +9,13 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "세션 준비 중",
+          "activity": "세션 시작 (모델 claude-opus-5-5)",
           "kind": "start",
-          "last": "2026-12-08T01:06:19Z",
+          "last": "2026-12-08T01:06:21Z",
           "step": 0,
-          "lines": []
+          "lines": [
+            "10:06 세션 시작 (모델 claude-opus-5-5)"
+          ]
         }
       },
       {
@@ -22,11 +24,13 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "세션 준비 중",
+          "activity": "세션 시작 (모델 claude-opus-5-5)",
           "kind": "start",
-          "last": "2026-12-08T01:06:19Z",
+          "last": "2026-12-08T01:06:21Z",
           "step": 0,
-          "lines": []
+          "lines": [
+            "10:06 세션 시작 (모델 claude-opus-5-5)"
+          ]
         }
       }
     ]
