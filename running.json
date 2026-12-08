@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:47:59Z",
+    "heartbeat": "2026-12-08T01:48:07Z",
     "cards": [
       {
         "no": 33,
@@ -9,14 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "고치기: stop-guard.mjs",
+          "activity": "고치기: stop-guard.test.mjs",
           "kind": "edit",
-          "last": "2026-12-08T01:47:59Z",
-          "step": 103,
+          "last": "2026-12-08T01:48:07Z",
+          "step": 105,
           "lines": [
-            "10:44 Codex 2회차가 도는 동안 결과 보고서를 갱신할 준비를 합니다.",
-            "10:44 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/매뉴얼.md; ls \"$USERPROFILE/Documents/이음랩/\" 2>/dev/null | head; ls \"$USERPROFILE/Documents/이음랩/cl…",
-            "10:44 ↳ 오류: Exit code 2 # 매뉴얼 — ⏸중단 / ▶시작 단추 (성화용) ## 한 줄로 PC를 끄기 전에 현황판에서 **⏸중단**을 누르고, 다시 켜면 **▶시작**을 누르세요. 나…",
             "10:44 명령: until [ -s /c/projects/_codex-out/card33-r2.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r2.md",
             "10:46 명령: cd /c/projects/claude-settings-card33 && grep -n \"function Test-LockDead\" -A22 scripts/dev-watch-lib.ps1 | head -30; grep -n \"function Read-ControlCo…",
             "10:46 고치기: dev-watch-lib.ps1",
@@ -33,7 +30,10 @@
             "10:47 명령: printf '.dev-watch-resume-*.txt\\n.dev-watch-control-last.txt\\n' >> .gitignore && tail -3 .gitignore && grep -n \"spawnSync\\|STOP_GUARD_CONFIG\\|functio…",
             "10:47 Codex 2회차 지적을 고치는 중입니다(잠금 생존 판정·신호 기억·이어받기 표시 수정 완료, 지금은 시험 보강).",
             "10:47 명령: sed -n 180,260p scripts/test/stop-guard.test.mjs",
-            "10:47 고치기: stop-guard.mjs"
+            "10:47 고치기: stop-guard.mjs",
+            "10:48 고치기: stop-guard.test.mjs",
+            "10:48 고치기: stop-guard.test.mjs",
+            "10:48 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #7 this session) First edit of C:\\projects\\…"
           ]
         }
       },
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-08T01:47:58Z",
-          "step": 79,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-08T01:48:07Z",
+          "step": 80,
           "lines": []
         }
       },
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T01:47:45Z",
-          "step": 46,
+          "last": "2026-12-08T01:48:04Z",
+          "step": 47,
           "lines": []
         }
       }
