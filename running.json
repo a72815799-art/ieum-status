@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:38:00Z",
+    "heartbeat": "2026-12-08T07:38:09Z",
     "cards": [
       {
         "no": 37,
@@ -9,9 +9,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T07:37:57Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T07:38:06Z",
           "step": 40,
           "lines": []
         }
@@ -22,12 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T07:38:00Z",
-          "step": 178,
+          "activity": "명령: 매뉴얼 변경 커밋(아직 push 안 함)",
+          "kind": "run",
+          "last": "2026-12-08T07:38:08Z",
+          "step": 179,
           "lines": [
-            "16:35 읽기: running-report.test.mjs",
             "16:35 명령: 고치기 전 커밋으로 같은 시험 실행해 비교",
             "16:35 명령: localReport 도우미와 내 변경 비교",
             "16:36 명령: 두 폴더에서 번갈아 시험 실행",
@@ -46,7 +45,8 @@
             "16:37 기다리는 동안 최종 보고 초안을 씁니다. 점검표를 다시 봅니다.",
             "16:37 명령: 계획서 점검표 보기",
             "16:37 도구: ToolSearch",
-            "16:37 도구: Monitor"
+            "16:37 도구: Monitor",
+            "16:38 명령: 매뉴얼 변경 커밋(아직 push 안 함)"
           ]
         }
       }
