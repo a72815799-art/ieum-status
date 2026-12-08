@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:48:53Z",
+    "heartbeat": "2026-12-08T04:49:03Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --t…",
-          "kind": "run",
-          "last": "2026-12-08T04:48:52Z",
-          "step": 168,
+          "activity": "Now the final report section, then PDF.",
+          "kind": "say",
+          "last": "2026-12-08T04:48:56Z",
+          "step": 169,
           "lines": [
-            "13:47 고치기: live.html",
-            "13:47 고치기: live-html.test.mjs",
             "13:47 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…",
             "13:47 [하위] 명령: Confirm my server served and stop it",
             "13:47 [하위] 도구: browser_close",
@@ -33,7 +31,9 @@
             "13:48 [하위] **판정: 합격.** 시험은 24개 중 24개 통과했습니다. 화면을 직접 띄워 본 4가지 장면에서 기준 ①~④가 모두 맞았습니다.",
             "13:48 고치기: live.html",
             "13:48 명령: 시험용 웹 서버 두 개 끄기",
-            "13:48 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"ℹ …"
+            "13:48 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"ℹ …",
+            "13:48 명령: cd /c/projects/claude-settings && head -20 scripts/md-lite.mjs; grep -n \"^export\" scripts/md-lite.mjs",
+            "13:48 Now the final report section, then PDF."
           ]
         }
       }
