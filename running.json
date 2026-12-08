@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:34:27Z",
+    "heartbeat": "2026-12-08T01:34:36Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "명령: f=scripts/test/dev-watch-sandbox.tests.ps1 && head -c3 $f | od -An -tx1 && printf '\\xef\\xbb\\xbf…",
           "kind": "run",
-          "last": "2026-12-08T01:34:09Z",
+          "last": "2026-12-08T01:34:36Z",
           "step": 67,
           "lines": [
             "10:31 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:34:26Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T01:34:29Z",
           "step": 47,
           "lines": []
         }
