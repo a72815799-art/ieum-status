@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
-    "project": "claude-settings",
-    "at": "2026-12-08T05:25:30Z"
+    "state": "work",
+    "stage": "검증",
+    "project": "cs-dev-36-psych-report-5",
+    "at": "2026-12-08T05:26:58Z"
   },
   {
     "id": "fd",
