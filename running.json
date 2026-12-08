@@ -1,42 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:51:45Z",
-    "cards": [
-      {
-        "no": 43,
-        "since": "2026-12-08T04:23:07Z",
-        "live": {
-          "project": "현황판",
-          "private": false,
-          "activity": "끝: 세션이 일을 마침",
-          "kind": "done",
-          "last": "2026-12-08T04:51:43Z",
-          "step": 182,
-          "lines": [
-            "13:49 매뉴얼 PDF를 다시 만듭니다.",
-            "13:49 명령: cd /c/projects/claude-settings && node -e \" import('./scripts/md-lite.mjs').then(({mdPage})=>{const fs=require('fs'); fs.writeFileSync('.codex-runs/c…",
-            "13:49 도구: ToolSearch",
-            "13:49 도구: browser_run_code_unsafe",
-            "13:49 명령: ls -la /c/projects/ieum-status-dev/docs/매뉴얼.pdf; cd /c/projects/ieum-status-dev && git add live.html docs && git commit -qm \"카드 43-1 마무리: 모르는 종류 문구, …",
-            "13:49 명령: pdffonts /c/projects/ieum-status-dev/docs/매뉴얼.pdf 2>&1 | head -6; PowerShell -NoProfile -Command \"Get-NetTCPConnection -LocalPort 8745 -State Listen …",
-            "13:49 읽기: 매뉴얼.pdf",
-            "13:49 ↳ 오류: pdftoppm is not installed. Install poppler-utils (e.g. `brew install poppler` or `apt-get install p…",
-            "13:49 명령: grep -a -o \"/BaseFont */[A-Za-z+-]*\" /c/projects/ieum-status-dev/docs/매뉴얼.pdf | sort -u | head",
-            "13:49 Korean fonts are embedded. Committing the verification report and updating card 43.",
-            "13:50 명령: cd /c/projects/claude-settings && git add \"docs/verify/검증보고_카드43-1_PC.md\" && git commit -qm \"검증보고: 카드 43-1 합격(검증팀 PC) Co-Authored-By: Claude Opus 5.5…",
-            "13:50 쓰기: c43-card.cjs",
-            "13:50 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #5 this session) First creation of C:\\proj…",
-            "13:50 쓰기: c43-card.cjs",
-            "13:50 명령: git stash -q; git pull -q --rebase; node .codex-runs/c43-card.cjs && git add 전달메모/작업대장.md && git commit -qm \"작업대장: 카드 43-1 완료(검증 합격), 43-2는 12/11 Co-…",
-            "13:51 카드 43-1을 끝냈습니다. 이제 현황판에서 세션이 죽은 뒤 남은 기록이 \"지금 하는 일\"로 보이지 않습니다. 고친 화면은 공개 주소(https://a72815799-art.github.io/ieum-status/live.html)에 올라간 것까지 확인했고, 검증팀도 합격으…",
-            "13:51 최종 커밋 기준으로 시험을 다시 돌리고, 현황판 카드 자료에 반영됐는지 확인합니다.",
-            "13:51 명령: git -C ../ieum-status-dev log --oneline -1 -- live.html; IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test…",
-            "13:51 최종본으로 다시 확인했습니다.",
-            "13:51 끝: 세션이 일을 마침"
-          ]
-        }
-      }
-    ]
+    "heartbeat": "2026-12-08T04:52:14Z",
+    "cards": []
   }
 ]
