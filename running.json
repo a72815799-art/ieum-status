@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:00:33Z",
+    "heartbeat": "2026-12-08T07:01:44Z",
     "cards": [
       {
         "no": 43,
@@ -9,20 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: git status --short | head -20 && git checkout -q -b card43-2 && git add scripts/session-live.mj…",
+          "activity": "명령: git checkout -q master && git pull -q --rebase 2>&1|tail -1; git status -sb | head -2; git log …",
           "kind": "run",
-          "last": "2026-12-08T07:00:32Z",
-          "step": 73,
+          "last": "2026-12-08T07:01:39Z",
+          "step": 78,
           "lines": [
-            "15:55 명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR=/tmp/sl && mkdir -p /tmp/sl && rm -f /tmp/sl/*; t0=$(date +%s%N); echo '{\"session_id\":\"…",
-            "15:55 아무것도 안 써졌습니다. 원인을 찾습니다.",
-            "15:55 명령: echo \"LR=$IEUM_LIVE_RUN PR=$IEUM_PROJECTS_ROOT\"; IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl' node --input-type=module -e \" import {handle,sessio…",
-            "15:55 명령: cat > /tmp/dbg.mjs <<'EOF' import path from 'node:path'; import {sessionProject} from 'file:///C:/projects/claude-settings/scripts/session-live.mjs';…",
-            "15:55 (bash heredoc 안의 역슬래시가 먹히는 문제 — 함수 자체는 정상입니다.) 앞 시험을 슬래시 경로로 다시 해 봅니다.",
-            "15:56 명령: export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; t0=$(date +%s%N); echo '{\"session_id\":\"smoke-1\",\"cw…",
-            "15:56 명령: grep -E \"^ℹ (tests|pass|fail)|^✖\" /tmp/all.out | head; cd /tmp; t0=$(date +%s%N); wmic process get ProcessId,ParentProcessId,Name /format:csv >/dev/n…",
-            "15:57 명령: cd /tmp && cat > walk.ps1 <<'EOF' param([int]$p) for ($i=0; $i -lt 12; $i++) { $x = Get-CimInstance Win32_Process -Filter \"ProcessId=$p\" -Property Pr…",
-            "15:57 고치기: session-live.mjs",
             "15:57 명령: cd /c/projects/claude-settings && export IEUM_LIVE_REPORT_CMD='[\"node\",\"-e\",\"0\"]' IEUM_LOCK_DIR='C:/Users/~/AppData/Local/Temp/sl'; rm -f /tmp/sl/.de…",
             "15:57 시작 훅 1.8초로 줄었고 claude 프로세스도 정확히 찾습니다. 실패한 시험 파일들을 하나씩 다시 돌립니다.",
             "15:57 명령: for f in running-report install-hooks; do node --test scripts/test/$f.test.mjs > /tmp/$f.out 2>&1; echo \"$f: $(grep -E '^ℹ (pass|fail)' /tmp/$f.out |…",
@@ -33,7 +24,16 @@
             "15:59 파일 찾기: scripts/test/*hooks*.test.mjs",
             "15:59 고치기: install-hooks.test.mjs",
             "15:59 명령: for f in install-hooks running-report install-status-hooks live-run live-format; do node --test scripts/test/$f.test.mjs > /tmp/$f.out 2>&1; echo \"$f…",
-            "16:00 명령: git status --short | head -20 && git checkout -q -b card43-2 && git add scripts/session-live.mjs scripts/running-report.mjs scripts/live-run.mjs scri…"
+            "16:00 명령: git status --short | head -20 && git checkout -q -b card43-2 && git add scripts/session-live.mjs scripts/running-report.mjs scripts/live-run.mjs scri…",
+            "16:00 주의: claude-settings 폴더는 감시·다른 세션이 함께 쓰므로 브랜치에 머물면 안 됩니다. 바로 main으로 돌리고, 제 작업은 별도 작업트리에서 하겠습니다.",
+            "16:00 명령: cd /c/projects/claude-settings && git checkout -q main && git status -sb | head -3 && git worktree add -q ../claude-settings-card43 card43-2 && cd ..…",
+            "16:00 잠깐 브랜치에 있던 동안 다른 세션이 그 브랜치에 커밋하지 않았는지 확인합니다.",
+            "16:00 명령: cd /c/projects/claude-settings && git log --oneline -3 card43-2; git log --oneline -3 main; git fetch -q; git status -sb | head -2; git diff --stat H…",
+            "16:00 명령: git merge-base --is-ancestor e1b220c main && echo \"e1b220c in main\"; git log --oneline -6 main | cat",
+            "16:01 로컬 main이 12/01 커밋을 가리키고 있어 이상합니다. 원래 어느 브랜치였는지 확인합니다.",
+            "16:01 명령: git branch -a | cat; git reflog -8 | cat; git remote show origin 2>/dev/null | grep \"HEAD branch\"",
+            "16:01 The default branch is `master`. Moving back to master right away.",
+            "16:01 명령: git checkout -q master && git pull -q --rebase 2>&1|tail -1; git status -sb | head -2; git log --oneline -2 | cat; git rebase -q master card43-2 2>&1…"
           ]
         }
       }
