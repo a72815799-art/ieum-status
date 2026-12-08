@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:07:37Z",
+    "heartbeat": "2026-12-08T01:07:47Z",
     "cards": [
       {
         "no": 33,
@@ -9,10 +9,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff orig…",
+          "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tai…",
           "kind": "run",
-          "last": "2026-12-08T01:07:28Z",
-          "step": 10,
+          "last": "2026-12-08T01:07:45Z",
+          "step": 11,
           "lines": [
             "10:06 세션 시작 (모델 claude-opus-5-5)",
             "10:06 명령: cd /c/projects/claude-settings && git pull 2>&1 | tail -3 && grep -n \"^## \\|^### \" 전달메모/작업대장.md | head -80",
@@ -25,7 +25,9 @@
             "10:07 명령: git diff master...origin/claude/33-dev-watch-stop -- scripts/ .gitignore",
             "10:07 읽기: br4nbegxc.txt",
             "10:07 명령: git worktree add -q ../claude-settings-card33 origin/claude/33-dev-watch-stop 2>&1 | tail -2; cd ../claude-settings-card33 && git checkout -q -B clau…",
-            "10:07 명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff origin/master 2>&1 | tail -3; git merge --abort 2>/dev/nul…"
+            "10:07 명령: git diff --stat HEAD...origin/master -- scripts/ .gitignore; git merge --no-commit --no-ff origin/master 2>&1 | tail -3; git merge --abort 2>/dev/nul…",
+            "10:07 Master와 충돌 없음. 이제 PC에서 PowerShell 시험과 Node 시험을 돌립니다.",
+            "10:07 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | tail -15; node --test scripts/test/ 2>&1 | grep -E \"^# (p…"
           ]
         }
       },
