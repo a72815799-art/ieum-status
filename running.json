@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:18:50Z",
+    "heartbeat": "2026-12-08T07:19:31Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: for f in running-report install-hooks install-status-hooks live-run live-format session-live ru…",
+          "activity": "명령: Set-Location C:\\projects\\claude-settings-card43; $o = powershell -NoProfile -ExecutionPolicy By…",
           "kind": "run",
-          "last": "2026-12-08T07:18:47Z",
-          "step": 133,
+          "last": "2026-12-08T07:19:28Z",
+          "step": 135,
           "lines": [
-            "16:13 고치기: dev-watch.ps1",
-            "16:14 이제 session-live: 다시 연 대화는 pid를 새로 찾기, 임시 파일 이름을 겹치지 않게, 찾기 제한 2.5초.",
-            "16:14 명령: node - <<'EOF' const fs=require('fs'); const ed=(f,a,b)=>{let t=fs.readFileSync(f,'utf8').replace(/\\r\\n/g,'\\n');if(!t.includes(a))throw new Error(f+'…",
             "16:14 명령: node - <<'EOF' const fs=require('fs'); const f='scripts/running-report.mjs'; let t=fs.readFileSync(f,'utf8').replace(/\\r\\n/g,'\\n'); const ed=(a,b)=>{…",
             "16:14 ↳ 오류: Exit code 1 file:///C:/projects/claude-settings-card43/scripts/running-report.mjs:66 for (const l o…",
             "16:14 Heredoc ate backslashes (as my memory note warns). Fixing those two lines with Edit.",
@@ -33,7 +30,10 @@
             "16:16 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #10 this session) First creation of C:\\pro…",
             "16:16 쓰기: session-live-extra.test.mjs",
             "16:17 명령: node --test scripts/test/session-live-extra.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖|AssertionError|actual|expected\" | head -20",
-            "16:17 명령: for f in running-report install-hooks install-status-hooks live-run live-format session-live running-report-sessions session-live-extra status-hook; …"
+            "16:17 명령: for f in running-report install-hooks install-status-hooks live-run live-format session-live running-report-sessions session-live-extra status-hook; …",
+            "16:19 명령: $e = $null; $t = $null; $null = [System.Management.Automation.Language.Parser]::ParseFile('C:\\projects\\claude-settings-card43\\scripts\\dev-watch.ps1',…",
+            "16:19 전부 통과, dev-watch.ps1 구문 오류 없음. 감시 시험(`dev-watch.tests.ps1`)도 돌립니다.",
+            "16:19 명령: Set-Location C:\\projects\\claude-settings-card43; $o = powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Out…"
           ]
         }
       }
