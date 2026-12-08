@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:24:39Z",
+    "heartbeat": "2026-12-08T04:24:51Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: live.html",
-          "kind": "edit",
-          "last": "2026-12-08T04:24:39Z",
-          "step": 14,
+          "activity": "명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html",
+          "kind": "run",
+          "last": "2026-12-08T04:24:49Z",
+          "step": 16,
           "lines": [
-            "13:23 세션 시작 (모델 claude-opus-5-5)",
-            "13:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"43\" 전달메모/작업대장.md | head -20",
             "13:23 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…",
             "13:23 명령: cd /c/projects/claude-settings && git pull -q 2>&1 | tail -3; grep -n \"43\" 전달메모/작업대장.md | head -20",
             "13:23 명령: grep -n \"^| 43 |\" 전달메모/작업대장.md | cut -c1-6000; sed -n 1,32p 전달메모/작업대장.md | cut -c1-400",
@@ -33,7 +31,9 @@
             "13:24 고치기: live.html",
             "13:24 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\ieum-status\\live.html, p…",
             "13:24 고치기: live.html",
-            "13:24 고치기: live.html"
+            "13:24 고치기: live.html",
+            "13:24 고치기: live.html",
+            "13:24 명령: cd /c/projects/ieum-status && sed -n '/if (live && j.running)/,/^ list.append(box)/p' live.html"
           ]
         }
       }
