@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:01:54Z",
+    "heartbeat": "2026-12-08T08:02:10Z",
     "cards": [
       {
         "no": 43,
@@ -11,10 +11,9 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T08:01:54Z",
-          "step": 254,
+          "last": "2026-12-08T08:02:10Z",
+          "step": 255,
           "lines": [
-            "16:55 [하위] 도구: browser_resize",
             "16:55 [하위] 도구: browser_take_screenshot",
             "16:55 [하위] 도구: browser_evaluate",
             "16:55 [하위] 읽기: cap-mobile-390.png",
@@ -33,7 +32,8 @@
             "17:00 [하위] 명령: IEUM_LIVE_RUN 추가 시각과 카드 43 세션 시작 시각 비교",
             "17:01 [하위] 쓰기: 검증보고_카드43-2_PC.md",
             "17:01 [하위] 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
-            "17:01 명령: applyEvent와 publicLive 보기"
+            "17:01 명령: applyEvent와 publicLive 보기",
+            "17:02 명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정"
           ]
         }
       }
@@ -60,14 +60,13 @@
         "alive": false,
         "work": true,
         "live": {
-          "project": "card43-2-verify",
+          "project": "claude-settings-card43",
           "private": false,
-          "activity": "명령: applyEvent와 publicLive 보기",
+          "activity": "명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정",
           "kind": "run",
-          "last": "2026-12-08T08:01:49Z",
-          "step": 61,
+          "last": "2026-12-08T08:02:04Z",
+          "step": 62,
           "lines": [
-            "16:54 도구: browser_navigate",
             "16:55 도구: browser_evaluate",
             "16:55 도구: browser_take_screenshot",
             "16:55 도구: browser_resize",
@@ -86,7 +85,8 @@
             "17:00 명령: IEUM_LIVE_RUN 추가 시각과 카드 43 세션 시작 시각 비교",
             "17:01 쓰기: 검증보고_카드43-2_PC.md",
             "17:01 명령: 검증 보고서만 커밋해 verify 브랜치에 올리기",
-            "17:01 명령: applyEvent와 publicLive 보기"
+            "17:01 명령: applyEvent와 publicLive 보기",
+            "17:02 명령: 대화 프로젝트 고정·비공개 끝까지 유지 수정"
           ]
         }
       }
