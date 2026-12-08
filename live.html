@@ -159,7 +159,7 @@ function render() {
         const ol = el('ol');
         // 묵은 카드: 기록 안의 '지금:'도 '그때:'로(Codex 43-1 2회차 1번). 시각이 붙은 기록이라 글은 그대로 둔다
         //   시각 없는 줄은 앞에 '(시각 없음)'을 붙여 지난 기록임을 밝힌다(Codex 43-1 3회차 1번)
-        const past = (l) => { const s = `${l}`.replace(/지금\s*:/g, '그때:'); return /^\d{1,2}:\d{2}/.test(s) ? s : `(시각 없음) ${s}`; };
+        const past = (l) => { const s = `${l}`.replace(/지금\s*:/g, '그때:'); return /^\d{1,2}:\d{2}/.test(s) ? s : `과거 기록(시각 없음): ${s}`; };   // Codex 4회차 1번
         for (const l of live.lines) ol.append(el('li', '', j.running ? l : past(l)));
         d.append(ol);
         d.open = openSet.has(String(k.no));
