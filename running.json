@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:49:24Z",
+    "heartbeat": "2026-12-08T04:49:34Z",
     "cards": [
       {
         "no": 43,
@@ -9,12 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "도구: ToolSearch",
+          "activity": "도구: browser_run_code_unsafe",
           "kind": "tool",
-          "last": "2026-12-08T04:49:22Z",
-          "step": 172,
+          "last": "2026-12-08T04:49:33Z",
+          "step": 173,
           "lines": [
-            "13:47 명령: rm -f .codex-slots/ieum-status-dev-*.lock && cat >> scripts/REVIEW-live.md <<'EOF' ### 4회차 — 판정: 수정 필요 (실제 문제 1개 + 그 시험, 고침) - 1 (요구사항 누락) 시각 없는 줄 앞 …",
             "13:47 [하위] 명령: Check console errors",
             "13:48 코드는 올라갔습니다. 공개 주소에 반영됐는지 확인합니다.",
             "13:48 명령: sleep 50; curl -s \"https://a72815799-art.github.io/ieum-status/live.html?t=$(date +%s)\" | grep -c \"과거 기록(시각 없음)\\|KIND_PAST\"",
@@ -33,7 +32,8 @@
             "13:49 명령: cd /c/projects/ieum-status-dev/docs/progress && node -e \" const fs=require('fs');const p='최종보고.md';const old=fs.readFileSync(p,'utf8'); const add=fs.…",
             "13:49 매뉴얼 PDF를 다시 만듭니다.",
             "13:49 명령: cd /c/projects/claude-settings && node -e \" import('./scripts/md-lite.mjs').then(({mdPage})=>{const fs=require('fs'); fs.writeFileSync('.codex-runs/c…",
-            "13:49 도구: ToolSearch"
+            "13:49 도구: ToolSearch",
+            "13:49 도구: browser_run_code_unsafe"
           ]
         }
       }
