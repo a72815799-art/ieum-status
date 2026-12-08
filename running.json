@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:24:09Z",
+    "heartbeat": "2026-12-08T04:24:19Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: cd /c/projects && cat ieum-status/live.html; echo ======; head -80 claude-settings/scripts/test…",
-          "kind": "run",
-          "last": "2026-12-08T04:24:09Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T04:24:18Z",
           "step": 9,
           "lines": [
             "13:23 세션 시작 (모델 claude-opus-5-5)",
