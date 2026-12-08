@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:26:41Z",
+    "heartbeat": "2026-12-08T02:27:03Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: cat docs/카드33/실행방법.md docs/카드33/매뉴얼.md docs/카드33/최종보고.md; ls -la docs/카드33/매뉴얼.pdf",
+          "activity": "[하위] 명령: (pdftotext -layout docs/카드33/매뉴얼.pdf - 2>/dev/null | head -15) || python -c \"print('no pdf…",
           "kind": "run",
-          "last": "2026-12-08T02:26:38Z",
-          "step": 170,
+          "last": "2026-12-08T02:26:55Z",
+          "step": 171,
           "lines": [
-            "11:12 명령: cd /c/projects/claude-settings-card33 && git add -A docs/카드33 && git commit -qm \"카드 33: Codex 4회차 기록(멈춤 조건), 결과물 3종 갱신(최종보고·매뉴얼·PDF·실행방법) Co-Authored…",
             "11:12 PC 검증팀(기억 없는 새 하위 세션)을 띄웁니다. 먼저 검증용 작업트리를 만듭니다.",
             "11:13 명령: cd /c/projects/claude-settings && git fetch -q origin && git worktree add -q ../claude-settings-verify33 -B verify/card33 origin/verify/card33 2>&1 |…",
             "11:13 하위 세션: 카드 33 PC 검증팀",
@@ -33,7 +32,8 @@
             "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
             "11:26 [하위] 명령: sed -n 1,22p scripts/dev-watch.ps1; grep -n 'csm\\|live-run\\|Start-Process' scripts/dev-watch.ps1 | head -20; grep -n 'live-run\\|claude' scripts/…",
             "11:26 [하위] 명령: ls scripts | grep -i setup; grep -n \"sync-rules\\|schtasks\\|Startup\\|dev-watch\" scripts/new-pc-setup.mjs 2>/dev/null | head; sed -n 50,68p script…",
-            "11:26 [하위] 명령: cat docs/카드33/실행방법.md docs/카드33/매뉴얼.md docs/카드33/최종보고.md; ls -la docs/카드33/매뉴얼.pdf"
+            "11:26 [하위] 명령: cat docs/카드33/실행방법.md docs/카드33/매뉴얼.md docs/카드33/최종보고.md; ls -la docs/카드33/매뉴얼.pdf",
+            "11:26 [하위] 명령: (pdftotext -layout docs/카드33/매뉴얼.pdf - 2>/dev/null | head -15) || python -c \"print('no pdftotext')\"; python -I -c \" import sys try: import pypdf…"
           ]
         }
       },
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:26:31Z",
-          "step": 191,
+          "last": "2026-12-08T02:26:59Z",
+          "step": 192,
           "lines": []
         }
       },
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:26:41Z",
-          "step": 47,
+          "last": "2026-12-08T02:26:58Z",
+          "step": 48,
           "lines": []
         }
       }
