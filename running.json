@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:39:37Z",
+    "heartbeat": "2026-12-08T01:39:46Z",
     "cards": [
       {
         "no": 33,
@@ -11,11 +11,9 @@
           "private": false,
           "activity": "고치기: dev-watch-control.test.mjs",
           "kind": "edit",
-          "last": "2026-12-08T01:39:35Z",
-          "step": 73,
+          "last": "2026-12-08T01:39:46Z",
+          "step": 75,
           "lines": [
-            "10:32 고치기: dev-watch.ps1",
-            "10:32 고치기: stop-guard.mjs",
             "10:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
             "10:32 찾기: stopRequested",
             "10:32 고치기: stop-guard.mjs",
@@ -33,7 +31,9 @@
             "10:37 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 2>&1 | iconv -f cp949 -t utf-8 | grep -E \"^실패|통과 [0-9]\"; node --…",
             "10:39 두 글 확인 시험은 바꾼 코드 줄(옛 글귀)을 찾고 있어 실패합니다 — 의도한 변경이라 시험 글귀를 새 코드에 맞추고, 지적 4·5·6 확인도 더합니다.",
             "10:39 고치기: dev-watch-control.test.mjs",
-            "10:39 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…"
+            "10:39 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #5 this session) First edit of C:\\projects\\…",
+            "10:39 고치기: dev-watch-control.test.mjs",
+            "10:39 고치기: dev-watch-control.test.mjs"
           ]
         }
       },
@@ -56,9 +56,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:39:36Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:39:46Z",
           "step": 12,
           "lines": []
         }
