@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:04:44Z",
+    "heartbeat": "2026-12-08T02:05:03Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head -5",
+          "activity": "명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > …",
           "kind": "run",
-          "last": "2026-12-08T02:04:41Z",
-          "step": 137,
+          "last": "2026-12-08T02:05:00Z",
+          "step": 138,
           "lines": [
-            "10:56 명령: sed -e 's/2회차 — claude-settings/3회차 — claude-settings/' -e 's/(d5adda1)/(2a3e790)/' -e 's/git diff db884ea..HEAD/git diff d5adda1..HEAD/' -e 's/검토 기록…",
             "10:56 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card33 && codex exec --sandbox …",
             "10:56 Codex 3회차가 돌고 있습니다. 끝나면 결과를 보고 진행합니다.",
             "10:56 명령: until [ -s /c/projects/_codex-out/card33-r3.md ]; do sleep 15; done; cat /c/projects/_codex-out/card33-r3.md",
@@ -33,7 +32,8 @@
             "11:03 고치기: dev-watch-control.test.mjs",
             "11:03 고치기: dev-watch-control.test.mjs",
             "11:03 고치기: dev-watch-sandbox.tests.ps1",
-            "11:03 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head -5"
+            "11:03 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head -5",
+            "11:04 명령: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /c/projects/_codex-out/sb.txt 2>&1; echo exit=$?; icon…"
           ]
         }
       },
