@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:28:20Z",
+    "heartbeat": "2026-12-08T02:28:26Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "[하위] 명령: f=verify/card33-edge.tests.ps1 && printf '\\xef\\xbb\\xbf' | cat - $f > /tmp/v33/x && mv /tmp…",
           "kind": "run",
-          "last": "2026-12-08T02:28:15Z",
+          "last": "2026-12-08T02:28:20Z",
           "step": 176,
           "lines": [
             "11:13 [하위] 명령: mkdir -p /tmp/v33 && (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 > /tmp/v33/t1.txt 2>&1; echo \"exit=$?…",
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:28:13Z",
-          "step": 195,
+          "last": "2026-12-08T02:28:24Z",
+          "step": 197,
           "lines": []
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:27:52Z",
+          "last": "2026-12-08T02:28:22Z",
           "step": 49,
           "lines": []
         }
