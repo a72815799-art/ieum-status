@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:43:42Z",
+    "heartbeat": "2026-12-08T01:43:47Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "쓰기: REVIEW.md",
-          "kind": "edit",
-          "last": "2026-12-08T01:43:39Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:43:43Z",
           "step": 82,
           "lines": [
             "10:35 고치기: dev-watch-sandbox.tests.ps1",
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "파일 읽는 중",
           "kind": "read",
-          "last": "2026-12-08T01:43:41Z",
+          "last": "2026-12-08T01:43:43Z",
           "step": 65,
           "lines": []
         }
