@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:31:37Z",
+    "heartbeat": "2026-12-08T01:31:43Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cat > /c/projects/_codex-out/patch33.py <<'PYEOF' import sys p = sys.argv[1] b = open(p, 'rb').…",
-          "kind": "run",
-          "last": "2026-12-08T01:31:37Z",
+          "activity": "메모리 규칙대로(역슬래시 든 수정은 Edit 도구로) 파일은 건드리지 않은 상태에서 Edit 도구로 바꿉니다.",
+          "kind": "say",
+          "last": "2026-12-08T01:31:39Z",
           "step": 50,
           "lines": [
-            "10:28 기준 4 확인: 죽은 PID가 적힌 잠금을 감시가 스스로 지우고 카드 92를 이어받아 다시 띄웠습니다. Codex 자리를 다시 봅니다.",
             "10:28 명령: cd /c/projects/claude-settings/.codex-slots; find . -name '*.lock' -mmin +40 -delete; date +%H:%M; ls",
             "10:28 자리가 났습니다. 자리를 잡고 Codex 검토(1회차)를 맡깁니다.",
             "10:28 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; ls /c/projects/claude-settings/.codex-slots; cd /c/projects/cl…",
@@ -33,7 +32,8 @@
             "10:31 고치기: dev-watch-lib.ps1",
             "10:31 명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1",
             "10:31 Now the watcher edits (mutex, remote signal, keep dead locks while stopped, resume markers, 3-hour rule, sync-path marker).",
-            "10:31 명령: cat > /c/projects/_codex-out/patch33.py <<'PYEOF' import sys p = sys.argv[1] b = open(p, 'rb').read() assert b[:3] == b'\\xef\\xbb\\xbf' s = b[3:].decod…"
+            "10:31 명령: cat > /c/projects/_codex-out/patch33.py <<'PYEOF' import sys p = sys.argv[1] b = open(p, 'rb').read() assert b[:3] == b'\\xef\\xbb\\xbf' s = b[3:].decod…",
+            "10:31 메모리 규칙대로(역슬래시 든 수정은 Edit 도구로) 파일은 건드리지 않은 상태에서 Edit 도구로 바꿉니다."
           ]
         }
       },
