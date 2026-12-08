@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:32:38Z",
+    "heartbeat": "2026-12-08T01:32:45Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: stopRequested",
-          "kind": "find",
-          "last": "2026-12-08T01:32:36Z",
-          "step": 63,
+          "activity": "고치기: stop-guard.mjs",
+          "kind": "edit",
+          "last": "2026-12-08T01:32:42Z",
+          "step": 64,
           "lines": [
-            "10:31 고치기: dev-watch-lib.ps1",
             "10:31 명령: sed -n 22,32p scripts/dev-watch.ps1; sed -n 150,170p scripts/dev-watch.ps1",
             "10:31 Now the watcher edits (mutex, remote signal, keep dead locks while stopped, resume markers, 3-hour rule, sync-path marker).",
             "10:31 명령: cat > /c/projects/_codex-out/patch33.py <<'PYEOF' import sys p = sys.argv[1] b = open(p, 'rb').read() assert b[:3] == b'\\xef\\xbb\\xbf' s = b[3:].decod…",
@@ -33,7 +32,8 @@
             "10:32 고치기: dev-watch.ps1",
             "10:32 고치기: stop-guard.mjs",
             "10:32 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-card33\\s…",
-            "10:32 찾기: stopRequested"
+            "10:32 찾기: stopRequested",
+            "10:32 고치기: stop-guard.mjs"
           ]
         }
       },
