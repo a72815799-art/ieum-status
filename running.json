@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:41:09Z",
+    "heartbeat": "2026-12-08T01:41:21Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T01:41:07Z",
-          "step": 79,
+          "activity": "명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; git status…",
+          "kind": "run",
+          "last": "2026-12-08T01:41:18Z",
+          "step": 81,
           "lines": [
-            "10:33 쓰기: dev-watch-sandbox.tests.ps1",
-            "10:33 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #4 this session) First creation of C:\\proj…",
             "10:34 쓰기: dev-watch-sandbox.tests.ps1",
             "10:34 명령: f=scripts/test/dev-watch-sandbox.tests.ps1 && head -c3 $f | od -An -tx1 && printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f && head -c3 scri…",
             "10:35 시험 장치 쪽 문제입니다(가짜 세션이 8초 만에 끝나 중단 회차 전에 사라짐). 가짜 세션을 40초로 늘립니다.",
@@ -33,7 +31,9 @@
             "10:39 고치기: dev-watch-control.test.mjs",
             "10:40 명령: grep -c \"Codex 1회차\" scripts/test/dev-watch-control.test.mjs; node --test scripts/test/dev-watch-control.test.mjs scripts/test/stop-guard.test.mjs scr…",
             "10:40 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -B2 -A12 \"not ok 1\" | head -30",
-            "10:41 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|AssertionError\" | head -10"
+            "10:41 명령: node --test scripts/test/dev-watch-control.test.mjs 2>&1 | grep -iE \"error|expected|actual|없음|AssertionError\" | head -10",
+            "10:41 고치기: dev-watch-control.test.mjs",
+            "10:41 명령: node --test scripts/test/*.test.mjs 2>&1 | grep -E \"^ℹ (tests|pass|fail)|^✖\" | head; git status --short"
           ]
         }
       },
@@ -58,7 +58,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:41:09Z",
+          "last": "2026-12-08T01:41:21Z",
           "step": 16,
           "lines": []
         }
