@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:28:14Z",
+    "heartbeat": "2026-12-08T02:28:20Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: mkdir -p /c/projects/claude-settings-verify33/verify && cat > /c/projects/claude-settings-…",
+          "activity": "[하위] 명령: f=verify/card33-edge.tests.ps1 && printf '\\xef\\xbb\\xbf' | cat - $f > /tmp/v33/x && mv /tmp…",
           "kind": "run",
-          "last": "2026-12-08T02:28:13Z",
-          "step": 175,
+          "last": "2026-12-08T02:28:15Z",
+          "step": 176,
           "lines": [
-            "11:13 [하위] 명령: cat \"전달메모/지시문/dev-watch-33-중단시작단추.md\"; echo ======; cat docs/verify/검증보고_카드33.md",
             "11:13 [하위] 명령: mkdir -p /tmp/v33 && (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch.tests.ps1 > /tmp/v33/t1.txt 2>&1; echo \"exit=$?…",
             "11:14 [하위] ↳ 오류: Exit code 1 통과 - D 날짜 조건은 자정까지 보류 통과 - D 연속 깨움: 같은 상태면 누적, 상태가 바뀌면 0, 할 일 아닌 카드는 기록 지움 통과 - Invoke-…",
             "11:14 [하위] 명령: (powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test/dev-watch-sandbox.tests.ps1 > /tmp/v33/t2.txt 2>&1; echo \"exit=$?\" >> /tmp/v33…",
@@ -33,7 +32,8 @@
             "11:27 [하위] 명령: pdffonts docs/카드33/매뉴얼.pdf 2>&1 | head; pdftoppm -v 2>&1 | head -1",
             "11:27 [하위] 명령: python -I -c \"import fitz; print('fitz ok')\" 2>&1; node -e \"try{require.resolve('pdfjs-dist');console.log('pdfjs')}catch(e){console.log('no pdfj…",
             "11:27 [하위] 명령: cat > /tmp/v33/pdf.mjs <<'EOF' const pdfjs = await import('file:///C:/projects/claude-settings-verify33/node_modules/pdfjs-dist/legacy/build/pdf…",
-            "11:28 [하위] 명령: mkdir -p /c/projects/claude-settings-verify33/verify && cat > /c/projects/claude-settings-verify33/verify/card33-edge.tests.ps1 <<'EOF' # 검증팀(PC…"
+            "11:28 [하위] 명령: mkdir -p /c/projects/claude-settings-verify33/verify && cat > /c/projects/claude-settings-verify33/verify/card33-edge.tests.ps1 <<'EOF' # 검증팀(PC…",
+            "11:28 [하위] 명령: f=verify/card33-edge.tests.ps1 && printf '\\xef\\xbb\\xbf' | cat - $f > /tmp/v33/x && mv /tmp/v33/x $f && powershell -NoProfile -ExecutionPolicy By…"
           ]
         }
       },
