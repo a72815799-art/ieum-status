@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:30:26Z",
+    "heartbeat": "2026-12-08T02:30:51Z",
     "cards": [
       {
         "no": 33,
@@ -9,9 +9,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "[하위] 명령: git worktree remove --force /c/Users/~/AppData/Local/Temp/v33-master && git add docs/verif…",
-          "kind": "run",
-          "last": "2026-12-08T02:30:20Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T02:30:50Z",
           "step": 186,
           "lines": [
             "11:25 [하위] 명령: cat scripts/test/dev-watch-sandbox.tests.ps1",
@@ -45,8 +45,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:30:25Z",
-          "step": 210,
+          "last": "2026-12-08T02:30:39Z",
+          "step": 211,
           "lines": []
         }
       },
@@ -56,10 +56,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T02:30:23Z",
-          "step": 52,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-08T02:30:49Z",
+          "step": 53,
           "lines": []
         }
       }
