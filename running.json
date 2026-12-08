@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T02:09:31Z",
+    "heartbeat": "2026-12-08T02:09:49Z",
     "cards": [
       {
         "no": 33,
@@ -9,13 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-08T02:09:25Z",
-          "step": 143,
+          "activity": "Manual: small updates to match the new behaviour.",
+          "kind": "say",
+          "last": "2026-12-08T02:09:46Z",
+          "step": 144,
           "lines": [
-            "10:58 명령: grep -n \"MyInvocation\\|Remove-Item \\$lk\" scripts/dev-watch-lib.ps1 | head -3",
-            "10:58 시험을 더합니다: 이어받기 표시를 못 쓰면 오래된 잠금도 남아 있는지(3시간 규칙에 지워지지 않음), 중단 요청 때 헛깨움 횟수를 비우는지.",
             "10:58 고치기: dev-watch-sandbox.tests.ps1",
             "10:58 고치기: dev-watch-sandbox.tests.ps1",
             "10:58 명령: grep -n \"FromHours(3) })) {\" -A3 scripts/test/dev-watch-control.test.mjs scripts/test/*.mjs | head; for f in dev-watch.tests.ps1 dev-watch-sandbox.te…",
@@ -33,7 +31,9 @@
             "11:08 명령: cat >> docs/카드33/REVIEW.md <<'EOF' ## 4회차 (2026-12-08, 대상 b58bf4b) — 판정: 수정 필요, 지적 6 → **여기서 멈춤** | # | 등급 | 지적 | 처리 | |---|---|---|---| | 1 | 요구사항 누…",
             "11:09 Now the final report and manual.",
             "11:09 쓰기: 최종보고.md",
-            "11:09 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #9 this session) First creation of C:\\proj…"
+            "11:09 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #9 this session) First creation of C:\\proj…",
+            "11:09 쓰기: 최종보고.md",
+            "11:09 Manual: small updates to match the new behaviour."
           ]
         }
       },
@@ -45,7 +45,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:09:19Z",
+          "last": "2026-12-08T02:09:46Z",
           "step": 8,
           "lines": []
         }
@@ -58,8 +58,8 @@
           "private": true,
           "activity": "파일 고치는 중",
           "kind": "edit",
-          "last": "2026-12-08T02:09:29Z",
-          "step": 123,
+          "last": "2026-12-08T02:09:46Z",
+          "step": 127,
           "lines": []
         }
       },
@@ -71,8 +71,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T02:09:29Z",
-          "step": 11,
+          "last": "2026-12-08T02:09:46Z",
+          "step": 14,
           "lines": []
         }
       }
