@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "done",
-    "stage": "완료",
-    "project": "ieum-status-dev",
-    "at": "2026-12-08T04:51:02Z"
+    "state": "idle",
+    "stage": "멈춤",
+    "project": "claude-settings",
+    "at": "2026-12-08T04:51:36Z"
   },
   {
     "id": "fd",
