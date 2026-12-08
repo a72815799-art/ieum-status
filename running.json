@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:39:01Z",
+    "heartbeat": "2026-12-08T04:39:19Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "찾기: running\\.json",
-          "kind": "find",
-          "last": "2026-12-08T04:38:52Z",
-          "step": 62,
+          "activity": "명령: timeout 60 grep -rl --include=*.html --include=*.jsx --include=*.tsx --include=*.mjs --include=…",
+          "kind": "run",
+          "last": "2026-12-08T04:39:18Z",
+          "step": 63,
           "lines": [
-            "13:31 화면 정상. 전체 시험에서 1개 실패한 것이 이번 변경과 관계있는지 확인합니다.",
-            "13:31 명령: timeout 300 node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# Subtest|✖\" | head; git stash -q && timeout 300 node --test scripts/test/ 2>&1 | grep…",
             "13:35 변경 전에도 실패 1개 — 원래 있던 것입니다. 어떤 시험인지만 확인합니다.",
             "13:35 명령: timeout 300 node --test --test-reporter=tap scripts/test/ 2>&1 | grep -E \"^\\s*not ok\" | head",
             "13:37 관계없는 기존 실패(상태 보고 push 충돌 재시도 시험)입니다. 커밋하고 올립니다.",
@@ -33,7 +31,9 @@
             "13:38 Codex 검토가 도는 동안 현황판 단계 보고를 올립니다.",
             "13:38 명령: node C:/projects/claude-settings/scripts/status-report.mjs dev work 검토 ieum-status-dev 2>&1 | tail -2",
             "13:38 기다리는 동안, 같은 running.json을 그리는 다른 화면이 있는지 찾아봅니다(거기도 \"지금:\"이 남으면 고친 의미가 줄어듦).",
-            "13:38 찾기: running\\.json"
+            "13:38 찾기: running\\.json",
+            "13:39 ↳ 오류: Ripgrep search timed out after 20 seconds. The search may have matched files but did not complete i…",
+            "13:39 명령: timeout 60 grep -rl --include=*.html --include=*.jsx --include=*.tsx --include=*.mjs --include=*.js \"running.json\" --exclude-dir=node_modules --exclu…"
           ]
         }
       }
