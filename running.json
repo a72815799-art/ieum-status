@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T08:12:48Z",
+    "heartbeat": "2026-12-08T08:12:56Z",
     "cards": [
       {
         "no": 43,
@@ -9,9 +9,9 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: running-report 시험만 다시 실행",
-          "kind": "run",
-          "last": "2026-12-08T08:12:38Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T08:12:54Z",
           "step": 288,
           "lines": [
             "17:05 명령: PDF 복사하고 Codex 결과 기다려 읽기",
@@ -49,8 +49,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-08T08:12:41Z",
-          "step": 100,
+          "last": "2026-12-08T08:12:53Z",
+          "step": 101,
           "lines": []
         }
       },
