@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:28:26Z",
+    "heartbeat": "2026-12-08T01:28:31Z",
     "cards": [
       {
         "no": 33,
@@ -9,12 +9,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: until [ -s /c/projects/_codex-out/card33-r1.md ] || ! pgrep -f \"codex\" >/dev/null; do sleep 10;…",
-          "kind": "run",
-          "last": "2026-12-08T01:28:25Z",
-          "step": 41,
+          "activity": "도구: Monitor",
+          "kind": "tool",
+          "last": "2026-12-08T01:28:30Z",
+          "step": 42,
           "lines": [
-            "10:26 한글 경로가 깨졌습니다(시험 장치 파일에 BOM이 없어서). 장치 파일만 고쳐 다시 돌립니다.",
             "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…",
             "10:26 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
             "10:26 명령: for f in run.ps1 watch.ps1; do printf '\\xef\\xbb\\xbf' | cat - $f > $f.tmp && mv $f.tmp $f; done; rm -rf t1; T=\"C:\\\\projects\\\\_codex-out\\\\sb33\\\\t1\"; po…",
@@ -33,7 +32,8 @@
             "10:28 Codex가 도는 동안 결과 보고서를 읽어 둡니다.",
             "10:28 명령: cd /c/projects/claude-settings-card33 && cat docs/카드33/최종보고.md; cat docs/카드33/실행방법.md",
             "10:28 도구: ToolSearch",
-            "10:28 명령: until [ -s /c/projects/_codex-out/card33-r1.md ] || ! pgrep -f \"codex\" >/dev/null; do sleep 10; done; ls -la /c/projects/_codex-out/; tail -c 300 /c/…"
+            "10:28 명령: until [ -s /c/projects/_codex-out/card33-r1.md ] || ! pgrep -f \"codex\" >/dev/null; do sleep 10; done; ls -la /c/projects/_codex-out/; tail -c 300 /c/…",
+            "10:28 도구: Monitor"
           ]
         }
       },
@@ -43,9 +43,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-08T01:28:26Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:28:30Z",
           "step": 18,
           "lines": []
         }
