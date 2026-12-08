@@ -1,11 +1,20 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:23:20Z",
+    "heartbeat": "2026-12-08T07:23:38Z",
     "cards": [
       {
         "no": 37,
-        "since": "2026-12-08T07:23:18Z"
+        "since": "2026-12-08T07:23:18Z",
+        "live": {
+          "project": "psych-report",
+          "private": true,
+          "activity": "세션 시작",
+          "kind": "start",
+          "last": "2026-12-08T07:23:37Z",
+          "step": 0,
+          "lines": []
+        }
       },
       {
         "no": 43,
@@ -13,16 +22,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "고치기: running-report.mjs",
+          "activity": "고치기: session-live.mjs",
           "kind": "edit",
-          "last": "2026-12-08T07:23:20Z",
-          "step": 144,
+          "last": "2026-12-08T07:23:28Z",
+          "step": 148,
           "lines": [
-            "16:16 쓰기: session-live-extra.test.mjs",
-            "16:16 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] (denial #10 this session) First creation of C:\\pro…",
-            "16:16 쓰기: session-live-extra.test.mjs",
-            "16:17 명령: node --test scripts/test/session-live-extra.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖|AssertionError|actual|expected\" | head -20",
-            "16:17 명령: for f in running-report install-hooks install-status-hooks live-run live-format session-live running-report-sessions session-live-extra status-hook; …",
             "16:19 명령: $e = $null; $t = $null; $null = [System.Management.Automation.Language.Parser]::ParseFile('C:\\projects\\claude-settings-card43\\scripts\\dev-watch.ps1',…",
             "16:19 전부 통과, dev-watch.ps1 구문 오류 없음. 감시 시험(`dev-watch.tests.ps1`)도 돌립니다.",
             "16:19 명령: Set-Location C:\\projects\\claude-settings-card43; $o = powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\test\\dev-watch.tests.ps1 2>&1 | Out…",
@@ -37,7 +41,12 @@
             "16:21 명령: until [ -s /c/projects/claude-settings/.codex-runs/c43-rev2-out.md ]; do sleep 20; done; cat /c/projects/claude-settings/.codex-runs/c43-rev2-out.md",
             "16:23 명령: cd /c/projects/claude-settings-card43 && grep -n \"process.argv.includes('--exit-code')\\|let r = 'failed';\\|try { r = report(); }\" scripts/running-rep…",
             "16:23 고치기: running-report.mjs",
-            "16:23 고치기: running-report.mjs"
+            "16:23 고치기: running-report.mjs",
+            "16:23 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] (denial #11 this session) First edit of C:\\projects…",
+            "16:23 고치기: running-report.mjs",
+            "16:23 고치기: running-report.mjs",
+            "16:23 고치기: session-live.mjs",
+            "16:23 고치기: session-live.mjs"
           ]
         }
       }
