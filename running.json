@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:31:20Z",
+    "heartbeat": "2026-12-08T07:31:38Z",
     "cards": [
       {
         "no": 37,
@@ -9,9 +9,9 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-08T07:31:15Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T07:31:38Z",
           "step": 17,
           "lines": []
         }
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: 나머지 시험 파일 하나씩 실행",
           "kind": "run",
-          "last": "2026-12-08T07:31:08Z",
+          "last": "2026-12-08T07:31:35Z",
           "step": 162,
           "lines": [
             "16:23 고치기: session-live.mjs",
