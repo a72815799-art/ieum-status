@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:16:46Z",
+    "heartbeat": "2026-12-08T01:16:56Z",
     "cards": [
       {
         "no": 26,
@@ -24,7 +24,7 @@
           "private": false,
           "activity": "명령: cd /c/projects/claude-settings/.codex-slots; for i in $(seq 1 14); do n=$(ls 2>/dev/null | grep…",
           "kind": "run",
-          "last": "2026-12-08T01:16:19Z",
+          "last": "2026-12-08T01:16:49Z",
           "step": 21,
           "lines": [
             "10:06 명령: python - <<'EOF' import io p='전달메모/작업대장.md' s=open(p,encoding='utf-8').read() old='| 개발실(클라우드) | Codex 검토 대기 | **12/08 검증팀(클라우드)' assert s.count(old)…",
@@ -56,12 +56,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "찾기: 저장도 못 했어요",
-          "kind": "find",
-          "last": "2026-12-08T01:16:46Z",
-          "step": 42,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:16:55Z",
+          "step": 43,
           "lines": [
-            "10:11 찾기: 현황판\\.html|CONTROL-SIGNAL",
             "10:11 고치기: 현황판.html",
             "10:11 고치기: control-signal-ui.test.mjs",
             "10:11 Now add UI tests for the two new paths and a unit test for isError.",
@@ -80,7 +79,8 @@
             "10:15 고치기: 매뉴얼.md",
             "10:15 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings-35\\docs\\…",
             "10:15 명령: 2회차 기록·커밋 후 3회차 검토",
-            "10:16 찾기: 저장도 못 했어요"
+            "10:16 찾기: 저장도 못 했어요",
+            "10:16 명령: 60초 기한 넣기"
           ]
         }
       }
