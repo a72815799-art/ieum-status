@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T04:35:11Z",
+    "heartbeat": "2026-12-08T04:35:31Z",
     "cards": [
       {
         "no": 43,
@@ -9,13 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "명령: timeout 300 node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# Subtest|✖\" | head; git stash -…",
+          "activity": "명령: timeout 300 node --test --test-reporter=tap scripts/test/ 2>&1 | grep -E \"^\\s*not ok\" | head",
           "kind": "run",
-          "last": "2026-12-08T04:35:01Z",
-          "step": 51,
+          "last": "2026-12-08T04:35:29Z",
+          "step": 52,
           "lines": [
-            "13:26 고치기: live-html.test.mjs",
-            "13:26 ↳ 오류: PreToolUse:Edit hook error: [Fact-Forcing Gate] Before editing C:\\projects\\claude-settings\\scripts\\…",
             "13:26 고치기: live.html",
             "13:26 명령: cd /c/projects/claude-settings && IEUM_LIVE_HTML=/c/projects/ieum-status-dev/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^✖…",
             "13:26 찾기: live\\.html",
@@ -33,7 +31,9 @@
             "13:31 도구: browser_take_screenshot",
             "13:31 읽기: pc.png",
             "13:31 화면 정상. 전체 시험에서 1개 실패한 것이 이번 변경과 관계있는지 확인합니다.",
-            "13:31 명령: timeout 300 node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# Subtest|✖\" | head; git stash -q && timeout 300 node --test scripts/test/ 2>&1 | grep…"
+            "13:31 명령: timeout 300 node --test scripts/test/ 2>&1 | grep -E \"^not ok|^# Subtest|✖\" | head; git stash -q && timeout 300 node --test scripts/test/ 2>&1 | grep…",
+            "13:35 변경 전에도 실패 1개 — 원래 있던 것입니다. 어떤 시험인지만 확인합니다.",
+            "13:35 명령: timeout 300 node --test --test-reporter=tap scripts/test/ 2>&1 | grep -E \"^\\s*not ok\" | head"
           ]
         }
       }
