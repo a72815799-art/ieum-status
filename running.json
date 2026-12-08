@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T01:28:16Z",
+    "heartbeat": "2026-12-08T01:28:20Z",
     "cards": [
       {
         "no": 33,
@@ -11,7 +11,7 @@
           "private": false,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-08T01:28:16Z",
+          "last": "2026-12-08T01:28:17Z",
           "step": 39,
           "lines": [
             "10:26 명령: cd /c/projects/_codex-out/sb33/t1/root/claude-settings && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/dev-watch.ps1 2>&1 | iconv -f c…",
@@ -43,10 +43,10 @@
         "live": {
           "project": "psych-report",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-08T01:28:15Z",
-          "step": 15,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-08T01:28:19Z",
+          "step": 16,
           "lines": []
         }
       }
