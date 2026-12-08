@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-08T07:13:38Z",
+    "heartbeat": "2026-12-08T07:14:17Z",
     "cards": [
       {
         "no": 43,
@@ -9,14 +9,11 @@
         "live": {
           "project": "현황판",
           "private": false,
-          "activity": "찾기: dev-watch\\.ps1",
-          "kind": "find",
-          "last": "2026-12-08T07:13:38Z",
-          "step": 120,
+          "activity": "명령: node - <<'EOF' const fs=require('fs'); const ed=(f,a,b)=>{let t=fs.readFileSync(f,'utf8').repla…",
+          "kind": "run",
+          "last": "2026-12-08T07:14:14Z",
+          "step": 122,
           "lines": [
-            "16:09 명령: IEUM_LIVE_HTML=C:/projects/ieum-status-card43/live.html node --test scripts/test/live-html.test.mjs 2>&1 | grep -E \"^ℹ (pass|fail)|^✖\"",
-            "16:09 시험 전부 통과(관련 9개 파일). 커밋하고 Codex 코드 검토 1회차를 맡깁니다.",
-            "16:09 명령: cat > scripts/REVIEW-43-2.md <<'EOF' # 카드 43-2 검토 기록 ## 시험 작성 (Codex, 12/08 16:03~16:07) - Codex가 시험 21건 작성(session-live.test.mjs, running-report-ses…",
             "16:09 명령: touch /c/projects/claude-settings/.codex-slots/claude-settings-dev-$(date +%H%M).lock; cd /c/projects/claude-settings-card43 && R=/c/projects/claude-…",
             "16:10 명령: T=C:/Users/~/AppData/Local/Temp/sl2; rm -rf /c/Users/~/AppData/Local/Temp/sl2; mkdir -p /c/projects/zz-c43-smoke /c/Users/~/AppData/Local/Temp/sl2; S…",
             "16:10 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Destructive command detected. Before running, prese…",
@@ -33,7 +30,10 @@
             "16:12 명령: B=/c/Users/~/AppData/Local/Temp/sl3; ls -la $B; for f in $B/.dev-watch-live-sess-*.json; do echo \"$f\"; cat \"$f\"; echo; done",
             "16:12 명령: rm -f /c/projects/claude-settings/.codex-slots/claude-settings-dev-*.lock; cat /c/projects/claude-settings/.codex-runs/c43-rev1-out.md",
             "16:12 명령: cd /c/projects/claude-settings-card43 && sed -n 204,230p scripts/dev-watch.ps1",
-            "16:13 찾기: dev-watch\\.ps1"
+            "16:13 찾기: dev-watch\\.ps1",
+            "16:13 고치기: dev-watch.ps1",
+            "16:14 이제 session-live: 다시 연 대화는 pid를 새로 찾기, 임시 파일 이름을 겹치지 않게, 찾기 제한 2.5초.",
+            "16:14 명령: node - <<'EOF' const fs=require('fs'); const ed=(f,a,b)=>{let t=fs.readFileSync(f,'utf8').replace(/\\r\\n/g,'\\n');if(!t.includes(a))throw new Error(f+'…"
           ]
         }
       }
