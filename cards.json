@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T11:42:37Z",
+  "generatedAt": "2026-12-10T11:48:32Z",
   "source": {
-    "commit": "bb8c96aeb7e22d4317d1f4bbfcba5a8f1cc7b301",
-    "committedAt": "2026-12-10T11:42:25Z"
+    "commit": "94226999aeafacb6d7b478a30ae1f1b25e1c4401",
+    "committedAt": "2026-12-10T11:48:19Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -848,30 +848,30 @@
       "lane": "개발",
       "what": "**psych-report 6차 — 결과지를 읽히는 평가 보고서로** (그래프 3종·나열 빼기·검사 설명·쓴 카드 표)",
       "who": "개발실(PC)",
-      "state": "진행 중",
-      "next": "**Codex 계획 검토 먼저**: 계획서 `docs/progress/계획_6차_보고서양식.md`(브랜치 claude/55-psych-report-autosave-docx). 검토 뒤 꼭 필요 1~4 구현. 도구: dataviz 스킬(색은 validate_palette.js로 계산), 그림은 SVG→PNG로 Word에. 합격 기준은 계획서 5장(시험 471 이상·새 시험 5개·verify 합격·LibreOffice로 쪽 확인·색 FAIL 0)",
+      "state": "홀딩(중단 — 성화 12/10 20:50)",
+      "next": "**12/10 20:50 중단(성화 \"개발 모두 중단\"): 재개 명령 \"개발 시작\"이 오면 상태를 `진행 중` 으로 되돌린다. 재시작 메모 `전달메모/중단_재시작_메모.md`.** **Codex 계획 검토 먼저**: 계획서 `docs/progress/계획_6차_보고서양식.md`(브랜치 claude/55-psych-report-autosave-docx). 검토 뒤 꼭 필요 1~4 구현. 도구: dataviz 스킬(색은 validate_palette.js로 계산), 그림은 SVG→PNG로 Word에. 합격 기준은 계획서 5장(시험 471 이상·새 시험 5개·verify 합격·LibreOffice로 쪽 확인·색 FAIL 0)",
       "due": "-",
       "updated": "12/10 19:55",
       "room": "-  **12/10 20:41 성화 결정: 근거 카드를 부록이 아니라 '해석하는 본문 안'에 넣는다** — 결론 문장 바로 아래 카드 상자(조건 / 이 사례의 값 / 쓸 수 있는 결론 / 쓰면 안 되는 때 / 출처), 카드 번호는 제출본에 안 씀, 수련용·제출용 둘 다. 계획서 3절 4번 갱신(claude-settings 76f9704 docs/progress/계획_6차_보고서양식.md). **12/10 20:26 같은 가지에서 AI 호출 막히던 것 고침(ca633f6)**: 자료실·file:// 에서 CORS 차단 → psych-start.bat+psych-serve.js(127.0.0.1:8788), max_tokens 8000→20000, 대기 90초→240초. 성화 PC 실측으로 제출용 보고서 29,741자·카드 25장·보류 0 확인.",
-      "head": "진행 중",
-      "kind": "running",
-      "badge": "대기",
+      "head": "홀딩",
+      "kind": "hold",
+      "badge": "홀딩",
       "section": "wait",
-      "paperRunning": true
+      "paperRunning": false
     },
     {
       "no": 54,
       "lane": "개발",
       "what": "**[a2] BowenScope 가계도 v2 (새 프로그램) — 긴 글 읽기 파서 + \"이렇게 읽었습니다\" 확인·수정 화면**",
       "who": "개발실(PC)",
-      "state": "개발 지시",
-      "next": "지시문 `전달메모/지시문/가족그리기-A10-파서수정과확인화면.md`. **v1은 한 줄도 고치지 않음**(성화 12/10 19:53), v2는 새 파일. 총괄 12/10 실측: 사례 글 넣으니 본문 61.8% 미독·오인 7건(아내 쪽 부모 이혼→본인 이혼 사선, 본인 사망연도 등). 보웬 전문가(12/12) 뒤 시작. 카드 5(T1 전체) 홀딩 유지",
+      "state": "홀딩(중단 — 성화 12/10 20:50)",
+      "next": "**12/10 20:50 중단(성화 \"개발 모두 중단\"): 재개 명령 \"개발 시작\"이 오면 상태를 `개발 지시` 으로 되돌린다. 재시작 메모 `전달메모/중단_재시작_메모.md`.** 지시문 `전달메모/지시문/가족그리기-A10-파서수정과확인화면.md`. **v1은 한 줄도 고치지 않음**(성화 12/10 19:53), v2는 새 파일. 총괄 12/10 실측: 사례 글 넣으니 본문 61.8% 미독·오인 7건(아내 쪽 부모 이혼→본인 이혼 사선, 본인 사망연도 등). 보웬 전문가(12/12) 뒤 시작. 카드 5(T1 전체) 홀딩 유지",
       "due": "12/13",
       "updated": "12/10",
       "room": "-",
-      "head": "개발 지시",
-      "kind": "dev_order",
-      "badge": "개발 지시",
+      "head": "홀딩",
+      "kind": "hold",
+      "badge": "홀딩",
       "section": "wait",
       "paperRunning": false
     }
