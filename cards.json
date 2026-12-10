@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T10:46:40Z",
+  "generatedAt": "2026-12-10T10:54:01Z",
   "source": {
-    "commit": "cbb09ffda789cac3edb6632fa4fc86b10dd9ae4c",
-    "committedAt": "2026-12-10T10:46:28Z"
+    "commit": "ede86a13647cf4ac30c4e8cde9a936b143558ffb",
+    "committedAt": "2026-12-10T10:53:44Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -848,16 +848,16 @@
       "lane": "개발",
       "what": "**psych-report 6차 — 결과지를 읽히는 평가 보고서로** (그래프 3종·나열 빼기·검사 설명·쓴 카드 표)",
       "who": "개발실(PC)",
-      "state": "개발 지시",
+      "state": "진행 중",
       "next": "**Codex 계획 검토 먼저**: 계획서 `docs/progress/계획_6차_보고서양식.md`(브랜치 claude/55-psych-report-autosave-docx). 검토 뒤 꼭 필요 1~4 구현. 도구: dataviz 스킬(색은 validate_palette.js로 계산), 그림은 SVG→PNG로 Word에. 합격 기준은 계획서 5장(시험 471 이상·새 시험 5개·verify 합격·LibreOffice로 쪽 확인·색 FAIL 0)",
       "due": "-",
-      "updated": "12/10 19:45",
+      "updated": "12/10 19:55",
       "room": "-",
-      "head": "개발 지시",
-      "kind": "dev_order",
-      "badge": "개발 지시",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
       "section": "wait",
-      "paperRunning": false
+      "paperRunning": true
     },
     {
       "no": 54,
