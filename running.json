@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:41:26Z",
+    "heartbeat": "2026-12-10T12:41:35Z",
     "cards": [
       {
         "no": 35,
@@ -10,14 +10,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "도구: create_or_update_file",
-          "kind": "tool",
-          "last": "2026-12-10T12:41:27Z",
-          "step": 18,
+          "activity": "명령: cd /c/projects/cs-dev-35-button-signal; sed -n 60,400p scripts/test/control-signal.test.mjs; gi…",
+          "kind": "run",
+          "last": "2026-12-10T12:41:35Z",
+          "step": 20,
           "lines": [
-            "21:39 명령: git worktree add ../cs-dev-35-button-signal claude/35-button-signal 2>&1 | tail -1; cd ../cs-dev-35-button-signal; git status -sb | head -2; B=$(git …",
-            "21:39 명령: git show origin/claude/35-button-signal:docs/카드35/현황판.html > /c/projects/_codex-out/hb35.html; grep -nE \"CONTROL-SIGNAL|CTL_|ctl[A-Z]\" /c/projects/_c…",
-            "21:39 도구: ToolSearch",
             "21:40 master에 `control.json`이 이미 생겨 있습니다. 누가 언제 썼는지 보면 실제 쓰기 여부를 바로 알 수 있습니다.",
             "21:40 명령: cat 전달메모/control.json; echo; git log --format='%h | %an | %cn | 작성 %ad | %s' --date=iso -- 전달메모/control.json | head -20; for c in $(git log --format=…",
             "21:40 명령: MSYS_NO_PATHCONV=1 schtasks /Query /FO CSV /V 2>/dev/null | iconv -f cp949 -t utf-8 | grep -iE \"dev-watch|이음랩\" | cut -c1-900; git show origin/master:…",
@@ -34,7 +31,10 @@
             "21:41 도구: create_or_update_file",
             "21:41 도구: create_or_update_file",
             "21:41 ↳ 오류: SHA mismatch: provided SHA [긴 값 숨김] is stale. Current file SHA is c…",
-            "21:41 ↳ 오류: File already exists at 전달메모/control.json. You must provide the current file's SHA when updating. Ca…"
+            "21:41 ↳ 오류: File already exists at 전달메모/control.json. You must provide the current file's SHA when updating. Ca…",
+            "21:41 ⑤ 맞는 SHA로 고치기(start)까지 확인합니다.",
+            "21:41 도구: create_or_update_file",
+            "21:41 명령: cd /c/projects/cs-dev-35-button-signal; sed -n 60,400p scripts/test/control-signal.test.mjs; git show HEAD:docs/카드35/현황판.html | grep -n \"capabilit\\|m…"
           ]
         }
       },
@@ -47,7 +47,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:41:02Z",
+          "last": "2026-12-10T12:41:32Z",
           "step": 10,
           "lines": []
         }
@@ -65,8 +65,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:41:18Z",
-          "step": 57,
+          "last": "2026-12-10T12:41:27Z",
+          "step": 58,
           "lines": []
         }
       }
