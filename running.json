@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:40:45Z",
+    "heartbeat": "2026-12-10T12:40:55Z",
     "cards": [
       {
         "no": 35,
@@ -10,9 +10,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: git pull -q --rebase; cat 전달메모/중단_재시작_메모.md; echo =====; git log --since=\"2026-12-10 20:30\" --f…",
-          "kind": "run",
-          "last": "2026-12-10T12:40:46Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T12:40:55Z",
           "step": 12,
           "lines": [
             "21:38 세션 시작 (모델 claude-opus-5-5)",
