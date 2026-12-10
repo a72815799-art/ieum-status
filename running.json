@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:44:17Z",
+    "heartbeat": "2026-12-10T12:44:38Z",
     "cards": [
       {
         "no": 35,
@@ -12,7 +12,7 @@
           "private": false,
           "activity": "명령: sed -n 1,45p scripts/test/control-signal-ui.test.mjs; git worktree list | grep -c .; ls -d /c/p…",
           "kind": "run",
-          "last": "2026-12-10T12:43:56Z",
+          "last": "2026-12-10T12:44:23Z",
           "step": 31,
           "lines": [
             "21:41 ↳ 오류: SHA mismatch: provided SHA [긴 값 숨김] is stale. Current file SHA is c…",
@@ -47,8 +47,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:44:13Z",
-          "step": 25,
+          "last": "2026-12-10T12:44:29Z",
+          "step": 26,
           "lines": []
         }
       }
@@ -63,10 +63,10 @@
         "live": {
           "project": "개발실",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-10T12:44:12Z",
-          "step": 64,
+          "activity": "파일 읽는 중",
+          "kind": "read",
+          "last": "2026-12-10T12:44:27Z",
+          "step": 68,
           "lines": []
         }
       }
