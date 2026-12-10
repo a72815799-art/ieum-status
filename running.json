@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:48:12Z",
+    "heartbeat": "2026-12-10T12:48:20Z",
     "cards": [
       {
         "no": 35,
@@ -10,9 +10,9 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-10T12:48:11Z",
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-10T12:48:16Z",
           "step": 35,
           "lines": []
         }
@@ -26,7 +26,7 @@
           "private": true,
           "activity": "생각 정리 중",
           "kind": "think",
-          "last": "2026-12-10T12:48:13Z",
+          "last": "2026-12-10T12:48:19Z",
           "step": 26,
           "lines": []
         }
