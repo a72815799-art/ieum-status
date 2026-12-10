@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T13:55:37Z",
+  "generatedAt": "2026-12-10T13:58:23Z",
   "source": {
-    "commit": "013152b8172b20ecf215c3a65898889d577f66ab",
-    "committedAt": "2026-12-10T13:55:26Z"
+    "commit": "b44bb774a83ca2bd614fdad3e08ed369fe108e42",
+    "committedAt": "2026-12-10T13:58:11Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -736,16 +736,16 @@
       "lane": "운영",
       "what": "**회의 사전 검사** — 회의 열기 전 설계서·모델·예상 비용 검사(비용 0원)",
       "who": "총괄",
-      "state": "진행 중",
-      "next": "**12/10 22:55 PC 개발실: PR #2 병합 시작.** **12/10 22:50 총괄: `합칠 것: ai-meeting PR #2`(review/46-design-precheck 2d800be, base main). 공통규칙 **v1.39**(성화 22:38 승인). **병합만 하고 카드를 `완료`로 바꾼다.** `--suggest`를 `--json`에 넣는 것은 보류(새 기능) — 건드리지 않는다. **12/10 21:45 총괄이 PR #2를 병합하려 했으나 승인 장치가 막았다**(Destructive or Unwanted Actions). 되밀지 않는다. PR은 충돌 없음·병합 가능(실측 mergeable clean, base main, 파일 3개). **성화 한 마디면 병합한다.** `--suggest`를 `--json`에 넣는 것은 새 기능이라 **보류**(지금 필요 없음, 공통규칙 \"새 기능은 성화 결정\"). **12/08 PC 개발실: PR #1은 검토 전 이미 main 병합(09028c3)이라, 고친 것을 새 PR #2(review/46-design-precheck, 2d800be)로 올림 — merge 안 함. Codex 3회(실제 문제 7→4→1, 3회차는 안내 문구 한 줄이라 멈춤). 핵심 수정: 파이프·헤드리스 실행 때 cp949 글자로 죽던 것, 한도 우회(nan/inf/음수), 인자 오류 종료 코드. 시험 Python 416/416·Node 468/468(개발실 직접 확인), 실제 AI 0원. 정할 것: PR #2 merge, --suggest를 --json에 넣을지(새 기능).** **12/08 23:12 PC 개발실: ai-meeting PR #1 Codex 검토 시작.** **12/08 19:40 총괄**: ai-meeting `tools/design_precheck.py` + 시험 11개(PR #1, base main). 서버 검사 코드(`regular.design_check`)를 그대로 불러 빈 장부에서 돌림 — 서버 안 켬·키 안 읽음·네트워크 안 씀. 12/06 실패 3원인(라운드 1 / 없는 모델 `gemini-3-pro` / 예상 최대 한도 초과) 전부 올리기 전에 잡음. **합의안이 적은 항목으로 걸리는 설계서는 요청함에 하나도 없었다 — 진짜 벽은 비용**: 요청함 설계서 8개가 **전부** 3,000원 초과(3,321~7,902원). 실측 손잡이: 모델 premium→light -61%(3,709→1,462원) / 검색 끄기 -9% / **답 길이 700→250자 -2%**. 12/06 '1라운드·400자 축소'는 400자 효과 2%였고 한도 밑으로 내린 것은 라운드 1 — 그게 거부 사유였다. 규칙 v1.37(회의 기본 light 등급·요청.md에 검사 결과 두 줄). 보고서 프로젝트파일 `기획서/2026-12-08_카드46_회의사전검사.md`",
+      "state": "완료",
+      "next": "**12/10 22:58 PC 개발실: ai-meeting PR #2 병합 끝 — main ea72c7b(검토한 2d800be와 내용 같음). 병합 뒤 시험 Python 416/416, 사전 검사 20/20, 실제 AI 0원(Node는 이번에 다시 안 돌림, 12/08 468/468). 검토 기록 ai-meeting docs/progress/Codex검토_카드46.md. `--suggest`의 `--json` 출력은 보류 그대로.** **12/10 22:50 총괄: `합칠 것: ai-meeting PR #2`(review/46-design-precheck 2d800be, base main). 공통규칙 **v1.39**(성화 22:38 승인). **병합만 하고 카드를 `완료`로 바꾼다.** `--suggest`를 `--json`에 넣는 것은 보류(새 기능) — 건드리지 않는다. **12/10 21:45 총괄이 PR #2를 병합하려 했으나 승인 장치가 막았다**(Destructive or Unwanted Actions). 되밀지 않는다. PR은 충돌 없음·병합 가능(실측 mergeable clean, base main, 파일 3개). **성화 한 마디면 병합한다.** `--suggest`를 `--json`에 넣는 것은 새 기능이라 **보류**(지금 필요 없음, 공통규칙 \"새 기능은 성화 결정\"). **12/08 PC 개발실: PR #1은 검토 전 이미 main 병합(09028c3)이라, 고친 것을 새 PR #2(review/46-design-precheck, 2d800be)로 올림 — merge 안 함. Codex 3회(실제 문제 7→4→1, 3회차는 안내 문구 한 줄이라 멈춤). 핵심 수정: 파이프·헤드리스 실행 때 cp949 글자로 죽던 것, 한도 우회(nan/inf/음수), 인자 오류 종료 코드. 시험 Python 416/416·Node 468/468(개발실 직접 확인), 실제 AI 0원. 정할 것: PR #2 merge, --suggest를 --json에 넣을지(새 기능).** **12/08 23:12 PC 개발실: ai-meeting PR #1 Codex 검토 시작.** **12/08 19:40 총괄**: ai-meeting `tools/design_precheck.py` + 시험 11개(PR #1, base main). 서버 검사 코드(`regular.design_check`)를 그대로 불러 빈 장부에서 돌림 — 서버 안 켬·키 안 읽음·네트워크 안 씀. 12/06 실패 3원인(라운드 1 / 없는 모델 `gemini-3-pro` / 예상 최대 한도 초과) 전부 올리기 전에 잡음. **합의안이 적은 항목으로 걸리는 설계서는 요청함에 하나도 없었다 — 진짜 벽은 비용**: 요청함 설계서 8개가 **전부** 3,000원 초과(3,321~7,902원). 실측 손잡이: 모델 premium→light -61%(3,709→1,462원) / 검색 끄기 -9% / **답 길이 700→250자 -2%**. 12/06 '1라운드·400자 축소'는 400자 효과 2%였고 한도 밑으로 내린 것은 라운드 1 — 그게 거부 사유였다. 규칙 v1.37(회의 기본 light 등급·요청.md에 검사 결과 두 줄). 보고서 프로젝트파일 `기획서/2026-12-08_카드46_회의사전검사.md`",
       "due": "12/09",
       "updated": "12/10 22:50",
       "room": "-",
-      "head": "진행 중",
-      "kind": "running",
-      "badge": "대기",
-      "section": "wait",
-      "paperRunning": true
+      "head": "완료",
+      "kind": "done",
+      "badge": "완료",
+      "section": "archive",
+      "paperRunning": false
     },
     {
       "no": 47,
