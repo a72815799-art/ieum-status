@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T16:26:49Z",
+  "generatedAt": "2026-12-10T16:29:24Z",
   "source": {
-    "commit": "ae5bd53072a7214fee77b9bee0d98c569b21aec0",
-    "committedAt": "2026-12-10T16:26:34Z"
+    "commit": "22e07be28976ce006145571ac1d004aae9efb316",
+    "committedAt": "2026-12-10T16:29:12Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -896,16 +896,16 @@
       "lane": "개발",
       "what": "**psych-report 7차 — 읽히는 보고서로** (표·그래프 추가, HTP 실제 그림 삽입, SCT 14영역 표, 타이포·색, 100쪽 전제)",
       "who": "개발실(PC)",
-      "state": "개발 지시",
+      "state": "진행 중",
       "next": "**12/11 01:35 성화 추가 지적 — 내보내는 파일에는 디자인 제약이 없다**(\"프로그램은 단일 html이지만 파일로 내보내기로 할때 디자인을 해서 내보내는것은 제약이 없을것 같은데..?\"). 총괄이 제약을 넓게 잡았던 것을 정정했다. 지시문에 네 가지 추가: **가. Word 자체 기능**(자동 목차·Word 스타일 제목 1·2·3로 탐색 창에 장절 뜨게·쪽 머리바닥과 쪽 번호·그래프 쪽만 가로) **나. 빌드 때 심기**(표지·절 구분 장식·5영역 아이콘을 인라인 SVG로 build.mjs가 심음, 합계 ≤200KB, 실행 중 네트워크 0 유지) **다. 내보내기 전용 스타일 분리**(화면/인쇄/Word) **라. 한글 글꼴 심기는 성화 결정 대기**(1~3MB 커짐·라이선스, 맑은 고딕은 불가 → 질문함에 올리고 답 올 때까지 심지 않음, 다른 작업은 계속). 합격 기준 8·9·10 추가. **12/11 01:30 총괄 지시(성화 01:19·01:21)**: 지시문 `전달메모/지시문/psych-report_7차_양식개편.md`(원문 그대로). 브랜치 `claude/56-psych-report-7`(카드 55 75bb3b0에서). **디자인 기준을 총괄이 먼저 만들어 뒀다 — Design System 아티팩트 https://claude.ai/artifact/HQotzTGebDfv9WZREfbpaf** (색 20·글씨 크기 9·여백 5·둥글기 3을 숫자로). 숫자를 지어내지 말고 `project/README.md`→`project/tokens.json`을 읽어 CSS 변수에 맞춘다. **성화 결정으로 원칙 바뀜 — HTP·KFD 스캔 그림을 보고서에 넣는다**(기존 '사진 저장 안 함' 변경; 본인 그림만, AI 전송은 가림 미리보기 거친 것만, 1장 ≤1600px, 매뉴얼에 적기). 할 것: ① 맨 앞 **한 쪽 요약** 새로 ② 나열 8곳을 표·그래프로(**SCT 14영역 표**·MMPI 층별 표+내용·RC·PSY-5 그래프·TCI 하위척도 표·Holland 순위 표·MBTI 4지표 표·**HTP/KFD 그림 왼쪽 해설 오른쪽**·5영역 요약 표·7장 요약 카드) ③ 쪽 넘김 잘림 0·제목만 남는 쪽 0 ④ **버그 2개**(KFD '구획 없음' 오독, HTP 생략 중복) ⑤ AI 초안 1부는 **새 양식에서** 뽑음(옛 양식에 돈 안 씀). 도구: Design System(만들어 둠) · dataviz validate_palette · resvg+docx ImageRun · LibreOffice 쪽 그림 · frontend-design. 합격 기준 7개는 지시문",
       "due": "12/12",
       "updated": "12/11 01:30",
       "room": "psych-report",
-      "head": "개발 지시",
-      "kind": "dev_order",
-      "badge": "개발 지시",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
       "section": "wait",
-      "paperRunning": false
+      "paperRunning": true
     }
   ]
 }
