@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:38:49Z",
+    "heartbeat": "2026-12-10T12:38:59Z",
     "cards": [
       {
         "no": 35,
@@ -12,7 +12,7 @@
           "private": false,
           "activity": "명령: cat 전달메모/지시문/현황판-35-단추신호-즉시전달.md; git fetch -q; git show origin/verify/card35:docs/verify/검증보고_…",
           "kind": "run",
-          "last": "2026-12-10T12:38:43Z",
+          "last": "2026-12-10T12:38:58Z",
           "step": 5,
           "lines": [
             "21:38 세션 시작 (모델 claude-opus-5-5)",
@@ -34,10 +34,10 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-10T12:38:46Z",
-          "step": 5,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-10T12:38:55Z",
+          "step": 7,
           "lines": []
         }
       }
@@ -52,10 +52,10 @@
         "live": {
           "project": "개발실",
           "private": true,
-          "activity": "파일 고치는 중",
-          "kind": "edit",
-          "last": "2026-12-10T12:38:03Z",
-          "step": 50,
+          "activity": "도구 쓰는 중",
+          "kind": "tool",
+          "last": "2026-12-10T12:38:52Z",
+          "step": 52,
           "lines": []
         }
       }
