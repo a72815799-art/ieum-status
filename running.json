@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:43:05Z",
+    "heartbeat": "2026-12-10T12:43:11Z",
     "cards": [
       {
         "no": 35,
@@ -10,9 +10,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: PYTHONUTF8=1 python C:/projects/_codex-out/fix35c.py && node .claude/hooks/check-win-encoding.m…",
-          "kind": "run",
-          "last": "2026-12-10T12:43:04Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T12:43:09Z",
           "step": 27,
           "lines": [
             "21:41 도구: create_or_update_file",
@@ -45,10 +45,10 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-10T12:43:04Z",
-          "step": 19,
+          "activity": "파일 고치는 중",
+          "kind": "edit",
+          "last": "2026-12-10T12:43:11Z",
+          "step": 20,
           "lines": []
         }
       }
@@ -65,8 +65,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:41:44Z",
-          "step": 60,
+          "last": "2026-12-10T12:43:09Z",
+          "step": 61,
           "lines": []
         }
       }
