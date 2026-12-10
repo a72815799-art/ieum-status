@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:43:46Z",
+    "heartbeat": "2026-12-10T12:43:56Z",
     "cards": [
       {
         "no": 35,
@@ -10,13 +10,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "이제 오늘 녹화한 실제 응답과 주기 설정 시험을 더합니다.",
-          "kind": "say",
-          "last": "2026-12-10T12:43:31Z",
-          "step": 29,
+          "activity": "명령: sed -n 1,45p scripts/test/control-signal-ui.test.mjs; git worktree list | grep -c .; ls -d /c/p…",
+          "kind": "run",
+          "last": "2026-12-10T12:43:56Z",
+          "step": 31,
           "lines": [
-            "21:41 도구: create_or_update_file",
-            "21:41 도구: create_or_update_file",
             "21:41 ↳ 오류: SHA mismatch: provided SHA [긴 값 숨김] is stale. Current file SHA is c…",
             "21:41 ↳ 오류: File already exists at 전달메모/control.json. You must provide the current file's SHA when updating. Ca…",
             "21:41 ⑤ 맞는 SHA로 고치기(start)까지 확인합니다.",
@@ -34,7 +32,9 @@
             "21:43 명령: PYTHONUTF8=1 python C:/projects/_codex-out/fix35c.py && node .claude/hooks/check-win-encoding.mjs scripts | tail -5; node --check scripts/sync-rules.…",
             "21:43 쓰기: fix35c.py",
             "21:43 명령: PYTHONUTF8=1 python C:/projects/_codex-out/fix35c.py && node .claude/hooks/check-win-encoding.mjs scripts | tail -5; node --check scripts/sync-rules.…",
-            "21:43 이제 오늘 녹화한 실제 응답과 주기 설정 시험을 더합니다."
+            "21:43 이제 오늘 녹화한 실제 응답과 주기 설정 시험을 더합니다.",
+            "21:43 명령: cat >> scripts/test/control-signal.test.mjs <<'E' // ── 12/10 PC 개발실: 실제 GitHub MCP Server 커넥터로 시험 가지(test/card35-signal)에 직접 써서 녹화한 응답 글 ── const RE…",
+            "21:43 명령: sed -n 1,45p scripts/test/control-signal-ui.test.mjs; git worktree list | grep -c .; ls -d /c/projects/*/node_modules/playwright /c/projects/claude-s…"
           ]
         }
       },
@@ -45,10 +45,10 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-10T12:43:45Z",
-          "step": 23,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T12:43:58Z",
+          "step": 24,
           "lines": []
         }
       }
