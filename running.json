@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:42:26Z",
+    "heartbeat": "2026-12-10T12:42:45Z",
     "cards": [
       {
         "no": 35,
@@ -10,12 +10,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "주기·2시간 상한·놓친 실행 이어 하기를 한 곳(`watch-schedule.ps1`)에 모읍니다. 설치 파일 둘과 `sync-rules`가 이것을 부르게 합니다.",
-          "kind": "say",
-          "last": "2026-12-10T12:42:22Z",
-          "step": 23,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T12:42:45Z",
+          "step": 24,
           "lines": [
-            "21:40 명령: git pull -q --rebase; cat 전달메모/중단_재시작_메모.md; echo =====; git log --since=\"2026-12-10 20:30\" --format='%h | %ad | %an | %s%n%b' --date=iso | head -60;…",
             "21:40 명령: cd /c/projects/cs-dev-35-button-signal && git worktree add --detach ../_tmp35 origin/master -q 2>&1|tail -1; cd ../_tmp35 && git rm -q 전달메모/control.j…",
             "21:41 ① 파일이 없을 때의 실제 응답입니다.",
             "21:41 도구: get_file_contents",
@@ -34,7 +33,8 @@
             "21:41 명령: $t = Get-ScheduledTask | Where-Object { $_.Actions.Arguments -like '*dev-watch.ps1*' }; $t | ForEach-Object { $_.TaskName; $_.State; $_.Settings | Se…",
             "21:41 명령: cd /c/projects/cs-dev-35-button-signal; git show origin/master:scripts/dev-watch.ps1; git show origin/master:scripts/이음랩_감시_설치.bat | iconv -f cp949 -…",
             "21:42 명령: git fetch -q; git merge origin/master --no-commit 2>&1 | tail -3; sed -n 48,90p scripts/sync-rules.mjs; grep -rn \"MO 15\\|/MO\\|PT15M\\|15분\" scripts/new…",
-            "21:42 주기·2시간 상한·놓친 실행 이어 하기를 한 곳(`watch-schedule.ps1`)에 모읍니다. 설치 파일 둘과 `sync-rules`가 이것을 부르게 합니다."
+            "21:42 주기·2시간 상한·놓친 실행 이어 하기를 한 곳(`watch-schedule.ps1`)에 모읍니다. 설치 파일 둘과 `sync-rules`가 이것을 부르게 합니다.",
+            "21:42 명령: cat > scripts/watch-schedule.ps1 <<'E' # Card 35: dev-watch task settings live here only (ASCII on purpose: no encoding trouble in PS 5.1). # Every 5…"
           ]
         }
       },
@@ -45,10 +45,10 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-10T12:42:28Z",
-          "step": 16,
+          "activity": "진행 글 쓰는 중",
+          "kind": "say",
+          "last": "2026-12-10T12:42:44Z",
+          "step": 17,
           "lines": []
         }
       }
