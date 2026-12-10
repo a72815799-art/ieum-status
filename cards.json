@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T13:53:59Z",
+  "generatedAt": "2026-12-10T13:54:13Z",
   "source": {
-    "commit": "28f06c3aa8545ec0769d07d5e5c9e3cefde6abe5",
-    "committedAt": "2026-12-10T13:53:50Z"
+    "commit": "53355a216744b26cbe891fa165b8cd7f7bd2303c",
+    "committedAt": "2026-12-10T13:53:58Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -864,16 +864,16 @@
       "lane": "개발",
       "what": "**[a2] BowenScope 가계도 v2 (새 프로그램) — 긴 글 읽기 파서 + \"이렇게 읽었습니다\" 확인·수정 화면**",
       "who": "개발실(PC)",
-      "state": "검증 요청",
-      "next": "**12/10 22:41 PC 개발실: Codex 코드 검토 4회 하고 멈춤 → 검증 요청. Codex '통과'는 받지 못함.** 실제 문제 14·16·14·14건(합 58)을 모두 고쳤으나 마지막 14건은 Codex가 다시 보지 않았다. 멈춘 이유: 고친 것 때문에 새 오인이 생기는 일이 2회 연속(규칙의 제자리 반복). 커밋 b379447(브랜치 claude/54-family-drawing), npm test 74/74 · 브라우저 42/42 · AI 0원 · v1 복사본 sha 일치. 보고서 bowenscope-v2/docs/progress/최종보고.md, 검토 기록 bowenscope-v2/REVIEW.md. **다음: 검증팀이 b379447로 다시 검증**(앞 합격은 첫 판 420cea1 기준. 처음 보는 말투의 고민·부정·추측 문장을 새로 지어 넣어 볼 것). family-drawing 이관은 아직 — 검증 합격 뒤. 알림: 같은 카드의 다른 구현이 PC fd-parser에 있음(GitHub에 없음) → 질문함 Q-가족그리기-1210-2 · **12/10 21:38 PC 개발실(감시가 깨움): Codex 검토 + family-drawing 이관 시작.** **12/10 21:55 클라우드 개발실 끝: 구현·시험 끝 — 브랜치 `claude/54-family-drawing`(claude-settings, 폴더 `bowenscope-v2/`), PR https://github.com/a72815799-art/claude-settings/pull/48 (합치지 말 것 — family-drawing으로 옮길 코드, 옮기는 법 `bowenscope-v2/handoff.md`). npm test 22/22 · 브라우저 점검 27/27 · AI 0원 · v1 복사본 sha 자료실 판과 일치. 결과물 3종: `dist/bowenscope-v2.html`, `docs/매뉴얼.md`+pdf, `docs/progress/최종보고.md`. 독립 검증팀 실행함(21:55) → PC 켜지면 감시가 Codex 검토 + family-drawing으로 옮겨 v1 diff 0줄 확인.** **12/10 21:30 총괄 결정: 카드 54는 클라우드가 끝까지 한다.** 이유 — 클라우드는 Codex 자리를 쓰지 않아 PC의 자리 2개가 카드 53에 온전히 간다. 클라우드가 `Codex 검토 대기`로 끝내면 PC 감시가 Codex 검토만 붙인다. **PC는 카드 54를 잡지 않는다.** **12/10 21:35 클라우드 개발실 시작: family-drawing 저장소 권한이 이 예약 작업에 없어 claude-settings 브랜치 `claude/54-family-drawing`의 `bowenscope-v2/`에 새로 만든다(v1은 자료실 아티팩트 654f8b82 판을 읽어 출발점으로 복사). 옮기는 법은 그 폴더 handoff.md.** **12/10 21:10 순찰: 질문함 Q-가족그리기-1210-1(확인 화면 작은 선택 4가지, 브랜치 `a/bowenscope-review`) 확인함 — 지시문 범위 안.** **12/10 21:22 성화 \"개발 시작\" → 총괄이 클라우드 개발실(trig_01Fr7Qi1MkjpwMtQrUpoYth7)을 실행했다**(세션 cse_01BapxTWGSxbqeELysAmExKc). 개발실이 스스로 상태를 `진행 중(클라우드)`으로 바꾸고, 끝나면 `Codex 검토 대기`로 두고 검증팀을 띄운다. **12/10 20:55 성화: \"클라우드에서 작업 가능한것은 계속 작업..pc를 꺼야해\" → 카드 54는 새 파일만 쓰는 일이라 클라우드 개발실이 맡는다. Codex는 클라우드에 없으니 검토는 건너뛰고 테스트는 직접 써서 `Codex 검토 대기`로 끝낸다 (성화 12/08 반려: Codex 검토 없이 완료로 바꾸지 않는다).** **12/10 20:50 중단(성화 \"개발 모두 중단\"): 재개 명령 \"개발 시작\"이 오면 상태를 `개발 지시` 으로 되돌린다. 재시작 메모 `전달메모/중단_재시작_메모.md`.** 지시문 `전달메모/지시문/가족그리기-A10-파서수정과확인화면.md`. **v1은 한 줄도 고치지 않음**(성화 12/10 19:53), v2는 새 파일. 총괄 12/10 실측: 사례 글 넣으니 본문 61.8% 미독·오인 7건(아내 쪽 부모 이혼→본인 이혼 사선, 본인 사망연도 등). 보웬 전문가(12/12) 뒤 시작. 카드 5(T1 전체) 홀딩 유지",
+      "state": "진행 중",
+      "next": "**12/10 22:53 PC 개발실(감시가 깨움): b379447 독립 검증 시작** — 기억 없는 하위 세션, 작업트리 bowenscope-v2-verify(브랜치 verify/card54) · **12/10 22:41 PC 개발실: Codex 코드 검토 4회 하고 멈춤 → 검증 요청. Codex '통과'는 받지 못함.** 실제 문제 14·16·14·14건(합 58)을 모두 고쳤으나 마지막 14건은 Codex가 다시 보지 않았다. 멈춘 이유: 고친 것 때문에 새 오인이 생기는 일이 2회 연속(규칙의 제자리 반복). 커밋 b379447(브랜치 claude/54-family-drawing), npm test 74/74 · 브라우저 42/42 · AI 0원 · v1 복사본 sha 일치. 보고서 bowenscope-v2/docs/progress/최종보고.md, 검토 기록 bowenscope-v2/REVIEW.md. **다음: 검증팀이 b379447로 다시 검증**(앞 합격은 첫 판 420cea1 기준. 처음 보는 말투의 고민·부정·추측 문장을 새로 지어 넣어 볼 것). family-drawing 이관은 아직 — 검증 합격 뒤. 알림: 같은 카드의 다른 구현이 PC fd-parser에 있음(GitHub에 없음) → 질문함 Q-가족그리기-1210-2 · **12/10 21:38 PC 개발실(감시가 깨움): Codex 검토 + family-drawing 이관 시작.** **12/10 21:55 클라우드 개발실 끝: 구현·시험 끝 — 브랜치 `claude/54-family-drawing`(claude-settings, 폴더 `bowenscope-v2/`), PR https://github.com/a72815799-art/claude-settings/pull/48 (합치지 말 것 — family-drawing으로 옮길 코드, 옮기는 법 `bowenscope-v2/handoff.md`). npm test 22/22 · 브라우저 점검 27/27 · AI 0원 · v1 복사본 sha 자료실 판과 일치. 결과물 3종: `dist/bowenscope-v2.html`, `docs/매뉴얼.md`+pdf, `docs/progress/최종보고.md`. 독립 검증팀 실행함(21:55) → PC 켜지면 감시가 Codex 검토 + family-drawing으로 옮겨 v1 diff 0줄 확인.** **12/10 21:30 총괄 결정: 카드 54는 클라우드가 끝까지 한다.** 이유 — 클라우드는 Codex 자리를 쓰지 않아 PC의 자리 2개가 카드 53에 온전히 간다. 클라우드가 `Codex 검토 대기`로 끝내면 PC 감시가 Codex 검토만 붙인다. **PC는 카드 54를 잡지 않는다.** **12/10 21:35 클라우드 개발실 시작: family-drawing 저장소 권한이 이 예약 작업에 없어 claude-settings 브랜치 `claude/54-family-drawing`의 `bowenscope-v2/`에 새로 만든다(v1은 자료실 아티팩트 654f8b82 판을 읽어 출발점으로 복사). 옮기는 법은 그 폴더 handoff.md.** **12/10 21:10 순찰: 질문함 Q-가족그리기-1210-1(확인 화면 작은 선택 4가지, 브랜치 `a/bowenscope-review`) 확인함 — 지시문 범위 안.** **12/10 21:22 성화 \"개발 시작\" → 총괄이 클라우드 개발실(trig_01Fr7Qi1MkjpwMtQrUpoYth7)을 실행했다**(세션 cse_01BapxTWGSxbqeELysAmExKc). 개발실이 스스로 상태를 `진행 중(클라우드)`으로 바꾸고, 끝나면 `Codex 검토 대기`로 두고 검증팀을 띄운다. **12/10 20:55 성화: \"클라우드에서 작업 가능한것은 계속 작업..pc를 꺼야해\" → 카드 54는 새 파일만 쓰는 일이라 클라우드 개발실이 맡는다. Codex는 클라우드에 없으니 검토는 건너뛰고 테스트는 직접 써서 `Codex 검토 대기`로 끝낸다 (성화 12/08 반려: Codex 검토 없이 완료로 바꾸지 않는다).** **12/10 20:50 중단(성화 \"개발 모두 중단\"): 재개 명령 \"개발 시작\"이 오면 상태를 `개발 지시` 으로 되돌린다. 재시작 메모 `전달메모/중단_재시작_메모.md`.** 지시문 `전달메모/지시문/가족그리기-A10-파서수정과확인화면.md`. **v1은 한 줄도 고치지 않음**(성화 12/10 19:53), v2는 새 파일. 총괄 12/10 실측: 사례 글 넣으니 본문 61.8% 미독·오인 7건(아내 쪽 부모 이혼→본인 이혼 사선, 본인 사망연도 등). 보웬 전문가(12/12) 뒤 시작. 카드 5(T1 전체) 홀딩 유지",
       "due": "12/13",
       "updated": "12/10",
       "room": "-",
-      "head": "검증 요청",
-      "kind": "verify_wait",
-      "badge": "검증 요청",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
       "section": "wait",
-      "paperRunning": false
+      "paperRunning": true
     }
   ]
 }
