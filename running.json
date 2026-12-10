@@ -1,21 +1,21 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:29:37Z",
+    "heartbeat": "2026-12-10T12:29:53Z",
     "cards": [],
     "sessions": [
       {
         "id": "49e366d1",
         "since": "2026-12-10T12:27:07Z",
         "alive": true,
-        "work": false,
+        "work": true,
         "fmt": 2,
         "live": {
           "project": "개발실",
           "private": true,
-          "activity": "다음 말 기다림",
-          "kind": "wait",
-          "last": "2026-12-10T12:29:32Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T12:29:52Z",
           "step": 16,
           "lines": []
         }
