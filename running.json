@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:41:41Z",
+    "heartbeat": "2026-12-10T12:41:56Z",
     "cards": [
       {
         "no": 35,
@@ -10,13 +10,11 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-10T12:41:41Z",
-          "step": 20,
+          "activity": "명령: cd /c/projects/cs-dev-35-button-signal; git show origin/master:scripts/dev-watch.ps1; git show …",
+          "kind": "run",
+          "last": "2026-12-10T12:41:54Z",
+          "step": 22,
           "lines": [
-            "21:40 master에 `control.json`이 이미 생겨 있습니다. 누가 언제 썼는지 보면 실제 쓰기 여부를 바로 알 수 있습니다.",
-            "21:40 명령: cat 전달메모/control.json; echo; git log --format='%h | %an | %cn | 작성 %ad | %s' --date=iso -- 전달메모/control.json | head -20; for c in $(git log --format=…",
             "21:40 명령: MSYS_NO_PATHCONV=1 schtasks /Query /FO CSV /V 2>/dev/null | iconv -f cp949 -t utf-8 | grep -iE \"dev-watch|이음랩\" | cut -c1-900; git show origin/master:…",
             "21:40 도구: get_file_contents",
             "21:40 명령: git pull -q --rebase; cat 전달메모/중단_재시작_메모.md; echo =====; git log --since=\"2026-12-10 20:30\" --format='%h | %ad | %an | %s%n%b' --date=iso | head -60;…",
@@ -34,7 +32,9 @@
             "21:41 ↳ 오류: File already exists at 전달메모/control.json. You must provide the current file's SHA when updating. Ca…",
             "21:41 ⑤ 맞는 SHA로 고치기(start)까지 확인합니다.",
             "21:41 도구: create_or_update_file",
-            "21:41 명령: cd /c/projects/cs-dev-35-button-signal; sed -n 60,400p scripts/test/control-signal.test.mjs; git show HEAD:docs/카드35/현황판.html | grep -n \"capabilit\\|m…"
+            "21:41 명령: cd /c/projects/cs-dev-35-button-signal; sed -n 60,400p scripts/test/control-signal.test.mjs; git show HEAD:docs/카드35/현황판.html | grep -n \"capabilit\\|m…",
+            "21:41 명령: $t = Get-ScheduledTask | Where-Object { $_.Actions.Arguments -like '*dev-watch.ps1*' }; $t | ForEach-Object { $_.TaskName; $_.State; $_.Settings | Se…",
+            "21:41 명령: cd /c/projects/cs-dev-35-button-signal; git show origin/master:scripts/dev-watch.ps1; git show origin/master:scripts/이음랩_감시_설치.bat | iconv -f cp949 -…"
           ]
         }
       },
@@ -65,8 +65,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:41:40Z",
-          "step": 59,
+          "last": "2026-12-10T12:41:44Z",
+          "step": 60,
           "lines": []
         }
       }
