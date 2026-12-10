@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:41:35Z",
+    "heartbeat": "2026-12-10T12:41:41Z",
     "cards": [
       {
         "no": 35,
@@ -10,9 +10,9 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/cs-dev-35-button-signal; sed -n 60,400p scripts/test/control-signal.test.mjs; gi…",
-          "kind": "run",
-          "last": "2026-12-10T12:41:35Z",
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T12:41:41Z",
           "step": 20,
           "lines": [
             "21:40 master에 `control.json`이 이미 생겨 있습니다. 누가 언제 썼는지 보면 실제 쓰기 여부를 바로 알 수 있습니다.",
@@ -65,8 +65,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:41:27Z",
-          "step": 58,
+          "last": "2026-12-10T12:41:40Z",
+          "step": 59,
           "lines": []
         }
       }
