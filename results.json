@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T03:08:13Z",
+  "generatedAt": "2026-12-10T13:50:12Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -69,6 +69,31 @@
       "pcPath": "문서\\이음랩\\counsel-practice\\",
       "private": true,
       "links": []
+    },
+    "family-drawing": {
+      "srcHash": "4e3c342e44e4cb24",
+      "srcTime": "2026-12-10T13:41:09Z",
+      "doneAt": "2026-12-10T13:41:09Z",
+      "updated": "2026-12-10T13:50:12Z",
+      "pcPath": "문서\\이음랩\\family-drawing\\",
+      "private": false,
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행",
+          "href": "r/family-drawing/run.html"
+        },
+        {
+          "kind": "other",
+          "label": "그 밖 자료 1",
+          "href": "r/family-drawing/other-1.html"
+        },
+        {
+          "kind": "other",
+          "label": "그 밖 자료 2",
+          "href": "r/family-drawing/other-2.html"
+        }
+      ]
     },
     "family-map": {
       "srcHash": "1cdd4340b4d55d43",
