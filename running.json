@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:44:51Z",
+    "heartbeat": "2026-12-10T12:45:06Z",
     "cards": [
       {
         "no": 35,
@@ -9,33 +9,12 @@
         "fmt": 2,
         "live": {
           "project": "-",
-          "private": false,
-          "activity": "생각 정리 중",
-          "kind": "think",
-          "last": "2026-12-10T12:44:50Z",
-          "step": 31,
-          "lines": [
-            "21:41 ↳ 오류: SHA mismatch: provided SHA [긴 값 숨김] is stale. Current file SHA is c…",
-            "21:41 ↳ 오류: File already exists at 전달메모/control.json. You must provide the current file's SHA when updating. Ca…",
-            "21:41 ⑤ 맞는 SHA로 고치기(start)까지 확인합니다.",
-            "21:41 도구: create_or_update_file",
-            "21:41 명령: cd /c/projects/cs-dev-35-button-signal; sed -n 60,400p scripts/test/control-signal.test.mjs; git show HEAD:docs/카드35/현황판.html | grep -n \"capabilit\\|m…",
-            "21:41 명령: $t = Get-ScheduledTask | Where-Object { $_.Actions.Arguments -like '*dev-watch.ps1*' }; $t | ForEach-Object { $_.TaskName; $_.State; $_.Settings | Se…",
-            "21:41 명령: cd /c/projects/cs-dev-35-button-signal; git show origin/master:scripts/dev-watch.ps1; git show origin/master:scripts/이음랩_감시_설치.bat | iconv -f cp949 -…",
-            "21:42 명령: git fetch -q; git merge origin/master --no-commit 2>&1 | tail -3; sed -n 48,90p scripts/sync-rules.mjs; grep -rn \"MO 15\\|/MO\\|PT15M\\|15분\" scripts/new…",
-            "21:42 주기·2시간 상한·놓친 실행 이어 하기를 한 곳(`watch-schedule.ps1`)에 모읍니다. 설치 파일 둘과 `sync-rules`가 이것을 부르게 합니다.",
-            "21:42 명령: cat > scripts/watch-schedule.ps1 <<'E' # Card 35: dev-watch task settings live here only (ASCII on purpose: no encoding trouble in PS 5.1). # Every 5…",
-            "21:42 명령: cat > /c/projects/_codex-out/fix35b.py <<'E' src=open('C:/projects/_codex-out/fix35.py',encoding='utf-8').read() # 이미 끝난 .bat 두 줄은 빼고, 줄 끝을 지키는 rw로 바…",
-            "21:42 heredoc 안의 역슬래시가 문제입니다. 메모에도 있던 함정이라 Write 도구로 씁니다.",
-            "21:43 쓰기: fix35c.py",
-            "21:43 ↳ 오류: PreToolUse:Write hook error: [Fact-Forcing Gate] Before creating C:\\projects\\_codex-out\\fix35c.py, …",
-            "21:43 명령: PYTHONUTF8=1 python C:/projects/_codex-out/fix35c.py && node .claude/hooks/check-win-encoding.mjs scripts | tail -5; node --check scripts/sync-rules.…",
-            "21:43 쓰기: fix35c.py",
-            "21:43 명령: PYTHONUTF8=1 python C:/projects/_codex-out/fix35c.py && node .claude/hooks/check-win-encoding.mjs scripts | tail -5; node --check scripts/sync-rules.…",
-            "21:43 이제 오늘 녹화한 실제 응답과 주기 설정 시험을 더합니다.",
-            "21:43 명령: cat >> scripts/test/control-signal.test.mjs <<'E' // ── 12/10 PC 개발실: 실제 GitHub MCP Server 커넥터로 시험 가지(test/card35-signal)에 직접 써서 녹화한 응답 글 ── const RE…",
-            "21:43 명령: sed -n 1,45p scripts/test/control-signal-ui.test.mjs; git worktree list | grep -c .; ls -d /c/projects/*/node_modules/playwright /c/projects/claude-s…"
-          ]
+          "private": true,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-10T12:44:56Z",
+          "step": 34,
+          "lines": []
         }
       },
       {
@@ -47,7 +26,7 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:44:29Z",
+          "last": "2026-12-10T12:44:56Z",
           "step": 26,
           "lines": []
         }
@@ -63,10 +42,10 @@
         "live": {
           "project": "개발실",
           "private": true,
-          "activity": "파일 읽는 중",
-          "kind": "read",
-          "last": "2026-12-10T12:44:27Z",
-          "step": 68,
+          "activity": "명령 실행 중",
+          "kind": "run",
+          "last": "2026-12-10T12:44:55Z",
+          "step": 69,
           "lines": []
         }
       }
