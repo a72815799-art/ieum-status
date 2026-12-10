@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:40:36Z",
+    "heartbeat": "2026-12-10T12:40:45Z",
     "cards": [
       {
         "no": 35,
@@ -10,10 +10,10 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "도구: get_file_contents",
-          "kind": "tool",
-          "last": "2026-12-10T12:40:35Z",
-          "step": 11,
+          "activity": "명령: git pull -q --rebase; cat 전달메모/중단_재시작_메모.md; echo =====; git log --since=\"2026-12-10 20:30\" --f…",
+          "kind": "run",
+          "last": "2026-12-10T12:40:46Z",
+          "step": 12,
           "lines": [
             "21:38 세션 시작 (모델 claude-opus-5-5)",
             "21:38 작업대장을 내려받아 35번 카드부터 확인합니다.",
@@ -31,7 +31,8 @@
             "21:40 master에 `control.json`이 이미 생겨 있습니다. 누가 언제 썼는지 보면 실제 쓰기 여부를 바로 알 수 있습니다.",
             "21:40 명령: cat 전달메모/control.json; echo; git log --format='%h | %an | %cn | 작성 %ad | %s' --date=iso -- 전달메모/control.json | head -20; for c in $(git log --format=…",
             "21:40 명령: MSYS_NO_PATHCONV=1 schtasks /Query /FO CSV /V 2>/dev/null | iconv -f cp949 -t utf-8 | grep -iE \"dev-watch|이음랩\" | cut -c1-900; git show origin/master:…",
-            "21:40 도구: get_file_contents"
+            "21:40 도구: get_file_contents",
+            "21:40 명령: git pull -q --rebase; cat 전달메모/중단_재시작_메모.md; echo =====; git log --since=\"2026-12-10 20:30\" --format='%h | %ad | %an | %s%n%b' --date=iso | head -60;…"
           ]
         }
       },
