@@ -1,10 +1,10 @@
 [
   {
     "id": "dev",
-    "state": "idle",
-    "stage": "멈춤",
-    "project": "cs-dev-53-psych-report",
-    "at": "2026-12-10T12:53:39Z"
+    "state": "work",
+    "stage": "검토",
+    "project": "family-drawing",
+    "at": "2026-12-10T13:06:00Z"
   },
   {
     "id": "fd",
