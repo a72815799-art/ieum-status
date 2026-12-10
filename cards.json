@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T13:36:13Z",
+  "generatedAt": "2026-12-10T13:37:07Z",
   "source": {
-    "commit": "7d8aa7621bfa6565a294e49c4975d575d4483603",
-    "committedAt": "2026-12-10T13:36:01Z"
+    "commit": "90cbf56f1c4755e4bcb5bca5bdacfdc2430a858e",
+    "committedAt": "2026-12-10T13:36:54Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -12,7 +12,7 @@
   "needsAnswer": [
     {
       "no": 1,
-      "text": "**카드 46 PR #2 병합 승인** — 회의 사전 검사(`ai-meeting` PR #2, review/46-design-precheck). Codex 검토 끝(실제 문제 7→4→1), 시험 Python 416/416·Node 468/468 통과, 충돌 없음. 총괄이 병합하려 했으나 승인 장치가 막았다. 답 한 줄: `카드46: 병합 / 보류`."
+      "text": "**병합 2건이 총괄 쪽에서 막혔다 — 성화 판단 필요** (12/10 22:45)"
     }
   ],
   "cards": [
