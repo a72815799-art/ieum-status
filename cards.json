@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T10:55:18Z",
+  "generatedAt": "2026-12-10T11:42:37Z",
   "source": {
-    "commit": "f7e8d21e1082c377646da0b8707e0331ab7a0f9d",
-    "committedAt": "2026-12-10T10:55:07Z"
+    "commit": "bb8c96aeb7e22d4317d1f4bbfcba5a8f1cc7b301",
+    "committedAt": "2026-12-10T11:42:25Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -852,7 +852,7 @@
       "next": "**Codex 계획 검토 먼저**: 계획서 `docs/progress/계획_6차_보고서양식.md`(브랜치 claude/55-psych-report-autosave-docx). 검토 뒤 꼭 필요 1~4 구현. 도구: dataviz 스킬(색은 validate_palette.js로 계산), 그림은 SVG→PNG로 Word에. 합격 기준은 계획서 5장(시험 471 이상·새 시험 5개·verify 합격·LibreOffice로 쪽 확인·색 FAIL 0)",
       "due": "-",
       "updated": "12/10 19:55",
-      "room": "-",
+      "room": "-  **12/10 20:41 성화 결정: 근거 카드를 부록이 아니라 '해석하는 본문 안'에 넣는다** — 결론 문장 바로 아래 카드 상자(조건 / 이 사례의 값 / 쓸 수 있는 결론 / 쓰면 안 되는 때 / 출처), 카드 번호는 제출본에 안 씀, 수련용·제출용 둘 다. 계획서 3절 4번 갱신(claude-settings 76f9704 docs/progress/계획_6차_보고서양식.md). **12/10 20:26 같은 가지에서 AI 호출 막히던 것 고침(ca633f6)**: 자료실·file:// 에서 CORS 차단 → psych-start.bat+psych-serve.js(127.0.0.1:8788), max_tokens 8000→20000, 대기 90초→240초. 성화 PC 실측으로 제출용 보고서 29,741자·카드 25장·보류 0 확인.",
       "head": "진행 중",
       "kind": "running",
       "badge": "대기",
