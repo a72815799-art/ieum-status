@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T12:38:24Z",
+    "heartbeat": "2026-12-10T12:38:28Z",
     "cards": [
       {
         "no": 35,
@@ -10,14 +10,16 @@
         "live": {
           "project": "-",
           "private": false,
-          "activity": "명령: cd /c/projects/claude-settings && git status --short | head; git pull --rebase 2>&1 | tail -2; …",
+          "activity": "명령: cd /c/projects/claude-settings && sed -n 1,80p 관제탑지침/도구지도.md | cut -c1-600; ls /c/projects",
           "kind": "run",
-          "last": "2026-12-10T12:38:24Z",
-          "step": 1,
+          "last": "2026-12-10T12:38:26Z",
+          "step": 2,
           "lines": [
             "21:38 세션 시작 (모델 claude-opus-5-5)",
             "21:38 작업대장을 내려받아 35번 카드부터 확인합니다.",
-            "21:38 명령: cd /c/projects/claude-settings && git status --short | head; git pull --rebase 2>&1 | tail -2; grep -n \"35\" 전달메모/작업대장.md | cut -c1-3000; head -30 전달메…"
+            "21:38 명령: cd /c/projects/claude-settings && git status --short | head; git pull --rebase 2>&1 | tail -2; grep -n \"35\" 전달메모/작업대장.md | cut -c1-3000; head -30 전달메…",
+            "21:38 명령: cd /c/projects/claude-settings && sed -n 1,80p 관제탑지침/도구지도.md | cut -c1-600; ls /c/projects",
+            "21:38 ↳ 오류: PreToolUse:Bash hook error: [Fact-Forcing Gate] Before the first Bash command this session, present…"
           ]
         }
       },
@@ -30,8 +32,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T12:38:24Z",
-          "step": 1,
+          "last": "2026-12-10T12:38:27Z",
+          "step": 2,
           "lines": []
         }
       }
