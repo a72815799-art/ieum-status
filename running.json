@@ -1,7 +1,7 @@
 [
   {
     "pc": "edd86360",
-    "heartbeat": "2026-12-10T13:00:21Z",
+    "heartbeat": "2026-12-10T13:01:32Z",
     "cards": [
       {
         "no": 35,
@@ -10,10 +10,10 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "명령 실행 중",
-          "kind": "run",
-          "last": "2026-12-10T13:00:17Z",
-          "step": 80,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T13:01:33Z",
+          "step": 81,
           "lines": []
         }
       },
@@ -24,10 +24,10 @@
         "live": {
           "project": "-",
           "private": true,
-          "activity": "진행 글 쓰는 중",
-          "kind": "say",
-          "last": "2026-12-10T13:00:12Z",
-          "step": 48,
+          "activity": "생각 정리 중",
+          "kind": "think",
+          "last": "2026-12-10T13:01:32Z",
+          "step": 49,
           "lines": []
         }
       }
@@ -44,8 +44,8 @@
           "private": true,
           "activity": "명령 실행 중",
           "kind": "run",
-          "last": "2026-12-10T13:00:06Z",
-          "step": 94,
+          "last": "2026-12-10T13:00:24Z",
+          "step": 95,
           "lines": []
         }
       }
