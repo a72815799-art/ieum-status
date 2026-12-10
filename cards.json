@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T15:33:03Z",
+  "generatedAt": "2026-12-10T15:38:28Z",
   "source": {
-    "commit": "8a19d91e96f75f47ac0c3b852139e4a455e5ea51",
-    "committedAt": "2026-12-10T15:32:50Z"
+    "commit": "e62ce3029cf42da65f6e1ab9a054f3d6c5ed58bc",
+    "committedAt": "2026-12-10T15:38:16Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -872,6 +872,22 @@
       "head": "검증 요청",
       "kind": "verify_wait",
       "badge": "검증 요청",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 55,
+      "lane": "개발",
+      "what": "**psych-report 제출본 양식 검토 — 가상 입력으로 1부 뽑기** (7종 전부, 펼친 카드, 성화 칸 20개는 지어낸 자료로)",
+      "who": "개발실(PC)",
+      "state": "개발 지시",
+      "next": "**12/11 00:40 총괄 지시(성화 00:36 \"우선 가상으로 만들어서 최종 결과 해석표 보여줘\")**: 지시문 `전달메모/지시문/psych-report_가상제출본_양식검토.md`. 브랜치 claude/53-psych-report-6(카드 53 완료판). 핵심: ① 손으로 쓰지 말고 **psych-start로 프로그램을 실제 AI 호출로 끝까지 돌린다** ② 성화 실제 점수 쓰지 않고 **전부 지어낸 가상 사례 1명**(저장소에 올려 보여 줄 것이므로) ③ 7종 전부 ④ 근거 카드는 (가) 펼친 카드 5칸 ⑤ 내놓을 것 넷: 제출본 docx·PDF / 작성 화면 1부 / `docs/progress/가상제출본_양식메모.md`(쪽수·장별 분량·카드 장수·성화가 채울 칸 위치) / 넷 다 push + `문서\\이음랩\\psych-report\\가상제출본\\` 복사. 끝나면 상태를 **`총괄 차례: 양식 검토`**로(검증팀 부르지 않음 — 검증이 아니라 성화 양식 검토). 비용: 1부 추정 200~500원, 상한 안, **실제 비용을 보고에 적을 것**",
+      "due": "12/11",
+      "updated": "12/11 00:40",
+      "room": "psych-report",
+      "head": "개발 지시",
+      "kind": "dev_order",
+      "badge": "개발 지시",
       "section": "wait",
       "paperRunning": false
     }
