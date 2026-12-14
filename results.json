@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T07:48:36Z",
+  "generatedAt": "2026-12-14T13:50:21Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -172,6 +172,31 @@
           "kind": "report",
           "label": "최종보고",
           "href": "r/gugudan-11-15/report.html"
+        }
+      ]
+    },
+    "ieum-relay": {
+      "srcHash": "de8f9e10319f5a81",
+      "srcTime": "2026-12-14T13:47:43Z",
+      "doneAt": "2026-12-14T13:47:43Z",
+      "updated": "2026-12-14T13:50:21Z",
+      "pcPath": "문서\\이음랩\\ieum-relay\\",
+      "private": false,
+      "links": [
+        {
+          "kind": "run",
+          "label": "실행 방법",
+          "href": "r/ieum-relay/run.html"
+        },
+        {
+          "kind": "manual",
+          "label": "매뉴얼",
+          "href": "r/ieum-relay/manual.html"
+        },
+        {
+          "kind": "report",
+          "label": "최종보고",
+          "href": "r/ieum-relay/report.html"
         }
       ]
     },
