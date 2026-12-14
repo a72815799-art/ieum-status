@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T15:34:17Z",
+  "generatedAt": "2026-12-14T06:39:14Z",
   "source": {
-    "commit": "b6d25b12cc794a2180678022b99dda59f8148929",
-    "committedAt": "2026-12-12T15:33:55Z"
+    "commit": "34b7ea34dd7e768742b8519b1adb8948a62991b5",
+    "committedAt": "2026-12-14T06:39:01Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -917,6 +917,22 @@
       "due": "12/13",
       "updated": "12/11 07:35",
       "room": "psych-report",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
+    },
+    {
+      "no": 58,
+      "lane": "운영",
+      "what": "**유튜브 Watch 스킬 PC 설치**(장면+자막으로 영상 읽기, ffmpeg·yt-dlp·Deno·skill-creator) — 지시문 `전달메모/지시문/도구팀_유튜브Watch설치.md`",
+      "who": "개발실(PC)",
+      "state": "진행 중",
+      "next": "**12/14 PC 개발실 시작.** 확인 → 플러그인 내용 읽기 → 설치 → 시험",
+      "due": "12/14",
+      "updated": "12/14",
+      "room": "-",
       "head": "진행 중",
       "kind": "running",
       "badge": "대기",
