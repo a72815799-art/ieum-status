@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T06:47:26Z",
+  "generatedAt": "2026-12-14T07:48:15Z",
   "source": {
-    "commit": "ac5fc7d7b396c083e6b1b3dae59001662de6e414",
-    "committedAt": "2026-12-14T06:47:14Z"
+    "commit": "a7af6632a3b73da94c1c9b57de91015539fb54aa",
+    "committedAt": "2026-12-14T07:48:02Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -938,6 +938,22 @@
       "badge": "완료",
       "section": "archive",
       "paperRunning": false
+    },
+    {
+      "no": 59,
+      "lane": "개발",
+      "what": "**업무 전달 프로그램** — 0단계 확인 + 1단계 최소 판(a1 한 가지). 지시문 `전달메모/지시문/업무전달-1-0단계와최소판.md`",
+      "who": "개발실(PC)",
+      "state": "진행 중",
+      "next": "12/14 PC 개발실: 0단계 확인 시작(빈 폴더 호출·따라붙는 지침·단추 기록 경로·API 키·요청함 위치·꾸러미 크기)",
+      "due": "12/28",
+      "updated": "12/14 16:55",
+      "room": "-",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": true
     }
   ]
 }
