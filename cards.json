@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T07:48:15Z",
+  "generatedAt": "2026-12-14T13:48:25Z",
   "source": {
-    "commit": "a7af6632a3b73da94c1c9b57de91015539fb54aa",
-    "committedAt": "2026-12-14T07:48:02Z"
+    "commit": "f0b71ec3b21cd3c7a00a317a3d6c11664a8e0f39",
+    "committedAt": "2026-12-14T13:48:12Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -944,16 +944,16 @@
       "lane": "개발",
       "what": "**업무 전달 프로그램** — 0단계 확인 + 1단계 최소 판(a1 한 가지). 지시문 `전달메모/지시문/업무전달-1-0단계와최소판.md`",
       "who": "개발실(PC)",
-      "state": "진행 중",
-      "next": "12/14 PC 개발실: 0단계 확인 시작(빈 폴더 호출·따라붙는 지침·단추 기록 경로·API 키·요청함 위치·꾸러미 크기)",
+      "state": "검증 요청",
+      "next": "**12/14 22:50 PC 개발실: 1단계 끝 — 남은 것은 성화 휴대폰 a1 한 번.** 검증팀 합격(verify 38727ed, ①휴대폰은 성화 확인), Codex 코드 검토 3회(실제 문제 5·5·3 고침, 3회차에서 멈춤: 드문 경우·의견 불일치 2건만 남음), 시험 32/32. 실제 a1 1건 완료(호출 1, 주간 1% 미만, 구독 밖 0원). 예약 작업 IeumRelay 켜짐(요청 없으면 호출 0). 현황판 업무 지시 칸 판 1797255963-78cd. 결과물 3종: ieum-relay `docs/실행방법.md` · `docs/매뉴얼.md`+`.pdf` · `docs/progress/최종보고.md`(사본 문서\\이음랩\\ieum-relay). **성화 결정 2건**(최종보고 '성화님이 정할 것': 잠금 인수 경쟁·요청 파일 없는 기록 — 추천 둘 다 그대로 둠). 핵심 꾸러미 2판(연락처는 링크만).",
       "due": "12/28",
-      "updated": "12/14 16:55",
-      "room": "-",
-      "head": "진행 중",
-      "kind": "running",
-      "badge": "대기",
+      "updated": "12/14 22:50",
+      "room": "ieum-relay",
+      "head": "검증 요청",
+      "kind": "verify_wait",
+      "badge": "검증 요청",
       "section": "wait",
-      "paperRunning": true
+      "paperRunning": false
     }
   ]
 }
