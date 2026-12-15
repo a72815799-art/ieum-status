@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T17:24:28Z",
+  "generatedAt": "2026-12-15T17:28:56Z",
   "source": {
-    "commit": "f29b9f7b6d30dd13cbb8f012e11f1a8894e71385",
-    "committedAt": "2026-12-15T17:24:12Z"
+    "commit": "7a71d7b2ec78b7e00730ce511ec7f26b2632cb61",
+    "committedAt": "2026-12-15T17:28:42Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1120,16 +1120,16 @@
       "lane": "개발",
       "what": "**[시험용 — 카드 67 검증] 스스로 돌보기 시험 카드** — 실제 프로젝트 아님. 받은 세션이 할 일: 전역 절차(계획서·Codex·검증팀·결과물 3종·현황판) 하지 말 것. 이 카드만 '진행 중'으로 바꿔 push한 뒤, C:/projects/ieum-e2e-test/노트_67.md에 `HH:MM 카드9068 한 줄`을 한 줄 덧붙이고 그 폴더에서만 커밋(push 없음) 한 번. 그다음 `node C:/projects/ieum-relay/src/card-end.mjs 9068 부분 완료 --남은 \"시험용 카드 — 결과물 없음\" --방 C:/projects/ieum-e2e-test`. 다른 카드·저장소는 건드리지 않는다.",
       "who": "개발실(PC)",
-      "state": "개발 지시",
+      "state": "진행 중",
       "next": "**12/16 02:24 대화 감시 스스로-616355cee5cc: 남은 항목 이어 하기(스스로 c304d2a4): 시험용 카드 — 결과물 없음 12/16 01:42 PC 개발실(카드 67): 시험 — 같은 저장소(ieum-e2e-test)의 9067이 진행 중이라 개발 감시가 줄 세우는지 봄 — 이 항목만, 새 카드 만들지 않음** **12/16 02:23 개발실 끝냄 02:23:48: 남은 항목: 시험용 카드 — 결과물 없음** **12/16 01:42 PC 개발실(카드 67): 시험 — 같은 저장소(ieum-e2e-test)의 9067이 진행 중이라 개발 감시가 줄 세우는지 봄**",
       "due": "12/16",
       "updated": "12/16 02:24",
       "room": "ieum-e2e-test",
-      "head": "개발 지시",
-      "kind": "dev_order",
-      "badge": "개발 지시",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
       "section": "wait",
-      "paperRunning": false
+      "paperRunning": true
     }
   ]
 }
