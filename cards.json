@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T03:48:29Z",
+  "generatedAt": "2026-12-15T03:57:24Z",
   "source": {
-    "commit": "a803fcb0387dd37e0c12c3f65c093074d0b666c3",
-    "committedAt": "2026-12-15T03:48:21Z"
+    "commit": "8afdc41f20f309b378dbea04d2752696f5236414",
+    "committedAt": "2026-12-15T03:57:12Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1002,22 +1002,6 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
-    },
-    {
-      "no": 63,
-      "lane": "개발",
-      "what": "**대화칸 시험용(가짜 프로젝트, 실제 개발 안 함) — 방 chat-test-dummy** — 지시문 `전달메모/지시문/chat-test-dummy.md`",
-      "who": "개발실(PC)",
-      "state": "부분 완료",
-      "next": "**12/15 12:48 개발실 끝냄 12:48: 남은 항목: | 휴대폰에서 눌러 봄 | 성화 확인 | · 검증 커밋: (가림)** **12/15 12:36 총괄 대화 20261215-123601-v9xh: 시험 중 — 건드리지 말 것** **12/15 12:35 총괄 대화 20261215-123446-ium0: 성화 요청으로 홀딩(카드 62 대화 칸 시험용 가짜 카드)** **12/15 12:34 총괄 대화 20261215-123411-dnhj: 새 카드.**",
-      "due": "-",
-      "updated": "12/15 12:48",
-      "room": "-",
-      "head": "부분 완료",
-      "kind": "other",
-      "badge": "부분 완료",
-      "section": "wait",
-      "paperRunning": false
     }
   ]
 }
