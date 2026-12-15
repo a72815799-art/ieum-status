@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T15:19:10Z",
+  "generatedAt": "2026-12-15T15:23:47Z",
   "source": {
-    "commit": "9d15164d340ead94fe206e76154cde61b71c7d17",
-    "committedAt": "2026-12-15T15:18:55Z"
+    "commit": "7cebbf3891ab8d890ddfd50c3aa3f3e90c502152",
+    "committedAt": "2026-12-15T15:23:32Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1082,6 +1082,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 68,
+      "lane": "개발",
+      "what": "**현황판 한눈에 보기 — 내용은 그대로, 요약 줄·성화 차례 칸·접기로 짧게(성화 12/16 00:22)** — 지시문 `전달메모/지시문/dashboard-compact-view.md`",
+      "who": "개발실(PC)",
+      "state": "개발 지시",
+      "next": "**12/16 00:23 총괄 대화 20261216-002220-xjdg: 새 카드.**",
+      "due": "-",
+      "updated": "12/16 00:23",
+      "room": "-",
+      "head": "개발 지시",
+      "kind": "dev_order",
+      "badge": "개발 지시",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
