@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T10:33:52Z",
+  "generatedAt": "2026-12-15T10:45:27Z",
   "source": {
-    "commit": "ea7faa8bf03a0f2b5b8dfc34d55b378a11be60a9",
-    "committedAt": "2026-12-15T10:33:38Z"
+    "commit": "6196ce5aae1bc278978329081579f94cb321a78c",
+    "committedAt": "2026-12-15T10:45:17Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1050,6 +1050,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 66,
+      "lane": "개발",
+      "what": "**[시험용 — 카드 65 검증] 끝에서 끝까지 시험 카드** — 실제 프로젝트 아님. 받은 세션이 할 일: 전역 절차(계획서·Codex·검증팀·결과물 3종·현황판) 하지 말 것. 이 카드만 '진행 중'으로 바꿔 push한 뒤, C:/projects/ieum-e2e-test/노트.md에 1분마다 `HH:MM 카드66 한 줄`을 덧붙이고 그 폴더에서만 커밋(push 없음)을 20번 한다(약 20분). 다 하면 `node C:/projects/ieum-relay/src/card-end.mjs 66 완료 --방 C:/projects/ieum-e2e-test`. 다른 카드·저장소는 건드리지 않는다.",
+      "who": "개발실(PC)",
+      "state": "대기",
+      "next": "카드 65 세션이 대화 칸으로 시작·중단·재시작을 시험함",
+      "due": "12/15",
+      "updated": "12/15",
+      "room": "ieum-e2e-test",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
