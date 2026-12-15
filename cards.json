@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T01:52:33Z",
+  "generatedAt": "2026-12-15T02:37:32Z",
   "source": {
-    "commit": "e18a002a4f27477409b11a4435a1d797c6b94ff1",
-    "committedAt": "2026-12-15T01:52:20Z"
+    "commit": "207804a8cc713252e9177bc7f13b7477397510c2",
+    "committedAt": "2026-12-15T02:37:20Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -985,6 +985,22 @@
       "kind": "done",
       "badge": "완료",
       "section": "archive",
+      "paperRunning": false
+    },
+    {
+      "no": 62,
+      "lane": "개발",
+      "what": "**[a2-승인끝] 업무 전달 3차 — 총괄 대화 칸·보관함·끝난 상태 다섯 가지·AI 회의 실행·발굴 방법 보완**. 지시문 `전달메모/지시문/업무전달-3-총괄대화칸.md`",
+      "who": "개발실(PC)",
+      "state": "개발 지시",
+      "next": "**12/15 11:38 총괄: 성화 \"올려\"(지시문 요약 확인 뒤).** 조건: 프로그램과 분담·한 창·읽는 양 고정. PC 켜져 있을 때만. 대화 원문도 저장소(개인정보 꼴은 가림). 단계 사이 멈추지 않음, 검증은 끝에 한 번. 끝낼 때 이 카드부터 다섯 상태 중 하나로 적을 것. 카드 23 개편안을 a1 꾸러미에 넣되 검사 기준은 낮추지 않음.",
+      "due": "12/29",
+      "updated": "12/15 11:38",
+      "room": "ieum-relay",
+      "head": "개발 지시",
+      "kind": "dev_order",
+      "badge": "개발 지시",
+      "section": "wait",
       "paperRunning": false
     }
   ]
