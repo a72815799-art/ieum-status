@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T03:34:50Z",
+  "generatedAt": "2026-12-15T03:35:24Z",
   "source": {
-    "commit": "0d6ff40e19a45732d157ea20ee500db0ae3837cd",
-    "committedAt": "2026-12-15T03:34:36Z"
+    "commit": "c76f543083db44e1bae925c7c4dc21f5201b6c1c",
+    "committedAt": "2026-12-15T03:35:08Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1008,14 +1008,14 @@
       "lane": "개발",
       "what": "**대화칸 시험용(가짜 프로젝트, 실제 개발 안 함) — 방 chat-test-dummy** — 지시문 `전달메모/지시문/chat-test-dummy.md`",
       "who": "개발실(PC)",
-      "state": "개발 지시",
-      "next": "**12/15 12:34 총괄 대화 20261215-123411-dnhj: 새 카드.**",
+      "state": "홀딩",
+      "next": "**12/15 12:35 총괄 대화 20261215-123446-ium0: 성화 요청으로 홀딩(카드 62 대화 칸 시험용 가짜 카드)** **12/15 12:34 총괄 대화 20261215-123411-dnhj: 새 카드.**",
       "due": "-",
-      "updated": "12/15 12:34",
+      "updated": "12/15 12:35",
       "room": "-",
-      "head": "개발 지시",
-      "kind": "dev_order",
-      "badge": "개발 지시",
+      "head": "홀딩",
+      "kind": "hold",
+      "badge": "홀딩",
       "section": "wait",
       "paperRunning": false
     }
