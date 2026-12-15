@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T14:59:37Z",
+  "generatedAt": "2026-12-15T15:00:45Z",
   "source": {
-    "commit": "1656bfc93c100873ba0607c646b27ec5e59973cd",
-    "committedAt": "2026-12-15T14:59:23Z"
+    "commit": "502da0f9818809047a6ec302739e70f9b9a1d02f",
+    "committedAt": "2026-12-15T15:00:40Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1064,6 +1064,22 @@
       "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 67,
+      "lane": "개발",
+      "what": "**[a2-승인끝] 이음랩 스스로 돌보기 — 프로그램이 스스로 확인하고, 멈춘 것을 스스로 살리고, 다음으로 스스로 넘어감(성화에게 지켜보라고 하지 않음)**. 지시문 `전달메모/지시문/업무전달-5-스스로돌보기.md`",
+      "who": "개발실(PC)",
+      "state": "개발 지시",
+      "next": "**12/16 00:02 총괄: 성화 \"프로그램이 알아서 상황보면서 개발 진행 할 수 있지 않아..? 내가 꼭 별도 메세지를 남겨야 하는거야..? 프로그램 장점을 최대한 살려서 프로그램 개발해.\" 시작 전에 지시문 0절부터 — 카드 65가 끝날 때까지 ieum-relay를 고치지 말고 기다린다(같은 저장소).**",
+      "due": "-",
+      "updated": "12/16 00:02",
+      "room": "ieum-relay",
+      "head": "개발 지시",
+      "kind": "dev_order",
+      "badge": "개발 지시",
       "section": "wait",
       "paperRunning": false
     }
