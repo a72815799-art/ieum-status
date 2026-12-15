@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T06:36:01Z",
+  "generatedAt": "2026-12-15T09:18:19Z",
   "source": {
-    "commit": "197f6909f862be01e486303876c41bfa84ab98f6",
-    "committedAt": "2026-12-15T06:35:47Z"
+    "commit": "ff8efad2cc375f0460d3e4d4569a50851a599804",
+    "committedAt": "2026-12-15T09:18:07Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1000,6 +1000,22 @@
       "head": "성화 확인 필요",
       "kind": "other",
       "badge": "성화 확인 필요",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 63,
+      "lane": "개발",
+      "what": "**[a2] 피부샵 예약 사이트** — 손님이 예약·변경·확인, 확정·전날 문자 자동(성화 12/15 18:13)",
+      "who": "총괄",
+      "state": "성화 답 필요 — 회의 전 초안만 씀",
+      "next": "**12/15 18:40 총괄: a2로 받음. ① 앞 단계 \"회의 전 초안\" 작성 — https://claude.ai/artifact/FFeSofpCUf5nEBtALjU6UZ . 이미 있는 것(네이버 예약 무료·공비서)을 먼저 확인하는 순서로 씀. 회의 요청은 아직 안 올림 — 원장님이 원하는지(성화가 가게에 물어야 함)가 먼저. 답이 \"원한다 + 있는 서비스로 안 됨\"이면 ① 회의 요청부터, 아니면 보관.** 성화 원문: \"피부샵 예약을 받는 사이트를 만들고 싶어..예약 확정하면 예약 확정 문자도 보내고, 예약 전날은 확인 문자도 보내고 싶어., 예약, 변경, 확인이 가능한 예약 사이트 개발 계획서 작성해줘\"",
+      "due": "-",
+      "updated": "12/15 18:40",
+      "room": "-",
+      "head": "성화 답 필요",
+      "kind": "needs_answer",
+      "badge": "성화 답 필요",
       "section": "wait",
       "paperRunning": false
     }
