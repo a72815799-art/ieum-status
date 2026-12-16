@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T18:53:16Z",
+  "generatedAt": "2026-12-16T04:24:22Z",
   "source": {
-    "commit": "c46ab698f89ddb5ed5b582b45920f1ef6b6306bb",
-    "committedAt": "2026-12-15T18:53:03Z"
+    "commit": "30797e980aa76a767eaf479d54656bdb4fdefcec",
+    "committedAt": "2026-12-16T04:24:12Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1089,9 +1089,9 @@
       "what": "**현황판 한눈에 보기 — 내용은 그대로, 요약 줄·성화 차례 칸·접기로 짧게(성화 12/16 00:22)** — 지시문 `전달메모/지시문/dashboard-compact-view.md`",
       "who": "개발실(PC)",
       "state": "성화 확인 필요",
-      "next": "**12/16 01:42 대화 감시 스스로-e6406a6d45cb: 눌러 볼 순서: 현황판 새 판 발행(앱 대화 필요: ieum-relay card68-compact 브랜치에서 node scripts/apply-compact.mjs <지금 판.html> <새 판.html> 뒤 발행) · 발행 뒤 성화 눌러 보기 4단계(최종보고 끝) (남은 항목이 성화 몫뿐(스스로 7d72d4a8) — 개발실이 할 것 없음)** **12/16 01:41 개발실 끝냄 01:41:19: 남은 항목: 현황판 새 판 발행(앱 대화 필요: ieum-relay card68-compact 브랜치에서 node scripts/apply-compact.mjs <지금 판.html> <새 판.html> 뒤 발행) · 발행 뒤 성화 눌러 보기 4단계(최종보고 끝) · 검증 커밋: 3a9df33 · 검증팀 합격(verify-card68 14ad202: 빠진 칸 0·PC 첫 화면 448px·휴대폰 400·오류 0). 결과물: docs/progress/카드68_최종보고.md · docs/매뉴얼_현황판한눈에보기.pdf · 실행은 최종보고 '실행 방법'(문서\\이음랩\\ieum-relay에 복사). Codex 6회차 제자리 반복으로 멈춤(10→4→4→2→2→2). 제안: 요약 칩 누르면 묶음 펼침** **12/16 개발실(PC) 시작.** **12/16 00:23 총괄 대화 20261216-002220-xjdg: 새 카드.**",
+      "next": "**12/16 13:24 총괄(클라우드 대화) 현황판 새 판 발행함(이음랩 사무실 1797395032-31b5, apply-compact.mjs · 시험 49/49 · 브라우저 로드 오류 0). 눌러 볼 순서: ① PC 첫 화면에 숫자 단추 줄·성화 차례·지금 도는 것 ② 카드 줄 누르면 펼침 ③ 완료 묶음·원래 표 보기 ④ 휴대폰 옆으로 안 밀림** **12/16 01:42 대화 감시 스스로-e6406a6d45cb: 눌러 볼 순서: 현황판 새 판 발행(앱 대화 필요: ieum-relay card68-compact 브랜치에서 node scripts/apply-compact.mjs <지금 판.html> <새 판.html> 뒤 발행) · 발행 뒤 성화 눌러 보기 4단계(최종보고 끝) (남은 항목이 성화 몫뿐(스스로 7d72d4a8) — 개발실이 할 것 없음)** **12/16 01:41 개발실 끝냄 01:41:19: 남은 항목: 현황판 새 판 발행(앱 대화 필요: ieum-relay card68-compact 브랜치에서 node scripts/apply-compact.mjs <지금 판.html> <새 판.html> 뒤 발행) · 발행 뒤 성화 눌러 보기 4단계(최종보고 끝) · 검증 커밋: 3a9df33 · 검증팀 합격(verify-card68 14ad202: 빠진 칸 0·PC 첫 화면 448px·휴대폰 400·오류 0). 결과물: docs/progress/카드68_최종보고.md · docs/매뉴얼_현황판한눈에보기.pdf · 실행은 최종보고 '실행 방법'(문서\\이음랩\\ieum-relay에 복사). Codex 6회차 제자리 반복으로 멈춤(10→4→4→2→2→2). 제안: 요약 칩 누르면 묶음 펼침** **12/16 개발실(PC) 시작.** **12/16 00:23 총괄 대화 20261216-002220-xjdg: 새 카드.**",
       "due": "-",
-      "updated": "12/16 01:42",
+      "updated": "12/16 13:24",
       "room": "-",
       "head": "성화 확인 필요",
       "kind": "other",
