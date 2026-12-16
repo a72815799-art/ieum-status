@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T13:33:15Z",
+  "generatedAt": "2026-12-16T14:08:30Z",
   "projects": {
     "ai-meeting": {
       "srcHash": "93b4d40d4084382f",
@@ -176,10 +176,10 @@
       ]
     },
     "ieum-relay": {
-      "srcHash": "bf4bfc15e7255f7c",
-      "srcTime": "2026-12-16T13:28:25Z",
+      "srcHash": "fba0c106a8865288",
+      "srcTime": "2026-12-16T14:07:22Z",
       "doneAt": "2026-12-14T13:47:43Z",
-      "updated": "2026-12-16T13:33:15Z",
+      "updated": "2026-12-16T14:08:30Z",
       "pcPath": "문서\\이음랩\\ieum-relay\\",
       "private": false,
       "links": [
