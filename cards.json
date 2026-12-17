@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T15:31:25Z",
+  "generatedAt": "2026-12-17T15:53:08Z",
   "source": {
-    "commit": "2c386a19cb88d6c8cf8e2940acb9802fa0f021b5",
-    "committedAt": "2026-12-17T15:31:16Z"
+    "commit": "c92f8cbe7adaa1e6b73971402a97e211907ba096",
+    "committedAt": "2026-12-17T15:52:55Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1176,6 +1176,22 @@
       "head": "개발 지시",
       "kind": "dev_order",
       "badge": "개발 지시",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 72,
+      "lane": "개발",
+      "what": "**이음랩 버그 3건(12/18 밤 발견)** — ① 쉬고 있는 앱 대화가 저장소를 막아 줄 선 카드가 시작되지 않음(카드 69·71이 00:23부터 '개발 지시'인 채 멈춤, 알림은 '앞이 끝나면 스스로 시작'이라 하지만 앞이 끝나지 않음) ② 스스로 다시 열 때 같은 요청을 15초마다 20번쯤 보냄(카드 69, 00:18~00:23) ③ 이미 답한 질문(69-3, 12/17 14:53 답함)을 남은 항목으로 보고 카드를 다시 엶",
+      "who": "개발실(PC)",
+      "state": "대기",
+      "next": "**12/18 00:52 총괄(성화 대화 창) 20261218-005059-card-req-71d3: 새 카드. 성화 대화 창에서 상태 확인 중 발견.** 되돌리기 쉬운 변경으로 다룬다(구현→Codex 1번→성화 확인). 카드 71이 끝난 뒤 지시. 근거: 전달메모/대화/최근.json 알림 00:35·00:42, 전달메모/카드/_모두.json 거부 목록.",
+      "due": "-",
+      "updated": "12/18 00:52",
+      "room": "ieum-relay",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
