@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T09:18:18Z",
+  "generatedAt": "2026-12-18T09:19:00Z",
   "source": {
-    "commit": "cf6e3325242bd9fc78c26ad3289e12455547bedd",
-    "committedAt": "2026-12-18T09:18:03Z"
+    "commit": "dc520110bd9fee7acd122d42096b02a33be7b7af",
+    "committedAt": "2026-12-18T09:18:42Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1312,16 +1312,16 @@
       "lane": "개발",
       "what": "**Astra 검토 심부름 — 비서실 메모·2차·3차·4차 지시문 네 개를 Astra에 돌려 통과한 것만 클라우드 차례표에** (성화 12/18 18:14)",
       "who": "개발실(PC)",
-      "state": "개발 지시",
+      "state": "진행 중",
       "next": "**12/18 18:17 총괄(성화 대화 창) 20261218-181719-card-req-kbb1: 새 카드. 성화 18:14 원문은 지시문.** 되돌리기 쉬운 변경(코드 안 고침). 지시문 `전달메모/지시문/업무전달-20-Astra검토-심부름.md` — 지시문마다 최대 3회, 통과하면 차례표 상태를 '할 일'로. 지금 바로(성화: PC 켜져 있을 때 빨리).",
       "due": "-",
       "updated": "12/18 18:17",
       "room": "claude-settings",
-      "head": "개발 지시",
-      "kind": "dev_order",
-      "badge": "개발 지시",
+      "head": "진행 중",
+      "kind": "running",
+      "badge": "대기",
       "section": "wait",
-      "paperRunning": false
+      "paperRunning": true
     }
   ]
 }
