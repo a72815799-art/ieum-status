@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T07:17:21Z",
+  "generatedAt": "2026-12-21T07:21:29Z",
   "source": {
-    "commit": "0fa519ee4fefd3621d928157e4a3fc3dff2e0704",
-    "committedAt": "2026-12-21T07:16:56Z"
+    "commit": "2c85c050c4201411584648b7fd2a5753578dca5f",
+    "committedAt": "2026-12-21T07:21:14Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1345,10 +1345,10 @@
       "what": "**도구팀: Google Calendar 찾아서 연결(도구 요청 #18, 성화 12/21)**",
       "who": "총괄",
       "state": "대기",
-      "next": "**12/21 16:15 총괄 대화 20261221-161421-chat-2cda: 새 카드.**",
+      "next": "**12/21 16:19 총괄 대화 20261221-161842-chat-02ec: 칸 채움: room** **12/21 16:15 총괄 대화 20261221-161421-chat-2cda: 새 카드.**",
       "due": "-",
-      "updated": "12/21 16:15",
-      "room": "-",
+      "updated": "12/21 16:19",
+      "room": "claude-settings",
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
