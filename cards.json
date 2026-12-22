@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T04:44:40Z",
+  "generatedAt": "2026-12-22T06:07:02Z",
   "source": {
-    "commit": "18a1e57e7c3ab4fdb8c01656166eb419daefc115",
-    "committedAt": "2026-12-22T04:44:32Z"
+    "commit": "5c73d967e8fbea7d5b38054aba42afbb796bc0eb",
+    "committedAt": "2026-12-22T06:06:55Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1433,6 +1433,22 @@
       "kind": "done",
       "badge": "완료",
       "section": "archive",
+      "paperRunning": false
+    },
+    {
+      "no": 88,
+      "lane": "개발",
+      "what": "**개발: 날짜 계산기 웹페이지** — 업무 흐름 `F261222-150410-669a`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/22 15:06 이음랩 프로그램 20261222-150426-chat-a9dc: 새 카드. 업무 흐름 F261222-150410-669a — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261222-150410-669a/)**",
+      "due": "-",
+      "updated": "12/22 15:06",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
       "paperRunning": false
     }
   ]
