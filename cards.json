@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T03:10:38Z",
+  "generatedAt": "2026-12-22T04:08:35Z",
   "source": {
-    "commit": "c5a148faddf6b04e96c9351d4d25811a2121d11d",
-    "committedAt": "2026-12-22T03:10:31Z"
+    "commit": "0ce222b5e13024599101445ffa3aa4a116743a44",
+    "committedAt": "2026-12-22T04:08:28Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1349,6 +1349,22 @@
       "due": "-",
       "updated": "12/22 12:08",
       "room": "claude-settings",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 83,
+      "lane": "개발",
+      "what": "**개발: 구구단 프로그램(2단~9단 보기)** — 업무 흐름 `F261222-130426-a1ec`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/22 13:06 이음랩 프로그램 20261222-130441-chat-8a16: 새 카드. 업무 흐름 F261222-130426-a1ec — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261222-130426-a1ec/)**",
+      "due": "-",
+      "updated": "12/22 13:06",
+      "room": "-",
       "head": "대기",
       "kind": "waiting",
       "badge": "대기",
