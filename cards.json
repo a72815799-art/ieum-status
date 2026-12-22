@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T07:00:15Z",
+  "generatedAt": "2026-12-22T07:05:42Z",
   "source": {
-    "commit": "013109a63568f60c81be9aa0872dc4ebd8680c30",
-    "committedAt": "2026-12-22T07:00:06Z"
+    "commit": "5eba5085ae8e74c1ac6a503789655cc0fe943ccc",
+    "committedAt": "2026-12-22T07:05:35Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1448,6 +1448,22 @@
       "head": "멈춤",
       "kind": "other",
       "badge": "멈춤",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 89,
+      "lane": "개발",
+      "what": "**개발: 라면 끓이는 방법 설명 프로그램** — 업무 흐름 `F261222-160238-d9fd`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/22 16:04 이음랩 프로그램 20261222-160300-chat-7116: 새 카드. 업무 흐름 F261222-160238-d9fd — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261222-160238-d9fd/)**",
+      "due": "-",
+      "updated": "12/22 16:04",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
