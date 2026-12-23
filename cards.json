@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:21:04Z",
+  "generatedAt": "2026-12-23T05:22:45Z",
   "source": {
-    "commit": "ead4965e27f098d8dd4afe85a8b2a77ff08da305",
-    "committedAt": "2026-12-23T05:20:55Z"
+    "commit": "8023b8887586afc94198b9637e03c1f731266690",
+    "committedAt": "2026-12-23T05:22:38Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1610,6 +1610,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 99,
+      "lane": "운영",
+      "what": "**회의: 회의: 블로그 글 주 1회 vs 주 3회 — AI 회의 회의록 (카드 96 다시 시작)** — 업무 흐름 `F261223-142039-8b2c`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/23 14:22 이음랩 프로그램 20261223-142058-chat-f750: 새 카드. 업무 흐름 F261223-142039-8b2c — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261223-142039-8b2c/)**",
+      "due": "-",
+      "updated": "12/23 14:22",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
