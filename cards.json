@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T04:25:00Z",
+  "generatedAt": "2026-12-23T04:28:52Z",
   "source": {
-    "commit": "3efca2b71893864a54c353e52bdb56d51f4b3647",
-    "committedAt": "2026-12-23T04:24:49Z"
+    "commit": "ed992cbf26fc9e07c8b6dd79b6d40adad3cd081b",
+    "committedAt": "2026-12-23T04:28:42Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1524,6 +1524,22 @@
       "next": "**12/23 13:24 이음랩 프로그램 20261223-132341-chat-9d6e: 새 카드. 업무 흐름 F261223-132334-12bd — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261223-132334-12bd/)**",
       "due": "-",
       "updated": "12/23 13:24",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 94,
+      "lane": "콘텐츠",
+      "what": "**블로그: 블로그 초안 — 겨울철 실내 습도 관리 방법** — 업무 흐름 `F261223-132625-bd5f`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/23 13:28 이음랩 프로그램 20261223-132632-chat-0946: 새 카드. 업무 흐름 F261223-132625-bd5f — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261223-132625-bd5f/)**",
+      "due": "-",
+      "updated": "12/23 13:28",
       "room": "-",
       "head": "대기",
       "kind": "waiting",
