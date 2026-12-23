@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T05:01:17Z",
+  "generatedAt": "2026-12-23T05:02:51Z",
   "source": {
-    "commit": "78eae2dd998ab4bb221b4b730a346d8c0e6e2b08",
-    "committedAt": "2026-12-23T05:01:08Z"
+    "commit": "24b734d5d229fc19e573573019b0022ff2c5d7e1",
+    "committedAt": "2026-12-23T05:02:45Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1546,6 +1546,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 95,
+      "lane": "운영",
+      "what": "**신사업: 1인 사업자가 AI로 해 볼 만한 신사업 아이디어 1개 보고** — 업무 흐름 `F261223-140046-9f1b`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/23 14:02 이음랩 프로그램 20261223-140110-chat-32f0: 새 카드. 업무 흐름 F261223-140046-9f1b — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261223-140046-9f1b/)**",
+      "due": "-",
+      "updated": "12/23 14:02",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
