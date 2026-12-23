@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T11:16:46Z",
+  "generatedAt": "2026-12-23T13:29:18Z",
   "source": {
-    "commit": "1d0aa47c95bc15667e8c3ea2a41faa6b94cbaaf9",
-    "committedAt": "2026-12-23T11:16:36Z"
+    "commit": "02bc8a0418540ec3dea6fa3d0e557c53357b6eb6",
+    "committedAt": "2026-12-23T13:29:08Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1673,6 +1673,22 @@
       "kind": "done",
       "badge": "완료",
       "section": "archive",
+      "paperRunning": false
+    },
+    {
+      "no": 103,
+      "lane": "개발",
+      "what": "**개발: 세금계산서 예약 발행 프로그램** — 업무 흐름 `F261223-222626-3aae`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/23 22:28 이음랩 프로그램 20261223-222631-chat-010b: 새 카드. 업무 흐름 F261223-222626-3aae — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261223-222626-3aae/)**",
+      "due": "-",
+      "updated": "12/23 22:28",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
       "paperRunning": false
     }
   ]
