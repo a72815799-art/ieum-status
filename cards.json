@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T13:39:22Z",
+  "generatedAt": "2026-12-23T14:29:15Z",
   "source": {
-    "commit": "a849d64936093e951406947964b4810cb3691790",
-    "committedAt": "2026-12-23T13:39:11Z"
+    "commit": "1877b5447d65f5759e98f3b23c71be0e7daeef68",
+    "committedAt": "2026-12-23T14:28:58Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1688,6 +1688,22 @@
       "head": "멈춤",
       "kind": "other",
       "badge": "멈춤",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 104,
+      "lane": "개발",
+      "what": "**개발: 두 숫자 곱하기 프로그램** — 업무 흐름 `F261223-232657-0dc6`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/23 23:28 이음랩 프로그램 20261223-232705-chat-3368: 새 카드. 업무 흐름 F261223-232657-0dc6 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261223-232657-0dc6/)**",
+      "due": "-",
+      "updated": "12/23 23:28",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
