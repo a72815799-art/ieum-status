@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T14:06:57Z",
+  "generatedAt": "2026-12-25T00:30:44Z",
   "source": {
-    "commit": "13cccfa90f5150d30d2722a8bff77e7e2f5d6d94",
-    "committedAt": "2026-12-24T14:06:43Z"
+    "commit": "3d27d09b196b9f070a704181800be32a453cbe8f",
+    "committedAt": "2026-12-25T00:30:33Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1800,6 +1800,22 @@
       "head": "멈춤",
       "kind": "other",
       "badge": "멈춤",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 111,
+      "lane": "개발",
+      "what": "**개발: 상담 연습실 → 온라인 상담소 사이트 디자인 시안 (HTML, 1차)** — 업무 흐름 `F261225-092913-2eba`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/25 09:30 이음랩 프로그램 20261225-092920-chat-d291: 새 카드. 업무 흐름 F261225-092913-2eba — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261225-092913-2eba/)**",
+      "due": "-",
+      "updated": "12/25 09:30",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
