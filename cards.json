@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T11:59:37Z",
+  "generatedAt": "2026-12-25T12:02:41Z",
   "source": {
-    "commit": "8f68177e86c978b5cbfe3044e9e84378d6a355c1",
-    "committedAt": "2026-12-25T11:59:28Z"
+    "commit": "2c8d0372b9b015096020cd2aeac05bc4e058c843",
+    "committedAt": "2026-12-25T12:02:31Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1832,6 +1832,22 @@
       "head": "성화 확인 필요",
       "kind": "other",
       "badge": "성화 확인 필요",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 113,
+      "lane": "콘텐츠",
+      "what": "**영상: 상담 연습실 사전 공부 영상 — 청소년 편 60초 1개 (영상 파일)** — 업무 흐름 `F261225-210100-1cee`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/25 21:02 이음랩 프로그램 20261225-210113-chat-82d1: 새 카드. 업무 흐름 F261225-210100-1cee — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261225-210100-1cee/)**",
+      "due": "-",
+      "updated": "12/25 21:02",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
