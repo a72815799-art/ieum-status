@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T13:10:39Z",
+  "generatedAt": "2026-12-25T13:38:17Z",
   "source": {
-    "commit": "6bede8a4f93f713c16f169dbddb24282b446ac33",
-    "committedAt": "2026-12-25T13:10:27Z"
+    "commit": "be257010a052a53d5a77f4ea23353327dd11f800",
+    "committedAt": "2026-12-25T13:38:06Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1880,6 +1880,22 @@
       "head": "성화 확인 필요",
       "kind": "other",
       "badge": "성화 확인 필요",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 116,
+      "lane": "운영",
+      "what": "**도구: 영상에 목소리 넣는 도구 찾아서 갖추기 (한국어 글 → 목소리 파일)** — 업무 흐름 `F261225-223429-ce23`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/25 22:36 이음랩 프로그램 20261225-223434-chat-1728: 새 카드. 업무 흐름 F261225-223429-ce23 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261225-223429-ce23/)**",
+      "due": "-",
+      "updated": "12/25 22:36",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
