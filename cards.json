@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T07:46:24Z",
+  "generatedAt": "2026-12-26T07:50:53Z",
   "source": {
-    "commit": "f1b34280a1a87f849fdd7d3da6588e6bc5981f07",
-    "committedAt": "2026-12-26T07:46:06Z"
+    "commit": "7482cab5eafd4cd49a994aeaa3102f4774e10766",
+    "committedAt": "2026-12-26T07:50:33Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1962,6 +1962,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 121,
+      "lane": "콘텐츠",
+      "what": "**영상: 상담 연습실 영상 2편 — 먼저 알기·이럴 땐 이렇게 (청소년 게임·휴대폰 갈등)** — 업무 흐름 `F261226-164551-a87b`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/26 16:48 이음랩 프로그램 20261226-164647-chat-fbee: 새 카드. 업무 흐름 F261226-164551-a87b — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-164551-a87b/)**",
+      "due": "-",
+      "updated": "12/26 16:48",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
