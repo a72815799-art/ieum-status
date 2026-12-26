@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T10:48:54Z",
+  "generatedAt": "2026-12-26T10:52:05Z",
   "source": {
-    "commit": "e3651dfa6623e8026d6df8bab2ffa4ade2b91c72",
-    "committedAt": "2026-12-26T10:48:39Z"
+    "commit": "7d6cdbca515f132c019d9d6843b62adb6befa8d9",
+    "committedAt": "2026-12-26T10:51:55Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1992,6 +1992,22 @@
       "head": "홀딩",
       "kind": "hold",
       "badge": "홀딩",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 123,
+      "lane": "개발",
+      "what": "**개발: 상담 연습실 — 상담사도 음성으로 말하기 (말을 마치면 바로 전송, 말로 주고받기) (카드 119 다시 시작** — 업무 흐름 `F261226-194809-731c`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/26 19:50 이음랩 프로그램 20261226-194824-chat-8d18: 새 카드. 업무 흐름 F261226-194809-731c — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-194809-731c/)**",
+      "due": "-",
+      "updated": "12/26 19:50",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
