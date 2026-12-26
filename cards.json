@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T02:25:15Z",
+  "generatedAt": "2026-12-26T02:27:42Z",
   "source": {
-    "commit": "af383d6fe23255e444ea944f6902604bd7819ab2",
-    "committedAt": "2026-12-26T02:25:10Z"
+    "commit": "7e815f17f41f957e861fd4d0cf928586b53e9d39",
+    "committedAt": "2026-12-26T02:27:37Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1898,6 +1898,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 117,
+      "lane": "운영",
+      "what": "**도구: 상담 연습실 상황 그림을 그릴 도구 찾기 — 무료·유료 비교 보고서** — 업무 흐름 `F261226-112452-792f`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/26 11:26 이음랩 프로그램 20261226-112509-chat-7da6: 새 카드. 업무 흐름 F261226-112452-792f — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-112452-792f/)**",
+      "due": "-",
+      "updated": "12/26 11:26",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
