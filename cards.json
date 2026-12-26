@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T15:33:03Z",
+  "generatedAt": "2026-12-26T15:38:01Z",
   "source": {
-    "commit": "e37f16237123a1dd12f69f498cce5e52731ccb27",
-    "committedAt": "2026-12-26T15:32:48Z"
+    "commit": "810ac13fdaf385d86cd4fe6beb05ebfefe749c5c",
+    "committedAt": "2026-12-26T15:37:48Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -2088,6 +2088,22 @@
       "head": "성화 확인 필요",
       "kind": "other",
       "badge": "성화 확인 필요",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 129,
+      "lane": "개발",
+      "what": "**개발: 석사논문 — 결과 가정별 기대효과 3가지 안 + 원본 아래 수정본 PDF** — 업무 흐름 `F261227-003555-7a17`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/27 00:36 이음랩 프로그램 20261227-003602-chat-b15e: 새 카드. 업무 흐름 F261227-003555-7a17 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261227-003555-7a17/)**",
+      "due": "-",
+      "updated": "12/27 00:36",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
