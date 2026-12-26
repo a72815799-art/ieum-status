@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T13:23:09Z",
+  "generatedAt": "2026-12-26T13:29:18Z",
   "source": {
-    "commit": "8119e20ccd1609f3daf6f7c79d4ab30603ae51dd",
-    "committedAt": "2026-12-26T13:22:58Z"
+    "commit": "686a40cf6ad3ed61b5e7d06fb61cd56b6a4f59ec",
+    "committedAt": "2026-12-26T13:29:05Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -2024,6 +2024,22 @@
       "head": "성화 확인 필요",
       "kind": "other",
       "badge": "성화 확인 필요",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 125,
+      "lane": "개발",
+      "what": "**개발: 석사논문·온라인 게시판용·설문지 — 원본 아래 수정본을 붙인 PDF 3개 (고친 곳 빨간색)** — 업무 흐름 `F261226-222711-5f94`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/26 22:28 이음랩 프로그램 20261226-222717-chat-eaea: 새 카드. 업무 흐름 F261226-222711-5f94 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-222711-5f94/)**",
+      "due": "-",
+      "updated": "12/26 22:28",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
