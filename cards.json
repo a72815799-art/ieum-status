@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T13:29:18Z",
+  "generatedAt": "2026-12-26T13:35:52Z",
   "source": {
-    "commit": "686a40cf6ad3ed61b5e7d06fb61cd56b6a4f59ec",
-    "committedAt": "2026-12-26T13:29:05Z"
+    "commit": "34b3c516a4a7326f308db1f38dab274743c2c5a2",
+    "committedAt": "2026-12-26T13:35:41Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -2036,6 +2036,22 @@
       "next": "**12/26 22:28 이음랩 프로그램 20261226-222717-chat-eaea: 새 카드. 업무 흐름 F261226-222711-5f94 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-222711-5f94/)**",
       "due": "-",
       "updated": "12/26 22:28",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 126,
+      "lane": "개발",
+      "what": "**개발: 석사논문 회의록 — 보기 좋게 다시 짠 PDF 1개** — 업무 흐름 `F261226-223328-4e28`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/26 22:34 이음랩 프로그램 20261226-223341-chat-d95b: 새 카드. 업무 흐름 F261226-223328-4e28 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-223328-4e28/)**",
+      "due": "-",
+      "updated": "12/26 22:34",
       "room": "-",
       "head": "대기",
       "kind": "waiting",
