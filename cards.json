@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T15:51:20Z",
+  "generatedAt": "2026-12-26T15:55:22Z",
   "source": {
-    "commit": "df81f91eceb63771733243ff51f5c33610f87d75",
-    "committedAt": "2026-12-26T15:51:09Z"
+    "commit": "e0ff9b7652a780fb5484f51923cf2568c21fc71d",
+    "committedAt": "2026-12-26T15:55:13Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -2104,6 +2104,22 @@
       "head": "성화 확인 필요",
       "kind": "other",
       "badge": "성화 확인 필요",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 130,
+      "lane": "개발",
+      "what": "**개발: 현황판 산출물 모음 — 이 PC의 결과물 폴더를 누르면 폴더가 열리게** — 업무 흐름 `F261227-005318-7cc1`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/27 00:54 이음랩 프로그램 20261227-005331-chat-8429: 새 카드. 업무 흐름 F261227-005318-7cc1 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261227-005318-7cc1/)**",
+      "due": "-",
+      "updated": "12/27 00:54",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
       "section": "wait",
       "paperRunning": false
     }
