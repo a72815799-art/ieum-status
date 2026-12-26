@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T07:50:53Z",
+  "generatedAt": "2026-12-26T07:55:38Z",
   "source": {
-    "commit": "7482cab5eafd4cd49a994aeaa3102f4774e10766",
-    "committedAt": "2026-12-26T07:50:33Z"
+    "commit": "3ce2acf49b9994f1964f40b9a4e15aa74dd0cf62",
+    "committedAt": "2026-12-26T07:55:27Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -1972,6 +1972,22 @@
       "next": "**12/26 16:48 이음랩 프로그램 20261226-164647-chat-fbee: 새 카드. 업무 흐름 F261226-164551-a87b — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-164551-a87b/)**",
       "due": "-",
       "updated": "12/26 16:48",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
+    },
+    {
+      "no": 122,
+      "lane": "운영",
+      "what": "**도구: 영상 제작용 유료 도구 찾기 — 비교 보고서와 연결 준비** — 업무 흐름 `F261226-164957-a60a`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/26 16:54 이음랩 프로그램 20261226-165321-chat-d56b: 새 카드. 업무 흐름 F261226-164957-a60a — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261226-164957-a60a/)**",
+      "due": "-",
+      "updated": "12/26 16:54",
       "room": "-",
       "head": "대기",
       "kind": "waiting",
