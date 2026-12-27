@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T15:45:01Z",
+  "generatedAt": "2026-12-27T15:47:33Z",
   "source": {
-    "commit": "fb41449e08d6fcc619079f0e94a302edfe59e25f",
-    "committedAt": "2026-12-27T15:44:42Z"
+    "commit": "4ce95a3edb6e5d2ed2e1ba1de2c106dc19b0ba8e",
+    "committedAt": "2026-12-27T15:47:23Z"
   },
   "usagePercent": null,
   "usageUnknown": true,
@@ -2186,6 +2186,22 @@
       "badge": "대기",
       "section": "wait",
       "paperRunning": true
+    },
+    {
+      "no": 135,
+      "lane": "개발",
+      "what": "**개발: 상담 연습실 검증 프로그램 만들기 — 가짜 AI로 끝까지 돌려 보기 (카드 133 이어서)** — 업무 흐름 `F261228-004311-21c9`",
+      "who": "이음랩 프로그램",
+      "state": "대기",
+      "next": "**12/28 00:46 이음랩 프로그램 20261228-004445-chat-2f3a: 새 카드. 업무 흐름 F261228-004311-21c9 — 이음랩 프로그램이 13단계를 넘김(기록 전달메모/흐름/F261228-004311-21c9/)**",
+      "due": "-",
+      "updated": "12/28 00:46",
+      "room": "-",
+      "head": "대기",
+      "kind": "waiting",
+      "badge": "대기",
+      "section": "wait",
+      "paperRunning": false
     }
   ]
 }
